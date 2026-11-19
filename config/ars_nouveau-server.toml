@@ -1,36 +1,41 @@
-
 #Mana
 [mana]
 	#Base mana regen in seconds
-	#Range: > 0
+	# Default: 5
+	# Range: > 0
 	baseRegen = 5
 	#Base max mana
-	#Range: > 0
+	# Default: 100
+	# Range: > 0
 	baseMax = 100
 	#How often max and regen will be calculated, in ticks. NOTE: Having the base mana regen AT LEAST this value is recommended.
-	#Range: 1 ~ 20
+	# Default: 5
+	# Range: 1 ~ 20
 	updateInterval = 5
 	#Max mana bonus per glyph
-	#Range: > 0
+	# Default: 15
+	# Range: > 0
 	glyphmax = 15
 	#Max mana bonus for tier of book
-	#Range: > 0
+	# Default: 50
+	# Range: > 0
 	tierMax = 50
 	#Mana regen bonus for tier of book
-	#Range: > 0
+	# Default: 1
+	# Range: > 0
 	tierRegen = 1
 	#Mana Boost value per level
-	#Range: > 0
+	# Default: 25
+	# Range: > 0
 	manaBoost = 25
 	#(enchantment) Mana regen per second per level
-	#Range: > 0
+	# Default: 2
+	# Range: > 0
 	manaRegenEnchantment = 2
 	#Regen bonus per glyph
-	#Range: 0.0 ~ 2.147483647E9
+	# Default: 0.33
+	# Range: 0.0 ~ 2.147483647E9
 	glyphRegen = 0.33
-	#Regen bonus per potion level
-	#Range: > 0
-	potionRegen = 10
 
 [spell_casting]
 	#Enforce augment cap on casting? Turn this off if you are a pack maker and want to create more powerful items than players.
@@ -40,18 +45,36 @@
 
 [item]
 	#Cost per glyph in a codex
-	#Range: > 0
+	# Default: 10
+	# Range: > 0
 	codexCost = 10
 
 [warp_portals]
 	#Enable warp portals?
 	enableWarpPortals = true
 
-#Beta Features
-[beta]
-	#Allow crafting infinite spells. This is a beta feature and may cause crashes.
+#Blocks
+[blocks]
+	#Maximum storage lectern linking range
+	# Default: 30
+	# Range: > 1
+	lecternLinkRange = 30
+	#Maximum range of the decor blossom
+	# Default: 30
+	# Range: > 1
+	decorBlossomRange = 30
+
+#Infinite Spells Mode
+[spell_length]
+	#If Enabled, the value below will be added to the base glyph limit for spellbooks.
 	infiniteSpells = false
-	#Limits the crafting infinite spells beta, set a cap to the number of additional glyphs. This is a beta feature and may cause crashes.
-	#Range: 10 ~ 1000
+	#Only used if infinite spells is true, increases or decreases the spell length limit in spellbooks..
+	# Default: 30
+	# Range: -9 ~ 1000
 	infiniteSpellLimit = 30
 
+[planarium]
+	#The number of game ticks the planarium will batch notifying nearby players if the dimension was changed.
+	# Default: 5
+	# Range: 1 ~ 200
+	planariumUpdateRate = 5

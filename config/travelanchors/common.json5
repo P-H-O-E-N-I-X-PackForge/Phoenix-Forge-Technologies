@@ -13,5 +13,9 @@
   
   // The maximum distance you can short-range teleport with shift-click.
   // Range: 2.0 - 15.0
-  "max_short_tp_distance": 7
+  "max_short_tp_distance": 7,
+  
+  // Short teleport delay, ticks
+  // Minimum: 0
+  "short_tp_delay_ticks": 30
 }

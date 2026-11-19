@@ -58,3 +58,8 @@ mixin.out/
 
 # --- Compiled Binaries ---
 *.jar
+# --- Pakku ---
+# every mod, ours included, is downloaded from CurseForge by Pakku; nothing is stored here
+build/
+.pakku/remote/
+.pakku/shelf/

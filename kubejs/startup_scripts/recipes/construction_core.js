@@ -8,7 +8,7 @@ GTCEuStartupEvents.registry("gtceu:recipe_type", (event) => {
         .category("test")
         .setEUIO("in")
         .setMaxIOSize(2, 1, 1, 0)
-        .setSlotOverlay(false, false, GuiTextures.BOX_OVERLAY)
-        .setProgressBar(GuiTextures.PROGRESS_BAR_BATH, FillDirection.LEFT_TO_RIGHT)
+        .setItemSlotsOverlay(IO.IN, 0, 1, GTGuiTextures.BOX_OVERLAY)
+        .setProgressBar(GTGuiTextures.PROGRESS_BAR_BATH) /* TODO 8.0: needs a ProgressBarTextureSet */
         .setSound(GTSoundEntries.COOLING);
 });

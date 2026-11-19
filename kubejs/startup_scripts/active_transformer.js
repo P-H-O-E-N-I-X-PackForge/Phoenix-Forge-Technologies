@@ -6,13 +6,13 @@ let ActiveTransformerMachine = Java.loadClass("com.gregtechceu.gtceu.common.mach
 let GTMemoizer = Java.loadClass("com.gregtechceu.gtceu.utils.memoization.GTMemoizer")
 
 // Function<MultiblockMachineDefinition, BlockPattern>
-let active_transformer_pattern = (definition) => FactoryBlockPattern.start()
-    .aisle("XXX", "XXX", "XXX")
-    .aisle("XXX", "XCX", "XXX")
-    .aisle("XXX", "XSX", "XXX")
+let active_transformer_pattern = (definition) => MultiblockPatternBuilder.start(RelativeDirection.FRONT, RelativeDirection.UP, RelativeDirection.LEFT)
+    .slice("XXX", "XXX", "XXX")
+    .slice("XXX", "XCX", "XXX")
+    .slice("XXX", "XSX", "XXX")
     .where("S", Predicates.controller(Predicates.blocks(GTMultiMachines.ACTIVE_TRANSFORMER.get())))
     .where("X", Predicates.blocks(GTBlocks.HIGH_POWER_CASING.get()).setMinGlobalLimited(12)
-        .or(ActiveTransformerMachine.getHatchPredicates()))
+        .and(ActiveTransformerMachine.getHatchPredicates()))
     .where("C", Predicates.blocks("kubejs:conductive_honey_coil"))
     .build()
 

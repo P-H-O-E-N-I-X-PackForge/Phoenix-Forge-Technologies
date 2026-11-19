@@ -10,7 +10,7 @@ phantasiaUI:
   # - HOTBAR_ONLY
   # - TOOLTIP_JADE
   # - TOOLTIP_HOTBAR
-  displayMode: TOOLTIP_HOTBAR
+  displayMode: TOOLTIP_JADE
 
   # Ticks required to hold the key to open the menu (20 ticks = 1 second).
   activationTicks: 20
@@ -34,9 +34,9 @@ phantasiaUI:
   scrollZoomSpeed: 1.0
 
   # Controls when async streaming baking kicks in for large scenes.
-  # PERFORMANCE: streams at 500 blocks — lowest GPU spike, best for weak hardware.
-  # BALANCED: streams at 4 000 blocks — default.
-  # QUALITY: streams at 20 000 blocks — bakes more before displaying, higher GPU spike.
+  # PERFORMANCE: streams at 500 blocks â€” lowest GPU spike, best for weak hardware.
+  # BALANCED: streams at 4 000 blocks â€” default.
+  # QUALITY: streams at 20 000 blocks â€” bakes more before displaying, higher GPU spike.
   # Allowed values:
   # - PERFORMANCE
   # - BALANCED
@@ -49,7 +49,7 @@ phantasiaUI:
   animateTickBudget: 2048
 
   # When true, the Phantasia guidebook is given to each player on their first join.
-  giveBookOnFirstJoin: true
+  giveBookOnFirstJoin: false
 
   # When true, a toast notification is shown the first time a player joins each world,
   # pointing them to the Phantasia getting-started guide.

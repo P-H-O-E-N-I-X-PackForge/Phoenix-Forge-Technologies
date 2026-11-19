@@ -40,9 +40,9 @@ ServerEvents.recipes(event => {
         "ICI",
         "N N"
     ], {
-        "N": "#forge:leather",
+        "N": "#c:leathers",
         "I": "minecraft:iron_ingot",
-        "C": "#forge:chests/wooden"
+        "C": "#c:chests/wooden"
     })
 
 
@@ -74,8 +74,8 @@ ServerEvents.recipes(event => {
                 "ICI",
                 "IPI"
             ], {
-                I: `#forge:ingots/${material[1]}`,
-                P: `#forge:plates/${material[2]}`,
+                I: `#c:ingots/${material[1]}`,
+                P: `#c:plates/${material[2]}`,
                 C: (fromTierName == prevTierName ? "minecraft:redstone_torch" : `sophisticatedstorage:${fromTierName}to_${prevTierName}tier_upgrade`)
             }).id(`sophisticatedstorage:${fromTierName}to_${toTierName}tier_upgrade`)
         }
@@ -101,10 +101,10 @@ ServerEvents.recipes(event => {
                 ],
                 "key": {
                     "I": {
-                        "tag": (`forge:ingots/${material[1]}`)
+                        "tag": (`c:ingots/${material[1]}`)
                     },
                     "P": {
-                        "tag": (`forge:plates/${material[2]}`)
+                        "tag": (`c:plates/${material[2]}`)
                     },
                     "C": {
                         "item": inputStorage
@@ -124,40 +124,40 @@ ServerEvents.recipes(event => {
         "CDC",
         "IEI"
     ], {
-        I: "#forge:plates/steel",
+        I: "#c:plates/steel",
         C: "#gtceu:circuits/lv",
         D: "#sophisticatedstorage:base_tier_wooden_storage",
-        E: "#forge:storage_blocks/diamond"
+        E: "#c:storage_blocks/diamond"
     })
     event.shaped("sophisticatedstorage:controller", [
         "III",
         "CDC",
         "IEI"
     ], {
-        I: "#forge:plates/steel",
+        I: "#c:plates/steel",
         C: "#gtceu:circuits/lv",
         D: "#sophisticatedstorage:base_tier_wooden_storage",
-        E: "#forge:storage_blocks/emerald"
+        E: "#c:storage_blocks/emerald"
     })
     event.shaped("sophisticatedstorage:storage_input", [
         "III",
         "CDC",
         "IEI"
     ], {
-        I: "#forge:plates/steel",
+        I: "#c:plates/steel",
         C: "#gtceu:circuits/lv",
         D: "#sophisticatedstorage:base_tier_wooden_storage",
-        E: "#forge:storage_blocks/gold"
+        E: "#c:storage_blocks/gold"
     })
     event.shaped("sophisticatedstorage:storage_output", [
         "IEI",
         "CDC",
         "III"
     ], {
-        I: "#forge:plates/steel",
+        I: "#c:plates/steel",
         C: "#gtceu:circuits/lv",
         D: "#sophisticatedstorage:base_tier_wooden_storage",
-        E: "#forge:storage_blocks/gold"
+        E: "#c:storage_blocks/gold"
     })
 
     event.shaped("sophisticatedstorage:storage_io", [
@@ -165,7 +165,7 @@ ServerEvents.recipes(event => {
         "SDT",
         "III"
     ], {
-        I: "#forge:plates/steel",
+        I: "#c:plates/steel",
         S: "sophisticatedstorage:storage_input",
         T: "sophisticatedstorage:storage_output",
         D: "#sophisticatedstorage:base_tier_wooden_storage",

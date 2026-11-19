@@ -10,10 +10,10 @@ GTCEuStartupEvents.registry("gtceu:machine", (event) => {
         .appearanceBlock(GTBlocks.MACHINE_CASING_ULV)
         .recipeModifiers([GTRecipeModifiers.OC_NON_PERFECT, GTRecipeModifiers.BATCH_MODE])
         .pattern((definition) =>
-            FactoryBlockPattern.start()
-                .aisle("BBB", "GGG", "BBB")
-                .aisle("BBB", "GCG", "BBB")
-                .aisle("BEB", "GGG", "BBB")
+            MultiblockPatternBuilder.start(RelativeDirection.FRONT, RelativeDirection.UP, RelativeDirection.LEFT)
+                .slice("BBB", "GGG", "BBB")
+                .slice("BBB", "GCG", "BBB")
+                .slice("BEB", "GGG", "BBB")
                 .where("E", Predicates.controller(Predicates.blocks(definition.get())))
                 .where("C", Predicates.blocks("gtceu:steel_gearbox"))
                 .where("G", Predicates.blocks("gtceu:tempered_glass"))
@@ -21,7 +21,7 @@ GTCEuStartupEvents.registry("gtceu:machine", (event) => {
                     "B",
                     Predicates.blocks("gtceu:lv_machine_casing")
                         .setMinGlobalLimited(5)
-                        .or(Predicates.autoAbilities(definition.getRecipeTypes()))
+                        .and(Predicates.autoAbilities(definition.getRecipeTypes()))
                 )
                 .build()
         )

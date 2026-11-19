@@ -18,7 +18,7 @@ ServerEvents.recipes(event => {
         I: "gtceu:iron_plate",
         C: "#gtceu:circuits/lv",
         D: "#functionalstorage:drawer",
-        G: "#forge:storage_blocks/gold"
+        G: "#c:storage_blocks/gold"
     }).id("functionalstorage:controller_extension")
     event.shaped("functionalstorage:armory_cabinet", [
         "ICI",
@@ -44,7 +44,7 @@ ServerEvents.recipes(event => {
 
     // Storage Controller
     event.remove({ id: "functionalstorage:storage_controller" })
-    const controllerCore = ["#forge:storage_blocks/diamond", "#forge:storage_blocks/emerald"]
+    const controllerCore = ["#c:storage_blocks/diamond", "#c:storage_blocks/emerald"]
     controllerCore.forEach(coreBlock => {
         event.shaped("functionalstorage:storage_controller", [
             "III",
@@ -86,8 +86,8 @@ ServerEvents.recipes(event => {
             "PGP",
             "PUP"
         ], {
-            P: `#forge:plates/${tier[2]}`,
-            G: `#forge:double_plates/${tier[1]}`,
+            P: `#c:plates/${tier[2]}`,
+            G: `#c:double_plates/${tier[1]}`,
             U: tierIndex == 0 ? "#functionalstorage:drawer" : (`functionalstorage:${upgradeTiers[tierIndex - 1][0]}_upgrade`),
         }).id(`functionalstorage:${tier[2]}_upgrade`)
     })

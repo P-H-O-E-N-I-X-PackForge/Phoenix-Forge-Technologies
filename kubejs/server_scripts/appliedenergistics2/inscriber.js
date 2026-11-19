@@ -7,7 +7,7 @@ ServerEvents.recipes((event) => {
     // Printed Silicon
     greg
         .forming_press("printed_silicon_circuit")
-        .itemInputs("#forge:plates/silicon")
+        .itemInputs("#c:plates/silicon")
         .notConsumable("ae2:silicon_press")
         .itemOutputs("ae2:printed_silicon")
         .duration(200)
@@ -16,7 +16,7 @@ ServerEvents.recipes((event) => {
     // Printed Logic Circuit
     greg
         .forming_press("printed_logic_processor")
-        .itemInputs("#forge:plates/gold")
+        .itemInputs("#c:plates/gold")
         .notConsumable("ae2:logic_processor_press")
         .itemOutputs("ae2:printed_logic_processor")
         .duration(200)
@@ -25,7 +25,7 @@ ServerEvents.recipes((event) => {
     // Printed Engineering Circuit
     greg
         .forming_press("printed_engineering_processor")
-        .itemInputs("#forge:plates/diamond")
+        .itemInputs("#c:plates/diamond")
         .notConsumable("ae2:engineering_processor_press")
         .itemOutputs("ae2:printed_engineering_processor")
         .duration(200)
@@ -34,7 +34,7 @@ ServerEvents.recipes((event) => {
     // Printed Calculation Circuit
     greg
         .forming_press("printed_calculation_circuit")
-        .itemInputs("#forge:plates/certus_quartz")
+        .itemInputs("#c:plates/certus_quartz")
         .notConsumable("ae2:calculation_processor_press")
         .itemOutputs("ae2:printed_calculation_processor")
         .duration(200)

@@ -133,7 +133,7 @@ ServerEvents.recipes(event => { // Start of the main recipe event listener
             "28x gtceu:raw_sphalerite",
             "28x gtceu:raw_cinnabar"
         )
-        .chancedOutput("gtceu:raw_platinum", 2000, 200)
+        .chancedOutput("gtceu:raw_platinum", 2000)
         .duration(15000) // Increased from 5500
         .circuit(2)
         .EUt(GTValues.VA[GTValues.EV] / 2)

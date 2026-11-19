@@ -1,9 +1,10 @@
 {
-  "framedblocks": {
-    "framed_item_frame": true
-  },
   "enderchests": {
     "hud": true
+  },
+  "framedblocks": {
+    "framed_item_frame": true,
+    "framed_block_generic": true
   },
   "minecraft": {
     "item_storage.show_name_amount": 5,
@@ -11,11 +12,13 @@
     "harvest_tool.show_unbreakable": false,
     "animal_owner": true,
     "harvest_tool.effective_tool": true,
+    "energy_storage.style": "PROGRESS_BAR",
     "item_storage": true,
     "item_storage.normal_amount": 9,
     "harvest_tool": true,
     "armor_stand": true,
     "fluid_storage.detailed": false,
+    "next_entity_drop": true,
     "energy_storage": true,
     "entity_armor.max_for_render": 40,
     "breaking_progress": true,
@@ -32,15 +35,14 @@
     "mob_spawner": true,
     "redstone": true,
     "fluid_storage": true,
-    "chicken_egg": true,
     "jukebox": true,
     "brewing_stand": true,
     "energy_storage.detailed": false,
     "note_block": true,
+    "fluid_storage.style": "PROGRESS_BAR",
     "beehive": true,
     "item_storage.detailed_amount": 54,
     "player_head": true,
-    "block_states": false,
     "lectern": true,
     "entity_armor": true,
     "harvest_tool.creative": false,
@@ -57,25 +59,24 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
-  "gtmutils": {
-    "me_expanded_pattern_buffer_proxy_info": true,
-    "me_expanded_pattern_buffer_info": true,
-    "enlarged_me_stocking_bus_info": true,
-    "pterb_info": true
+  "jade_access": {
+    "held_item": true,
+    "sign": true,
+    "block": true,
+    "entity": true,
+    "entity_variant": true
   },
   "phoenixcore": {
+    "growth_machine_info": true,
+    "source_hatch_info": true,
     "source_machine_info": true,
+    "astral_thread_hatch_info": true,
     "imbuer_threads_info": true,
-    "fission_machine_info": true,
-    "tesla_network_info": true,
-    "phantasia_jade": true,
     "plasma_furnace_info": true,
-    "source_tank_info": true
-  },
-  "avaritia": {
-    "extreme_smithing": true,
-    "crafting_table": true,
-    "compressor": true
+    "stellar_forge_info": true,
+    "vault_info": true,
+    "source_tank_info": true,
+    "omnipack_provider": true
   },
   "gtceu": {
     "primitive_pump": true,
@@ -83,55 +84,57 @@
     "workable_provider": true,
     "transformer": true,
     "energy_converter_provider": true,
-    "ldp_endpoint": true,
-    "controllable_provider": true,
     "me_pattern_buffer": true,
-    "exhaust_vent_info": true,
-    "me_pattern_buffer_proxy": true,
     "multiblock_structure": true,
     "recipe_logic_provider": true,
     "maintenance_info": true,
     "machine_mode": true,
     "battery_info": true,
-    "electric_container_provider": true,
     "steam_boiler_info": true,
+    "me_grid_connected": true,
+    "diode_provider": true,
     "recipe_output_info": true,
     "stained_color": true,
-    "hazard_cleaner_provider": true,
     "cable_info": true,
     "parallel_info": true,
+    "programmed_circuit_info": true,
+    "ldp_endpoint": true,
+    "controllable_provider": true,
+    "exhaust_vent_info": true,
+    "me_pattern_buffer_proxy": true,
+    "electric_container_provider": true,
+    "hazard_cleaner_provider": true,
     "data_bank": true
+  },
+  "phoenix_tesla_network": {
+    "tesla_network_info": true
   },
   "jade": {
     "coordinates.rel": false,
+    "registry_name.special": false,
+    "block_states": false,
     "distance": false,
     "block_face": false,
     "coordinates": false,
     "registry_name": "OFF",
+    "block_properties": false,
     "mod_name": true
   },
-  "expatternprovider": {
+  "extendedae": {
     "jade_chamber": true,
     "jade_wireless": true
   },
-  "apotheosis": {
-    "adventure": true,
-    "ench": true,
-    "spawner": true
-  },
-  "telepastries": {
-    "bites": true
+  "phoenix_fission": {
+    "fusion_reactor_info": true,
+    "fission_machine_info": true,
+    "rtg_array_info": true
   },
   "balm": {
     "jade": true
   },
-  "integrateddynamicscompat": {
-    "proxy": true,
-    "mechanical_squeezer": true,
-    "mechanical_drying_basin": true,
-    "drying_basin": true,
-    "part": true,
-    "squeezer": true
+  "functionalstorage": {
+    "armory": true,
+    "drawer": true
   },
   "ae2": {
     "part_icon": true,
@@ -145,30 +148,21 @@
     "crafting_monitor": true,
     "part_name": true
   },
-  "productivebees": {
-    "solitary_nest": true,
-    "jar": true,
-    "canvas_beehive": true,
-    "bee_attributes": true,
-    "productive_bee": true
+  "phoenix_continuum": {
+    "info": true
   },
   "ars_nouveau": {
     "mob_jar": true
-  },
-  "hammerlib": {
-    "root": true
   },
   "shetiphiancore": {
     "hud.rgb16": true,
     "hud": true,
     "hud.redstone": true
   },
-  "easy_villagers": {
-    "villager": true,
-    "converter": true,
-    "breeder": true
-  },
   "waystones": {
     "waystone": true
+  },
+  "gravestone": {
+    "grave": true
   }
 }

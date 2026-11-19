@@ -41,7 +41,7 @@ ServerEvents.recipes(event => {
         "ABA",
         "ACA"
     ], {
-        A: "#forge:plates/aurum_steel",
+        A: "#c:plates/aurum_steel",
         B: gt("computer_monitor_cover"),
         C: "#gtceu:circuits/mv"
     })
@@ -50,7 +50,7 @@ ServerEvents.recipes(event => {
         "ABA",
         "ACA"
     ], {
-        A: "#forge:plates/aluminfrost",
+        A: "#c:plates/aluminfrost",
         B: gt("computer_monitor_cover"),
         C: "#gtceu:circuits/hv"
     })
@@ -59,7 +59,7 @@ ServerEvents.recipes(event => {
         "ABA",
         "AAA"
     ], {
-        A: "#forge:plates/aurum_steel",
+        A: "#c:plates/aurum_steel",
         B: gt("computer_monitor_cover")
     })
     event.recipes.shaped("4x " + cc("monitor_advanced"), [
@@ -67,7 +67,7 @@ ServerEvents.recipes(event => {
         "ABA",
         "AAA"
     ], {
-        A: "#forge:plates/aluminfrost",
+        A: "#c:plates/aluminfrost",
         B: gt("computer_monitor_cover")
     })
     event.recipes.shaped(cc("wired_modem"), [
@@ -87,7 +87,7 @@ ServerEvents.recipes(event => {
         7
     )
     assemblerRecipe(event, "assembler/cc/monitor_advanced_upgrade",
-        ["4x " + cc("monitor_normal"), "8x #forge:plates/aluminfrost"],
+        ["4x " + cc("monitor_normal"), "8x #c:plates/aluminfrost"],
         ["4x " + cc("monitor_advanced")],
         100,
         30
@@ -133,7 +133,7 @@ ServerEvents.recipes(event => {
         "ACA",
         "ABA"
     ], {
-        A: "#forge:plates/aurum_steel",
+        A: "#c:plates/aurum_steel",
         B: cc("cable"),
         C: gt("lv_machine_hull")
     })
@@ -142,7 +142,7 @@ ServerEvents.recipes(event => {
         "ACA",
         "ADA"
     ], {
-        A: "#forge:plates/aurum_steel",
+        A: "#c:plates/aurum_steel",
         B: "minecraft:note_block",
         C: gt("lv_machine_hull"),
         D: cc("cable")
@@ -152,8 +152,8 @@ ServerEvents.recipes(event => {
         "ACA",
         "ADA"
     ], {
-        A: "#forge:plates/aurum_steel",
-        B: "#forge:dyes",
+        A: "#c:plates/aurum_steel",
+        B: "#c:dyes",
         C: gt("lv_machine_hull"),
         D: cc("cable")
     })
@@ -233,7 +233,7 @@ ServerEvents.recipes(event => {
         "ABA"
     ],
     {
-        A: "#forge:plates/source_embued_titanium",
+        A: "#c:plates/source_embued_titanium",
         B: "minecraft:redstone",
         C: gt("quantum_eye")
     })

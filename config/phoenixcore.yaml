@@ -8,6 +8,12 @@ features:
   # The fluid consumption multiplier applied when chain-painting/bulk-painting blocks (e.g. 0.85 equals a 15% discount). Set to 1.0 to disable discounts.
   chameleonSprayCanBulkMultiplier: 0.85
 
+  # Whether the Expanded ME Pattern Buffer (72 pattern slots) is enabled
+  expandedPatternBufferEnabled: true
+
+  # Whether an Expanded ME Pattern Buffer keeps its chunk loaded while proxies are linked to it
+  expandedBufferKeepsChunkLoaded: true
+
   # Whether the Creative Energy Multiblock is enabled
   creativeEnergyEnabled: true
 
@@ -89,6 +95,10 @@ features:
   # What Strongest Coolant the Active Phoenix Cooler uses when in the PHPCA (Gt or GT Kubejs Material)
   CoolantBoost2: 1.2
 
+  # Whether the Tech Suite's on-screen HUD (flight mode, tuning sliders, network
+  # status, rebirth cooldown, energy bar) is drawn at all. Set to false to hide it entirely.
+  techSuiteHUDEnabled: true
+
   # The connection mode for Tesla Towers.
   # TEAM_AUTO: All towers under a team/player share the same cloud automatically.
   # DATA_STICK: Towers must be manually linked to hatches using a Data Stick.
@@ -97,322 +107,317 @@ features:
   # - DATA_STICK
   teslaConnectionMode: DATA_STICK
 
-cleanroom:
-  # Whether the cleanroom deals lethal damage to players when active and at max cleanliness.
-  lethal: true
-
-  # The maximum cleanliness level of the cleanroom.
-  maxCleanliness: 1000
-
-  # The amount of pollution each player adds per tick inside the cleanroom.
-  playerPollution: 5
-
-  # The amount of cleanliness regenerated per tick when no players are inside.
-  regenRate: 1
-
-  # The amount of sterilizing gas consumed per tick.
-  fluidConsumption: 1
-
 sourceHatch:
   # The radius (in blocks) in which a Source Hatch will scan for nearby Source Jars to pull from.
   sourceJarCheckRadius: 12
 
-colors:
-  # Add custom formatting codes here.
-  # Format: 'char:hex' (e.g., 'z:BF00FF')
-  # Note: The code is a single character, and hex should not include #
-  customColors:
-    - z:BF00FF
-    - °:00F2FF
-    - p:FF2100
-
-fission:
-  # Enable the nuke block.
-  nukeEnabled: true
-
-  # Cube radius in blocks. Total affected volume is (2r+1)^3.
-  nukeCubeRadius: 16
-
-  # Hard cap to prevent insane values.
-  nukeCubeRadiusCap: 48
-
-  # Fuse time in ticks (20 ticks = 1 second). TNT is 80.
-  nukeFuseTicks: 120
-
-  # How many blocks to process per tick during cube wipe.
-  nukeBatchPerTick: 8000
-
-  # Skip blocks that have a BlockEntity (machines/chests).
-  nukeSkipBlockEntities: true
-
-  # Skip blocks in unloaded chunks (prevents chunk-forcing).
-  nukeSkipUnloadedChunks: true
-
-  # If true, replace removed blocks with fire instead of air.
-  nukeReplaceWithFire: false
-
-  # Flat heat added per tick while running (before rods/moderators/parallels).
-  baseHeatPerTick: 0.0
-
-  # Max bonus percent from continuous running (power + breeder output). Example: 60 = up to +60%.
-  burnBonusMaxPercent: 60.0
-
-  # Seconds of continuous running required to reach the max burn bonus. Example: 1200 = 20 minutes.
-  burnBonusRampSeconds: 1200.0
-
-  # The maximum heat a reactor can hold before starting the meltdown timer.
-  maxSafeHeat: 10000.0
-
-  # Minimum heat clamp.
-  minHeat: 0.0
-
-  # Maximum heat clamp to prevent runaway numeric overflow (meltdown still happens).
-  maxHeatClamp: 250000.0
-
-  # Does the reactor naturally lose heat when not running?
-  passiveCooling: true
-
-  # Heat lost per tick when idling.
-  idleHeatLoss: 1.0
-
-  # Base parallels added per fuel rod (before heat-based parallels).
-  parallelsPerFuelRod: 1
-
-  # How much heat is required to add +1 to the recipe parallel multiplier.
-  heatPerParallel: 10000.0
-
-  # Hard cap for parallels.
-  maxParallels: 64
-
-  # How much EU/t is generated per unit of CURRENT heat (power scales with current heat).
-  euPerHeatUnit: 0.25
-
-  # Optional cap on generated EU/t. Set <= 0 for no cap.
-  maxGeneratedEUt: 0
-
-  # If true, fuel usage scales with parallels (recommended).
-  fuelUsageScalesWithParallels: true
-
-  # If true, fuel usage scales with rod count (usually true).
-  fuelUsageScalesWithRodCount: true
-
-  # If true, blanket usage/output is additive across ALL blankets. If false, only the primary blanket is processed.
-  blanketUsageAdditive: true
-
-  # Clamp for total fuel discount percent from moderators.
-  maxFuelDiscountPercent: 90
-
-  # Clamp for total EU boost percent from moderators.
-  maxEUBoostPercent: 100
-
-  # If true, cooling only applies when coolant is present.
-  coolingRequiresCoolant: true
-
-  # If true, coolant usage is additive across all coolers. If false, uses primary cooler only.
-  coolantUsageAdditive: false
-
-  # Minimum EU/t produced while running (prevents 0). Set 0 to allow 0.
-  minGeneratedEUt: 8
-
-  # Exponent for heat->power curve. 1 = linear, >1 rewards high heat.
-  powerCurveExponent: 2.0
-
-  # Heat fraction of maxSafeHeat where generation begins. 0.0 = always, 0.1 = starts at 10% of maxSafeHeat.
-  powerStartFraction: 0.0
-
-  meltdown:
-    # Base grace seconds when barely above safe heat.
-    baseGraceSeconds: 60.0
-
-    # Minimum grace seconds when extremely above safe heat.
-    minGraceSeconds: 10.0
-
-    # Severity multiplier: higher = faster meltdown when over safe heat.
-    excessHeatSeverity: 1.0
-
-    # If true, falling back under safe heat clears the timer.
-    clearTimerWhenSafe: true
-
-  explosion:
-    # If true, replaces blocks with air/fire. If false, uses standard GT explosion (drops items).
-    destructiveExplosion: false
-
-    # Explosion power scales with fuel rod count: power = base + rods * multiplier.
-    explosionPowerPerFuelRod: 1.5
-
-    # The base power of the meltdown explosion.
-    baseExplosionPower: 10.0
-
-    # Max radius used for destructive bypass block wiping.
-    maxDestructiveRadius: 6
-
-  # If true, all fuel rods in the multiblock must be the same tier.
-  restrictFuelRodTier: true
-
-  # If true, all coolers in the multiblock must be the same tier.
-  restrictCoolerTier: true
-
-  # If >= 0, all fuel rods must be exactly this tier. Set to -1 to disable.
-  requiredFuelRodTier: -1
-
-  # If >= 0, all coolers must be exactly this tier. Set to -1 to disable.
-  requiredCoolerTier: -1
-
-fissionStats:
-  # Configuration for Fission Coolers
-  coolers:
-    # EU/t boost multiplier for the basic cooler.
-    coolingPowerBasicCooler: 2
-
-  # Configuration for Fission Moderators
-  moderators:
-    # EU/t boost multiplier for the graphite moderator.
-    euBoostGraphiteModerator: 2
-
-    # Fuel Discount for the graphite moderator.
-    fuelDiscountGraphiteModerator: 1
-
-    # Tier for the graphite moderator.
-    tierGraphiteModerator: 1
-
-    # EU/t boost multiplier for the beryllium moderator.
-    euBoostBerylliumModerator: 5
-
-    # Fuel Discount for the beryllium moderator.
-    fuelDiscountBerylliumModerator: 2
-
-    # Tier for the beryllium moderator.
-    tierBerylliumModerator: 2
-
-    # EU/t boost multiplier for the heavy water moderator.
-    euBoostHeavyWaterModerator: 12
-
-    # Fuel Discount for the heavy water moderator.
-    fuelDiscountHeavyWaterModerator: 5
-
-    # Tier for the heay water moderator.
-    tierHeavyWaterModerator: 3
-
-    # EU/t boost multiplier for the niobium sic moderator.
-    euBoostNiobiumSicModerator: 30
-
-    # Fuel Discount for the niobium sic moderator.
-    fuelDiscountNiobiumSicModerator: 10
-
-    # Tier for the niobium sic moderator.
-    tierNiobiumSicModerator: 4
-
-  # Configuration for Fission Fuel Rods
-  fuelRods:
-    # Base heat production for the T1 fuel rod.
-    heatProductionT1: 50
-
-    # Base heat production for the T2 fuel rod.
-    heatProductionT2: 150
-
-    # Base heat production for the T3 fuel rod.
-    heatProductionT3: 500
-
-    # Base heat production for the T4 fuel rod.
-    heatProductionT4: 1200
-
-    # Base heat production for the Tt fuel rod.
-    heatProductionT5: 3000
-
-    # NeutronBias for the T1 fuel rod.
-    neutronBiasT1: 0
-
-    # NeutronBias for the T2 fuel rod.
-    neutronBiasT2: 1
-
-    # NeutronBias for the T3 fuel rod.
-    neutronBiasT3: 5
-
-    # NeutronBias for the T4 fuel rod.
-    neutronBiasT4: 12
-
-    # NeutronBias for the T5 fuel rod.
-    neutronBiasT5: 30
-
-    # Fuel cycle duration in ticks for the T1 fuel rod.
-    cycleDurationT1: 2500
-
-    # Fuel cycle duration in ticks for the T2 fuel rod.
-    cycleDurationT2: 3000
-
-    # Fuel cycle duration in ticks for the T3 fuel rod.
-    cycleDurationT3: 3500
-
-    # Fuel cycle duration in ticks for the T4 fuel rod.
-    cycleDurationT4: 4000
-
-    # Fuel cycle duration in ticks for the T5 fuel rod.
-    cycleDurationT5: 8000
-
-    # Fuel amount used per cycle for the T1 fuel rod.
-    cycleAmountT1: 1
-
-    # Fuel amount used per cycle for the T2 fuel rod.
-    cycleAmountT2: 1
-
-    # Fuel amount used per cycle for the T3 fuel rod.
-    cycleAmountT3: 1
-
-    # Fuel amount used per cycle for the T4 fuel rod.
-    cycleAmountT4: 1
-
-    # Fuel amount used per cycle for the T5 fuel rod.
-    cycleAmountT5: 1
-
-    # Fuel used for the T1 fuel rod. (Registry name string)
-    fuelUsedT1: phoenixcore:basic_fuel_rod
-
-    # Fuel used for the T2 fuel rod. (Registry name string)
-    fuelUsedT2: phoenixcore:basic_fuel_rod
-
-    # Fuel used for the T3 fuel rod. (Registry name string)
-    fuelUsedT3: phoenixcore:u235_fuel_pellet
-
-    # Fuel used for the T4 fuel rod. (Registry name string)
-    fuelUsedT4: phoenixcore:plutonium_241_fuel_pellet
-
-    # Fuel used for the T5 fuel rod. (Registry name string)
-    fuelUsedT5: phoenixcore:u242_fuel_pellet
-
-    # Depleted Fuel produced for the T1 fuel rod. (Registry name string)
-    depletedGivenT1: phoenixcore:low_level_radioactive_waste
-
-    # Depleted Fuel produced for the T2 fuel rod. (Registry name string)
-    depletedGivenT2: phoenixcore:low_level_radioactive_waste
-
-    # Depleted Fuel produced for the T3 fuel rod. (Registry name string)
-    depletedGivenT3: phoenixcore:spent_uranium_235_nugget
-
-    # Depleted Fuel produced for the T4 fuel rod. (Registry name string)
-    depletedGivenT4: phoenixcore:depleted_plutonium_241_nugget
-
-    # Depleted Fuel produced for the T5 fuel rod. (Registry name string)
-    depletedGivenT5: phoenixcore:spent_uranium_242_nugget
-
-phantasiaUI:
-  # LOOK_AT: Bar appears when looking at a placed controller.
-  # HELD_ITEM: Bar appears when holding a controller in your hand.
-  # PERSISTENT: Bar stays on screen for the last accessed machine.
+coreValues:
+  # The number of item slots added by the Vault Core MK I
+  # Default: 100
+  mk1SlotValue: 100
+
+  # The number of item slots added by the Vault Core MK II
+  # Default: 200
+  mk2SlotValue: 200
+
+  # The number of item slots added by the Vault Core MK III
+  # Default: 500
+  mk3SlotValue: 500
+
+vaultValues:
+  bronzeVault:
+    # Base number of item slots for the Large Bronze Vault
+    # Default: 36
+    bronzeBaseSlots: 36
+
+    # Maximum number of interfaces for the Large Bronze Vault
+    # Default: 2
+    bronzeInterfaceLimit: 2
+
+    # Whether wireless terminals can connect to the Large  Vault
+    # Default: true
+    bronzeWireless: true
+
+  steelVault:
+    # Base number of item slots for the Large Steel Vault
+    # Default: 72
+    steelBaseSlots: 72
+
+    # Maximum number of interfaces for the Large  Vault
+    # Default: 4
+    steelInterfaceLimit: 4
+
+    # Whether wireless terminals can connect to the Large Steel Vault
+    # Default: true
+    steelWireless: true
+
+  titaniumVault:
+    # Base number of item slots for the Large Titanium Vault
+    # Default: 108
+    titaniumBaseSlots: 108
+
+    # Maximum number of interfaces for the Large Titanium Vault
+    # Default: 8
+    titaniumInterfaceLimit: 8
+
+    # Whether wireless terminals can connect to the Large Titanium Vault
+    # Default: true
+    titaniumWireless: true
+
+wirelessTerminal:
+  # Base distance in blocks that the wireless terminal can connect to a vault
+  # Default: 64
+  connectionDistance: 64
+
+  # Whether infinite range is enabled for the wireless terminal, also enables cross-dimension connection
+  # If true, connectionDistance will be ignored entirely
+  # Default: false
+  infiniteRange: false
+
+  # The range multiplier applied by the LV emitter
+  # Default: 1.5
+  lvEmitterBonus: 1.5
+
+  # The range multiplier applied by the MV emitter
+  # Default: 2.0
+  mvEmitterBonus: 2.0
+
+  # The range multiplier applied by the HV emitter
+  # Default: 2.5
+  hvEmitterBonus: 2.5
+
+  # The range multiplier applied by the EV emitter
+  # Default: 3.0
+  evEmitterBonus: 3.0
+
+  # The range multiplier applied by the IV emitter
+  # Default: 4.0
+  ivEmitterBonus: 4.0
+
+  # The range multiplier applied by the LuV emitter
+  # Default: 5.0
+  luvEmitterBonus: 5.0
+
+  # The range multiplier applied by the ZPM emitter
+  # Default: 6.0
+  zpmEmitterBonus: 6.0
+
+  # The range multiplier applied by the UV emitter
+  # Default: 8.0
+  uvEmitterBonus: 8.0
+
+# Show the recipes that your discipline cannot use in the recipe viewer, marked with a
+# diamond, instead of hiding them. Useful to see what the other paths get. Default: false
+showOtherDisciplineRecipes: false
+
+# Whether buying a shop entry requires winning a quick timing minigame first.
+shopMinigameEnabled: true
+
+# Compatibility with the Wings of Fire mod (phoenixes). Does nothing without it.
+wingsOfFire:
+  # Stops phoenixes vanishing when their rider gets off. They stay where they are.
+  # Default: true
+  persistentMounts: true
+
+  # Sneak + right-click your own phoenix with an empty hand to tell it to stay where it is (in the air
+  # too), and again to let it follow you. It un-stays when you ride it. Default: true
+  stayCommand: true
+
+# Mobs in the Conflux dimensions. What spawns where is data: data/<namespace>/conflux/spawns/*.json.
+confluxSpawns:
+  # Whether the Conflux spawn lists are used at all. Default: true
+  enabled: true
+
+  # Ticks between spawn attempts near each player. Default: 400 (20 seconds)
+  intervalTicks: 400
+
+  # Chance each attempt actually spawns something. Default: 0.5
+  chance: 0.5
+
+  # Distance around a player, in blocks, within which a kind of mob counts toward its cap.
+  # Default: 96
+  countRadius: 96
+
+# Link between Conflux and the Solaris map (only used when Solaris is installed).
+confluxSolaris:
+  # Whether the Solaris link is used at all. Default: true
+  enabled: true
+
+  # Gate Solaris map features inside the Conflux dimensions behind research: the basic map needs a
+  # chosen discipline, and the underground map, globe view and mob display need that discipline's
+  # commitment node. Default: false
+  # Off by default so it never changes an existing world. Either way the gate ids
+  # conflux:discipline, conflux:discipline/<id>, conflux:core/<id> and conflux:node/<node id> can be
+  # used from Solaris's own progressionGates server config.
+  gateMapFeatures: false
+
+  # Pin the Conflux landforms (volcanoes, geysers, cenotes, floating islands...) a research team has
+  # found onto the Solaris map. Default: true
+  landformMarkers: true
+
+  # Draw where the physics of the landforms your team has found act on the Solaris map (updrafts, low
+  # gravity, conveyors, bounce pads, slick rock), and a live countdown above each geyser vent. Client side.
+  # Default: true
+  landformZones: true
+
+  # Paint the chasms of the Conflux Void (the places with no ground) as a deep abyss with twinkling stars on
+  # the Solaris map, instead of leaving them empty. Client side. Default: true
+  voidChasms: true
+
+  # Sculk Conflux: the world grows over the ground where players have spent time, and the Solaris map
+  # tints the chunks it knows. Server side for the growth. Default: true
+  familiarityGrowth: true
+
+  # Tint the chunks the Sculk knows on the Solaris map and minimap. Client side. Default: true
+  familiarityOverlay: true
+
+  # Show your team's Research Terminals and the Ethereal Spawn on the Solaris map. Default: true
+  researchSiteMarkers: true
+
+  # Show your team's Tesla towers and range extenders (green when online) and Continuum Launch
+  # Complexes on the Solaris map. Default: true
+  networkSiteMarkers: true
+
+  # Add a Continuum page to the Solaris map: a top-down map of each planet and moon you have found, with
+  # mapped deposits, your outpost and your personal dimension on it. Client side. Default: true
+  continuumPage: true
+
+  # List every Continuum body on the Solaris Continuum page and its search, including ones your team has
+  # not detected yet (shown dimmed, without markers). Off: only bodies you have detected. Default: true
+  continuumPageShowUndiscovered: true
+
+  # Ore sense: inside a Conflux dimension, mark the ore around you on the Solaris map. How much you see
+  # grows with your discipline's research: some ore is there, then which ore, then exactly where, how
+  # much and how deep. Default: true
+  oreSense: true
+
+  # Whether ore sense remembers what a team has sensed. PERSISTENT: it stays on their map and is
+  # refreshed when they return. LIVE: only the ore around the player right now is shown.
+  # Default: PERSISTENT. Scripts can change it per discipline through OreSenseApi.
   # Allowed values:
-  # - TOOLTIP_ONLY
-  # - JADE_ONLY
-  # - HOTBAR_ONLY
-  # - TOOLTIP_JADE
-  # - TOOLTIP_HOTBAR
-  displayMode: TOOLTIP_HOTBAR
+  # - PERSISTENT
+  # - LIVE
+  oreSenseMemory: PERSISTENT
 
-  # Ticks required to hold the key to open the menu (20 ticks = 1 second).
-  activationTicks: 20
+  # Comma-separated disciplines (phoenix, sculk, void, sealed_a, sealed_b) whose ore sense is always LIVE,
+  # whatever oreSenseMemory says. Default: empty
+  oreSenseLiveDisciplines: {}
 
-  # Visual theme for the Phantasia scene viewer.
-  # COBALT   - Default. Deep navy with sky-blue accents.
-  # RAINBOW  - Hue-cycling accent on a neutral dark base.
-  # AMETHYST - Soft purple with gold progress bars.
-  # MINECRAFT - Classic vanilla inventory look (stone grey, gold accent).
-  theme: COBALT
+  # How many chunks around you ore sense looks. Default: 6
+  oreSenseRadiusChunks: 6
+
+  # Fewest ore blocks of one kind in a chunk before it is marked. Default: 6
+  oreSenseMinBlocks: 6
+
+  # Percent of your discipline's research nodes you need for ore sense to say which ore it is (tier 2).
+  # Any research at all gives tier 1. Default: 40
+  oreTier2Percent: 40
+
+  # Percent of your discipline's research nodes you need for ore sense to give the exact spot, amount
+  # and depth (tier 3). Default: 80
+  oreTier3Percent: 80
+
+  # How far past a landform's edge, in blocks, you have to be to discover it. Default: 48
+  discoverMargin: 48
+
+  # Tint the Solaris map with the accent colour of your Conflux discipline, and give each Conflux
+  # dimension its own fog of war. Client side. Default: true
+  disciplineSkin: true
+
+# Config options for OmniPacks base values
+OmniPackBaseValues:
+  # Basic OmniPack Base Values
+  basicPack:
+    # Base number of slots for the Basic OmniPack
+    # Default: 27
+    basicPackItemSlots: 27
+
+    # Base fluid capacity for the Basic OmniPack in millibuckets
+    # Default: 32000
+    basicPackFluidStorage: 32000
+
+    # Base EU capacity for the Basic OmniPack
+    # Default: 200000
+    basicPackEUStorage: 200000
+
+    # Number of upgrade slots on the Basic OmniPack
+    # Default: 6
+    basicPackUpgradeSlots: 6
+
+  # Advanced OmniPack Base Values
+  advancedPack:
+    # Base number of slots for the Advanced OmniPack
+    # Default: 45
+    advancedPackItemSlots: 45
+
+    # Base fluid capacity for the Advanced OmniPack in millibuckets
+    # Default: 128000
+    advancedPackFluidStorage: 128000
+
+    # Base EU capacity for the Advanced OmniPack
+    # Default: 1000000
+    advancedPackEUStorage: 1000000
+
+    # Number of upgrade slots on the Advanced OmniPack
+    # Default: 10
+    advancedPackUpgradeSlots: 10
+
+  # Elite OmniPack Base Values
+  elitePack:
+    # Base number of slots for the Elite OmniPack
+    # Default: 90
+    elitePackItemSlots: 90
+
+    # Base fluid capacity for the Elite OmniPack in millibuckets
+    # Default: 512000
+    elitePackFluidStorage: 512000
+
+    # Base EU capacity for the Elite OmniPack
+    # Default: 200000000
+    elitePackEUStorage: 200000000
+
+    # Number of upgrade slots on the Elite OmniPack
+    # Default: 16
+    elitePackUpgradeSlots: 16
+
+# Config options for Upgrade Modules
+ModuleValues:
+  # Number of slots added by the Item Capacity Module I
+  itemModule1Bonus: 9
+
+  # Number of slots added by the Item Capacity Module II
+  itemModule2Bonus: 18
+
+  # Number of slots added by the Item Capacity Module III
+  itemModule3Bonus: 27
+
+  # Tank multiplier for the Fluid Capacity Module I
+  fluidModule1Bonus: 2.0
+
+  # Tank multiplier for the Fluid Capacity Module II
+  fluidModule2Bonus: 4.0
+
+  # Tank multiplier for the Fluid Capacity Module III
+  fluidModule3Bonus: 8.0
+
+  # EU capacity multiplier for the Energy Capacity Module I
+  energyModule1Bonus: 1.25
+
+  # EU capacity multiplier for the Energy Capacity Module II
+  energyModule2Bonus: 1.5
+
+  # EU capacity multiplier for the Energy Capacity Module III
+  energyModule3Bonus: 2.0
+
+  # EU per tick cost of the Jetpack Module I
+  jetpackModule1EUCost: 90
+
+  # EU per tick cost of the Jetpack Module II
+  jetpackModule2EUCost: 30
+
+  # Pickup radius in blocks of the Magnet Module I
+  magnetModule1Radius: 5
+
+  # Pickup radius in blocks of the Magnet Module II
+  magnetModule2Radius: 10
 

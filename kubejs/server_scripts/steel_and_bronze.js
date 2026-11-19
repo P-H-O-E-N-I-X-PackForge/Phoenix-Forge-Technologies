@@ -30,11 +30,11 @@ ServerEvents.recipes((event) => {
         "1x minecraft:obsidian",
     ]);
     event.shapeless("phoenixcore:dormant_ember_dust", [
-        "#forge:tools/mortars",
+        "#c:tools/mortars",
         "phoenixcore:dormant_ember_ingot"
     ]);
     event.shapeless("phoenixcore:permafrost_dust", [
-        "#forge:tools/mortars",
+        "#c:tools/mortars",
         "phoenixcore:permafrost_ingot"
     ]);
     event.shapeless("4x phoenixcore:fiery_bronze_dust", [
@@ -61,7 +61,7 @@ ServerEvents.recipes((event) => {
     ]);
     event.shaped("gtceu:wood_plate", [" L ", " S ", " S "], {
         S: "#minecraft:planks",
-        L: "#forge:tools/hammers",
+        L: "#c:tools/hammers",
     });
     event.shaped("ironfurnaces:iron_furnace", ["SSS", "SLS", "SSS"], {
         S: "gtceu:wrought_iron_ingot",
@@ -80,7 +80,7 @@ ServerEvents.recipes((event) => {
     });
     event.shaped("gtceu:rubber_plate", [" L ", " S ", " S "], {
         S: "gtceu:sticky_resin",
-        L: "#forge:tools/hammers",
+        L: "#c:tools/hammers",
     });
 
     event.shaped("gtceu:lp_steam_liquid_boiler", ["PPP", "PBP", "PWP"], {
@@ -92,7 +92,7 @@ ServerEvents.recipes((event) => {
         P: "phoenixcore:fiery_bronze_plate",
         B: "minecraft:furnace",
         G: "minecraft:bricks",
-        T: "#forge:tools/wrench"
+        T: "#c:tools/wrench"
     });
     event.shaped("gtceu:lp_steam_solar_boiler", ["BBB", "PPP", "FWF"], {
         P: "gtceu:silver_plate",
@@ -105,23 +105,23 @@ ServerEvents.recipes((event) => {
         W: "gtceu:bronze_brick_casing",
         B: "minecraft:glass",
         F: "phoenixcore:fiery_bronze_small_fluid_pipe",
-        Z: "#forge:pistons"
+        Z: "#c:pistons"
     });
     event.shaped("gtceu:lp_steam_macerator", ["PFP", "FWF", "FZF"], {
         P: "minecraft:diamond",
         W: "gtceu:bronze_machine_casing",
         F: "phoenixcore:fiery_bronze_small_fluid_pipe",
-        Z: "#forge:pistons"
+        Z: "#c:pistons"
     });
     event.shaped("gtceu:lp_steam_compressor", ["FFF", "ZWZ", "FFF"], {
         W: "gtceu:bronze_machine_casing",
         F: "phoenixcore:fiery_bronze_small_fluid_pipe",
-        Z: "#forge:pistons"
+        Z: "#c:pistons"
     });
     event.shaped("gtceu:lp_steam_forge_hammer", ["FZF", "FWF", "FAF"], {
         W: "gtceu:bronze_machine_casing",
         F: "phoenixcore:fiery_bronze_small_fluid_pipe",
-        Z: "#forge:pistons",
+        Z: "#c:pistons",
         A: "minecraft:anvil",
     });
     event.shaped("gtceu:lp_steam_furnace", ["FFF", "FWF", "FAF"], {
@@ -138,7 +138,7 @@ ServerEvents.recipes((event) => {
         P: "minecraft:diamond",
         W: "gtceu:bronze_machine_casing",
         F: "phoenixcore:fiery_bronze_small_fluid_pipe",
-        Z: "#forge:pistons"
+        Z: "#c:pistons"
     });
     event.shaped("gtceu:lp_steam_miner", ["PFP", "FWF", "ZFZ"], {
         P: "minecraft:diamond",
@@ -148,14 +148,14 @@ ServerEvents.recipes((event) => {
     });
     event.shaped("2x gtceu:steam_machine_casing", ["PFP", "PZP", "PWP"], {
         P: "phoenixcore:fiery_bronze_plate",
-        W: "#forge:tools/wrenches",
-        F: "#forge:tools/hammers",
+        W: "#c:tools/wrenches",
+        F: "#c:tools/hammers",
         Z: "minecraft:bricks"
     });
     event.shaped("2x gtceu:industrial_steam_casing", ["PFP", "PZP", "PWP"], {
         P: "phoenixcore:fiery_bronze_plate",
-        W: "#forge:tools/wrenches",
-        F: "#forge:tools/hammers",
+        W: "#c:tools/wrenches",
+        F: "#c:tools/hammers",
         Z: "gtceu:steel_frame"
     });
     event.shaped("2x gtceu:bronze_firebox_casing", ["PRP", "RFR", "PRP"], {
@@ -181,31 +181,31 @@ ServerEvents.recipes((event) => {
     }).noMirror().noShrink();
     event.shaped("gtceu:lv_machine_casing", ["PPP", "PWP", "PPP"], {
         P: "phoenixcore:aurum_steel_plate",
-        W: "#forge:tools/wrenches",
+        W: "#c:tools/wrenches",
     });
     event.shaped("gtceu:mv_machine_casing", ["PPP", "PWP", "PPP"], {
         P: "phoenixcore:aluminfrost_plate",
-        W: "#forge:tools/wrenches",
+        W: "#c:tools/wrenches",
     });
     event.shaped("gtceu:hv_machine_casing", ["PPP", "PWP", "PPP"], {
         P: "phoenixcore:frost_reinforced_stained_steel_plate",
-        W: "#forge:tools/wrenches",
+        W: "#c:tools/wrenches",
     });
     event.shaped("gtceu:luv_machine_casing", ["PPP", "PWP", "PPP"], {
         P: "phoenixcore:resonant_rhodium_alloy_plate",
-        W: "#forge:tools/wrenches",
+        W: "#c:tools/wrenches",
     });
     event.shaped("gtceu:iv_machine_casing", ["PPP", "PWP", "PPP"], {
         P: "phoenixcore:void_touched_tungsten_steel_plate",
-        W: "#forge:tools/wrenches",
+        W: "#c:tools/wrenches",
     });
     event.shaped("gtceu:ev_machine_casing", ["PPP", "PWP", "PPP"], {
         P: "phoenixcore:source_imbued_titanium_plate",
-        W: "#forge:tools/wrenches",
+        W: "#c:tools/wrenches",
     });
     event.shaped("gtceu:bronze_machine_casing", ["PPP", "PWP", "PPP"], {
         P: "phoenixcore:fiery_bronze_plate",
-        W: "#forge:tools/wrenches",
+        W: "#c:tools/wrenches",
     });
     event.shaped("gtceu:lv_machine_hull", ["SPS", "WZW", "   "], {
         P: "phoenixcore:aurum_steel_plate",
@@ -215,7 +215,7 @@ ServerEvents.recipes((event) => {
     });
     event.shaped("gtceu:bronze_brick_casing", ["FFF", "FHF", "BBB"], {
         F: "phoenixcore:fiery_bronze_plate",
-        H: "#forge:tools/hammers",
+        H: "#c:tools/hammers",
         B: "minecraft:bricks",
     });
     event.shaped("gtceu:steam_input_hatch", ["FWF", "FZF", "FWF"], {
@@ -329,11 +329,11 @@ ServerEvents.recipes((event) => {
     ]);
     event.shapeless("phoenixcore:magma_dust", [
         "1x minecraft:magma_block",
-        "#forge:tools/hammers",
+        "#c:tools/hammers",
     ]);
     event.shapeless("4x phoenixcore:aurum_wood_dust", [
         "1x forbidden_arcanus:aurum_log",
-        "#forge:tools/hammers",
+        "#c:tools/hammers",
     ]);
     event.shapeless("gtceu:steel_dust", [
         "1x minecraft:charcoal",
@@ -379,9 +379,9 @@ ServerEvents.recipes(event => {
     const alloySmelterRecipes = [
         ["steel_ingot_coal_iron_ingot", ["1x minecraft:coal", "1x minecraft:iron_ingot"], ["1x gtceu:steel_ingot"], 200, 7],
         ["steel_ingot_charcoal_iron_ingot", ["1x minecraft:charcoal", "1x minecraft:iron_ingot"], ["1x gtceu:steel_ingot"], 200, 7],
-        ["steel_ingot_coal_dust_iron_ingot", ["1x #forge:dusts/coal", "1x minecraft:iron_ingot"], ["1x gtceu:steel_ingot"], 200, 7],
-        ["steel_ingot_coal_dust_iron_dust", ["1x #forge:dusts/coal", "1x gtceu:iron_dust"], ["1x gtceu:steel_ingot"], 200, 7],
-        ["steel_ingot_coal_dust_wrought_iron_ingot", ["1x #forge:dusts/coal", "1x gtceu:wrought_iron_ingot"], ["1x gtceu:steel_ingot"], 200, 7],
+        ["steel_ingot_coal_dust_iron_ingot", ["1x #c:dusts/coal", "1x minecraft:iron_ingot"], ["1x gtceu:steel_ingot"], 200, 7],
+        ["steel_ingot_coal_dust_iron_dust", ["1x #c:dusts/coal", "1x gtceu:iron_dust"], ["1x gtceu:steel_ingot"], 200, 7],
+        ["steel_ingot_coal_dust_wrought_iron_ingot", ["1x #c:dusts/coal", "1x gtceu:wrought_iron_ingot"], ["1x gtceu:steel_ingot"], 200, 7],
         ["steel_ingot_coal_wrought_iron_ingot", ["1x minecraft:coal", "1x gtceu:wrought_iron_ingot"], ["1x gtceu:steel_ingot"], 200, 7],
         ["steel_ingot_coke_dust_iron_ingot", ["1x gtceu:coke_dust", "1x minecraft:iron_ingot"], ["1x gtceu:steel_ingot"], 200, 7],
         ["steel_ingot_coal_dust_wrought_iron_ingot_gt", ["1x gtceu:coal_dust", "1x gtceu:wrought_iron_ingot"], ["1x gtceu:steel_ingot"], 100, 7],
@@ -411,7 +411,7 @@ ServerEvents.recipes(event => {
     });
 });
 ServerEvents.tags("item", event => {
-    event.add("forge:dusts/wood", "gtceu:aurum_wood_dust")
+    event.add("c:dusts/wood", "gtceu:aurum_wood_dust")
     const quarkTechArmor = [
         "gtceu:quarktech_helmet",
         "gtceu:quarktech_chestplate",

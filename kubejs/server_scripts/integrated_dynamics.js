@@ -75,7 +75,7 @@ ServerEvents.recipes(event => {
         "AAA"
     ], {
         A: id("crystalized_menril_chunk"),
-        B: "#forge:rods/aluminfrost",
+        B: "#c:rods/aluminfrost",
         C: "minecraft:redstone"
     })
 

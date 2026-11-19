@@ -92,7 +92,7 @@ ServerEvents.recipes((event) => {
 
     event.remove({ id: "expatternprovider:pattern_modifier" });
     event.shaped("expatternprovider:pattern_modifier", ["PDP", "AKB", "PCP"], {
-        P: "#forge:plates/ultimet",
+        P: "#c:plates/ultimet",
         D: "gtceu:computer_monitor_cover",
         A: "ae2:logic_processor",
         K: "#gtceu:circuits/iv",
@@ -118,7 +118,7 @@ ServerEvents.recipes((event) => {
         P: "ae2:pattern_access_terminal",
         L: "ae2:logic_processor",
         C: "#gtceu:circuits/hv",
-        s: "#forge:tools/screwdrivers"
+        s: "#c:tools/screwdrivers"
     });
 
     event.remove({ id: "expatternprovider:ebus_upgrade" })
@@ -132,7 +132,7 @@ ServerEvents.recipes((event) => {
 
     event.remove({ id: "expatternprovider:tape" })
     greg.assembler("gtceu:me_packing_tape")
-        .itemInputs("gtceu:duct_tape", "#forge:dusts/fluix")
+        .itemInputs("gtceu:duct_tape", "#c:dusts/fluix")
         .itemOutputs("expatternprovider:me_packing_tape")
         .EUt(120).duration(50)
 
@@ -191,7 +191,7 @@ ServerEvents.recipes((event) => {
 
     event.remove({ id: "expatternprovider:oversize_interface" });
     event.shaped("expatternprovider:oversize_interface", ["TFT", "EBE", "TAT"], {
-        T: "#forge:plates/titanium",
+        T: "#c:plates/titanium",
         F: "ae2:formation_core",
         E: "expatternprovider:ex_interface",
         B: "gtceu:hv_buffer",

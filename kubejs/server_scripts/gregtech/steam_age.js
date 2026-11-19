@@ -191,19 +191,19 @@ ServerEvents.recipes(event => {
     event.shaped("phoenixcore:aurum_steel_drill_head", ["FWF", "FWF", "WCW"], {
         W: "gtceu:dense_steel_plate",
         F: "phoenixcore:dense_aurum_steel_plate",
-        C: "#forge:tools/hammers"
+        C: "#c:tools/hammers"
     });
 
     // Recipe for Frost Reinforced Stained Steel Drill Head
     event.shaped("phoenixcore:frost_reinforced_stained_steel_drill_head", ["FWF", "FWF", "WCW"], {
         W: "gtceu:dense_steel_plate",
         F: "phoenixcore:dense_frost_reinforced_stained_steel_plate", // Assuming this item ID exists
-        C: "#forge:tools/hammers"
+        C: "#c:tools/hammers"
     });
     event.shaped("phoenixcore:source_imbued_titanium_drill_head", ["FWF", "FWF", "WCW"], {
         W: "phoenixcore:dense_source_imbued_titanium_plate",
         F: "phoenixcore:dense_frost_reinforced_stained_steel_plate", // Assuming this item ID exists
-        C: "#forge:tools/hammers"
+        C: "#c:tools/hammers"
     });
 
 
@@ -211,14 +211,14 @@ ServerEvents.recipes(event => {
     event.shaped("phoenixcore:aluminfrost_drill_head", ["FWF", "FWF", "WCW"], {
         W: "gtceu:dense_steel_plate",
         F: "phoenixcore:dense_aluminfrost_plate", // Assuming this item ID exists
-        C: "#forge:tools/hammers"
+        C: "#c:tools/hammers"
     });
 
     // Recipe for Space Grade Steel Drill Head
     event.shaped("phoenixcore:space_grade_steel_drill_head", ["FWF", "FWF", "WCW"], {
         W: "gtceu:dense_steel_plate",
         F: "phoenixcore:dense_space_grade_steel_plate", // Assuming this item ID exists
-        C: "#forge:tools/hammers"
+        C: "#c:tools/hammers"
     });
 
 
