@@ -1,0 +1,47 @@
+{
+    "name": "Phoenix Forge Technologies",
+    "version": "0.1.0",
+    "overrides": [
+        "config",
+        "defaultconfigs",
+        "kubejs"
+    ],
+    "projects": {
+        "better-advanced-tooltips": {
+            "side": "CLIENT"
+        },
+        "better-tips-nbt-tag": {
+            "side": "CLIENT"
+        },
+        "client-tweaks": {
+            "side": "CLIENT"
+        },
+        "controlling": {
+            "side": "CLIENT"
+        },
+        "fps-reducer": {
+            "side": "CLIENT"
+        },
+        "model-gap-fix": {
+            "side": "CLIENT"
+        },
+        "mouse-tweaks": {
+            "side": "CLIENT"
+        },
+        "searchables": {
+            "side": "CLIENT"
+        },
+        "smooth-boot-recreated": {
+            "side": "CLIENT"
+        },
+        "sodium": {
+            "side": "CLIENT"
+        },
+        "toast-control": {
+            "side": "CLIENT"
+        },
+        "inventory-tweaks-refoxed": {
+            "side": "CLIENT"
+        }
+    }
+}

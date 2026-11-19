@@ -1,0 +1,67 @@
+name: PFT dev build
+
+# Builds the pack zips testers import into CurseForge or Prism:
+#   PFT-client-*.zip  the pack itself: every mod, client-only ones included. Import it into CurseForge or Prism.
+#   PFT-server-*.zip  server pack, without the mods marked client-only in pakku.json
+#
+# Not run on every push. Start it from the Actions tab, or push a tag like dev-12. Every mod, ours included, is
+# downloaded from CurseForge, so the pins in pakku-lock.json are what go in the zips.
+on:
+  workflow_dispatch:
+  push:
+    tags: ["dev-*", "v*"]
+
+permissions:
+  contents: write
+
+env:
+  PAKKU_VERSION: v1.5.0
+  PAKKU_SHA256: 4fdbd8423698b59d19d71195dcde1b65da6432b6d67ea38fc74aefd9062aa201
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Download Pakku
+        run: |
+          curl -fsSL -o pakku.jar "https://github.com/juraj-hrivnak/Pakku/releases/download/${PAKKU_VERSION}/pakku.jar"
+          echo "${PAKKU_SHA256}  pakku.jar" | sha256sum -c -
+
+      - name: Set version and CurseForge key
+        env:
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+        run: |
+          VERSION="$(jq -r .version pakku.json)-dev.${GITHUB_RUN_NUMBER}"
+          jq --arg v "$VERSION" '.version = $v' pakku.json > pakku.tmp && mv pakku.tmp pakku.json
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          java -jar pakku.jar credentials set --cf-api-key "$CF_API_KEY"
+
+      - name: Export
+        run: |
+          # mods marked server-only in pakku.json are left out of the client zip; set this to true to include them
+          jq '.export_server_side_projects_to_client = false' pakku.json > pakku.tmp && mv pakku.tmp pakku.json
+          java -jar pakku.jar export
+          mkdir -p dist
+          cp build/curseforge/*.zip "dist/PFT-client-${VERSION}.zip"
+          cp build/serverpack/*.zip "dist/PFT-server-${VERSION}.zip"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pft-${{ env.VERSION }}
+          path: dist/*.zip
+
+      - name: Publish rolling dev release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete pft-dev --cleanup-tag --yes || true
+          gh release create pft-dev dist/*.zip --prerelease \
+            --title "PFT dev build ${VERSION}" \
+            --notes "Dev build ${VERSION} from ${GITHUB_SHA::7}. Import the client zip into CurseForge or Prism."
