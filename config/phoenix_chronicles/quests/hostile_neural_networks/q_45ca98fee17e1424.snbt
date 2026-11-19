@@ -1,0 +1,30 @@
+{
+  "chapter": "HOSTILE_NEURAL_NETWORKS",
+  "description": "Unstable amounts of energy are present in this dust. This needs processed asap in order to maintain safe levels. For now, invest all into the flaming prediction matrixes.",
+  "id": "q_45ca98fee17e1424",
+  "parent": "none",
+  "positionX": 260,
+  "positionY": 260,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ignite_your_flames",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Behold The Flames",
+  "tasks": [
+    {
+      "description": '"Flaming Dust"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_45ca98fee17e1424_task_0",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Flaming Dust",
+  "visibility": "NORMAL"
+}

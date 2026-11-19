@@ -1,0 +1,31 @@
+{
+  "chapter": "ORE_PROCESSING_2",
+  "description": "Some dusts in §bGregTech§r have little use other than to be processed in an §3Electrolyser§r for some nice bonus chemical outputs. You can either set a manual filter for the desired items in a §aStorage Bus§r, or provide the most vital dusts via ME Interface, for example.",
+  "icon_item": "gtceu:lv_electrolyzer",
+  "id": "electrolyse_whats_left_2",
+  "parent": "none",
+  "positionX": 260,
+  "positionY": 1207,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "we_did_it_now_what_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "We don't need THIS much Cobaltite, right?",
+  "tasks": [
+    {
+      "description": '"Every last drop counts."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:electrolyse_whats_left_task_0_copy_c13d2e34",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Electrolyse what's left!",
+  "visibility": "NORMAL"
+}

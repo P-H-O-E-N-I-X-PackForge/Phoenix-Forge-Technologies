@@ -1,0 +1,7 @@
+id: phoenix
+display_name: "Phoenix"
+color: FF8833
+icon: "minecraft:beacon"
+enable_if: "conflux:discipline:phoenix | !(conflux:discipline:phoenix | conflux:discipline:sculk | conflux:discipline:sealed_a | conflux:discipline:sealed_b | conflux:discipline:void)"
+chapters:
+  - PHOENIX

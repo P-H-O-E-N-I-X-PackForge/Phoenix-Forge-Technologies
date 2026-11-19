@@ -1,0 +1,26 @@
+{
+  "chapter": "PROGRESSION_2",
+  "description": "",
+  "id": "link_2b8f_2",
+  "link_target": "phoenix_chronicles:mainframes_first_iv_circuits_2",
+  "parent": "none",
+  "positionX": 420,
+  "positionY": 660,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_0b4d_2",
+      "required": 1b
+    },
+    {
+      "id": "hv_circuit_assembler_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

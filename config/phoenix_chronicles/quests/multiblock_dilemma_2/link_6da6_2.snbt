@@ -1,0 +1,26 @@
+{
+  "chapter": "MULTIBLOCK_DILEMMA_2",
+  "description": "",
+  "id": "link_6da6_2",
+  "link_target": "phoenix_chronicles:large_combustion_2",
+  "parent": "none",
+  "positionX": 300,
+  "positionY": 540,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "power_integrated_circuit_2",
+      "required": 1b
+    },
+    {
+      "id": "mainframes_first_iv_circuits_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,43 @@
+{
+  "chapter": "MV_MEDIUM_VOLTAGE_2",
+  "description": "Now that you have some §bAluminium,§r these are a further upgrade to your chests and backpacks. Unlocks another upgrade slot as a bonus.",
+  "id": "q_0db46141978be703_2",
+  "parent": "none",
+  "positionX": 282,
+  "positionY": 683,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_6fca_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 1,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Stronger",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Aluminium Backpack"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_0db46141978be703_task_0_copy_a46af244",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain Aluminium Backpack",
+  "visibility": "NORMAL"
+}

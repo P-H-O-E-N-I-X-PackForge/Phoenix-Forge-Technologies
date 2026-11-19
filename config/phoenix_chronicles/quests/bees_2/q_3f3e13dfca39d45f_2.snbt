@@ -1,0 +1,32 @@
+{
+  "chapter": "BEES_2",
+  "description": "Even stickier, even sweeter! This §6Sticky Resin Bee§r is overflowing with golden goodness.
+
+To obtain this §e bountiful§r friend, you'll need a §6Resin Bee§r and §e4 buckets of honey§r. Prepare for a truly sweet harvest!",
+  "id": "q_3f3e13dfca39d45f_2",
+  "parent": "none",
+  "positionX": 540,
+  "positionY": 380,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_6b61b1831f56abc0_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Ewwww, sticky.",
+  "tasks": [
+    {
+      "description": '"Sticky Resin Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_3f3e13dfca39d45f_task_0_copy_9497d841",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Sticky Resin Bee",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,22 @@
+{
+  "chapter": "UV_ULTIMATE_VOLTAGE_3",
+  "description": "",
+  "id": "link_5232_3",
+  "link_target": "phoenix_chronicles:darmstadtium_3",
+  "parent": "none",
+  "positionX": 450,
+  "positionY": 630,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "fusion_reactor_ii_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

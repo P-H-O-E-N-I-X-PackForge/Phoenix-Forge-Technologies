@@ -1,0 +1,30 @@
+{
+  "chapter": "STARTING_OUT_WITH_LINES_2",
+  "description": "",
+  "icon_item": "gtceu:trinium_dust",
+  "id": "naqline_2",
+  "parent": "none",
+  "positionX": 380,
+  "positionY": 300,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Processing Naquadah",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"trinium dust"',
+      "item_id": "gtceu:trinium_dust",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:naqline_task_0_copy_6989bd4e",
+      "type": "item_check"
+    }
+  ],
+  "title": "NaqLine",
+  "visibility": "NORMAL"
+}

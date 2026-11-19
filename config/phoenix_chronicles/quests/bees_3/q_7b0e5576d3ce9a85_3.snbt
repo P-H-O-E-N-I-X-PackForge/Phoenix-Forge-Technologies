@@ -1,0 +1,30 @@
+{
+  "chapter": "BEES_3",
+  "description": "§o§4KaBoom?§r
+
+§aYes Rico§r, §l§4Boom§r§r!
+
+This one is quite...§o §9explosive§r§r. You better make sure you can handle it.
+
+To obtain it you feed a §6normal bee§r a peice of §ctnt§r.",
+  "id": "q_7b0e5576d3ce9a85_3",
+  "parent": "none",
+  "positionX": 1460,
+  "positionY": 980,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "HEXAGON",
+  "subtitle": "Ka-Boom, with a side of honey.",
+  "tasks": [
+    {
+      "description": '"Creeper Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_7b0e5576d3ce9a85_task_0_copy_fac3a0f3",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Creeper Bee",
+  "visibility": "NORMAL"
+}

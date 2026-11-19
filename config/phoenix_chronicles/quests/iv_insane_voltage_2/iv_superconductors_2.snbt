@@ -1,0 +1,59 @@
+{
+  "chapter": "IV_INSANE_VOLTAGE_2",
+  "description": "These Superconductors will be required for progression during §dLuV§r... when you delve deeper into §bResearch§r or §6Lasers.",
+  "icon_item": "gtceu:samarium_iron_arsenic_oxide_double_wire",
+  "id": "iv_superconductors_2",
+  "parent": "none",
+  "positionX": 270,
+  "positionY": 353,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "rare_earth_2",
+      "required": 1b
+    },
+    {
+      "id": "hssg_coils_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 3,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "So you're telling me an Ivy conducted this Super?",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"samarium iron arsenic oxide single wire"',
+      "item_id": "gtceu:samarium_iron_arsenic_oxide_single_wire",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:iv_superconductors_task_0_copy_dc27f922",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"superconductive honey single wire"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:iv_superconductors_task_1_copy_0a984c09",
+      "type": "item_check"
+    }
+  ],
+  "title": "IV Superconductors",
+  "visibility": "NORMAL"
+}

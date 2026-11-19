@@ -1,0 +1,38 @@
+{
+  "chapter": "UV_ULTIMATE_VOLTAGE_2",
+  "description": "§aHighly Advanced SoC§rs will make crafting §4wetware circuits§r much easier.
+
+The drawback is that the recipe requires UV power, but that's no problem to you, right?",
+  "icon_item": "gtceu:highly_advanced_soc",
+  "id": "highly_advanced_socs_2",
+  "parent": "none",
+  "positionX": 540,
+  "positionY": 360,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "neutroniumdoped_silicon_boule_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Can we get much higher?",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"HASoC"',
+      "item_id": "gtceu:highly_advanced_soc",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:highly_advanced_socs_task_0_copy_bb0a31aa",
+      "type": "item_check"
+    }
+  ],
+  "title": "Highly Advanced SoCs",
+  "visibility": "NORMAL"
+}

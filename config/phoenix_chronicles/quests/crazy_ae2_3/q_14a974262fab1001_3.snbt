@@ -1,0 +1,36 @@
+{
+  "chapter": "CRAZY_AE2_3",
+  "description": "Automation meets awareness! The Signalling Interface detects when set items enter its inventory and emits a redstone signal in response.
+
+- Insert items using automation other than AE2, otherwise they may bypass the interface by instantly moving to the network's storage.
+
+- Requires a Redstone Card upgrade to function.
+
+- With a Fuzzy Card, it emits signal even if the item only fuzzy matches the filter.
+
+- With an Inverter Card, it emits signal when an item not matching the filter is inserted.",
+  "id": "q_14a974262fab1001_3",
+  "parent": "none",
+  "positionX": 180,
+  "positionY": 540,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"signalling interface"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_14a974262fab1001_task_0_copy_5c305042",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain signalling interface",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,175 @@
+{
+  "chapter": "STEAM_AGE_3",
+  "description": "These ores are just a start. GregTech veins are huge, so §2resource scarcity isn't a worry§r. Use your starting §9hv prospector§r to §9find veins§r with a simple right-click and its §5search function§r.
+
+
+---
+
+
+
+§6Gold§r: Common in surface magnetite veins. Crucial for progression (currency, electronics). You'll need a lot.
+
+§7Iron§r: Found in iron veins or basaltic/granitic mineral sand. Essential for early progression (plates, tools, etc.).
+
+
+---
+
+
+
+§fTin§r: Best yield from surface cassiterite veins. Key for many necessary alloys, so you'll revisit these often.
+
+§4Redstone§r: Only in deep ruby veins in the otherworld (deepslate layer, more dangerous). Vital for automation; also yields rare earths and mercury.",
+  "icon_item": "minecraft:iron_ingot",
+  "id": "resources_3",
+  "parent": "none",
+  "positionX": 380,
+  "positionY": 580,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "tools_for_resource_gathering_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 4,
+      "item_id": "minecraft:iron_ingot",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 32,
+      "item_id": "minecraft:redstone",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 4,
+      "item_id": "minecraft:gold_ingot",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 4,
+      "item_id": "phoenixcore:raw_dormant_ember",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 12,
+      "item_id": "minecraft:coal",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 8,
+      "item_id": "minecraft:copper_ingot",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 3,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Resources To Get Started",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 8,
+      "description": '"Cast Iron Ingot"',
+      "item_id": "minecraft:iron_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:resources_task_0_copy_12e8a8d1",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 32,
+      "description": '"redstone_3"',
+      "item_id": "minecraft:redstone",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:resources_task_1_copy_4b54726d",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 32,
+      "description": '"tin ingot"',
+      "item_id": "gtceu:tin_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:resources_task_2_copy_f9886f67",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 4,
+      "description": '"gold ingot"',
+      "item_id": "minecraft:gold_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:resources_task_3_copy_7a0c55b9",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 16,
+      "description": '"raw dormant ember"',
+      "item_id": "phoenixcore:raw_dormant_ember",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:resources_task_4_copy_6631dc31",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 16,
+      "description": '"red alloy ingot"',
+      "item_id": "gtceu:red_alloy_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:resources_task_5_copy_bad51430",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 16,
+      "description": '"coal_3"',
+      "item_id": "minecraft:coal",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:resources_task_6_copy_fb0f1b1e",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 16,
+      "description": '"copper ingot"',
+      "item_id": "minecraft:copper_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:resources_task_7_copy_0aecc18b",
+      "type": "item_check"
+    }
+  ],
+  "title": "Resources",
+  "visibility": "NORMAL"
+}

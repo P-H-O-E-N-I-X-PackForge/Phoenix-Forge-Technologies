@@ -1,0 +1,36 @@
+{
+  "chapter": "BEES_2",
+  "description": "A refined form of the sturdy cobalt, this bee represents a step up in metallic mastery!
+
+To obtain this §8enhanced§r friend, you'll need a §9Cobalt Bee§r and §b4 blocks of raw cobalite§r.",
+  "id": "q_57073ee4206ac1ae_2",
+  "parent": "none",
+  "positionX": 1260,
+  "positionY": 500,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_397edaefd995a733_2",
+      "required": 1b
+    },
+    {
+      "id": "q_478ba07594c3f733_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Are you so weak you need it lite?",
+  "tasks": [
+    {
+      "description": '"Cobaltite Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_57073ee4206ac1ae_task_0_copy_ed77f1ac",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Cobaltite Bee",
+  "visibility": "NORMAL"
+}

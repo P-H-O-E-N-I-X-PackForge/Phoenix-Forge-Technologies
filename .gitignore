@@ -63,3 +63,4 @@ mixin.out/
 build/
 .pakku/remote/
 .pakku/shelf/
+/kubejs_migration_backup/

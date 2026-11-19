@@ -1,0 +1,71 @@
+{
+  "chapter": "ORE_GENERATION_2",
+  "description": "This one's nothing but a meme. It's literally called a Lubricant vein.
+
+With that being said, Lubricant is always useful for your §eCutting Machines§r to keep your factory running smoothly.",
+  "icon_item": "gtceu:soapstone_ore",
+  "id": "soapstone_2",
+  "parent": "none",
+  "positionX": 220,
+  "positionY": 660,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ore_generation_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Source of Lubricant",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw soapstone"',
+      "item_id": "gtceu:raw_soapstone",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:soapstone_task_0_copy_a32e17e2",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw talc"',
+      "item_id": "gtceu:raw_talc",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:soapstone_task_1_copy_dc9334f8",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw glauconite sand"',
+      "item_id": "gtceu:raw_glauconite_sand",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:soapstone_task_2_copy_e7f65ae7",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw pentlandite"',
+      "item_id": "gtceu:raw_pentlandite",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:soapstone_task_3_copy_a7f5f391",
+      "type": "item_check"
+    }
+  ],
+  "title": "Soapstone",
+  "visibility": "NORMAL"
+}

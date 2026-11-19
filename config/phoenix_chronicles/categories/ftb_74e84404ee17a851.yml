@@ -1,0 +1,7 @@
+id: ftb_74e84404ee17a851
+display_name: "Processing Lines"
+parent: phoenix
+chapters:
+  - STARTING_OUT_WITH_LINES
+  - HOSTILE_NEURAL_NETWORKS
+  - BEES

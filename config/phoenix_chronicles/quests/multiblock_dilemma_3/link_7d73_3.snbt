@@ -1,0 +1,22 @@
+{
+  "chapter": "MULTIBLOCK_DILEMMA_3",
+  "description": "",
+  "id": "link_7d73_3",
+  "link_target": "phoenix_chronicles:one_hundred_million_pressure_cookers_3",
+  "parent": "none",
+  "positionX": 180,
+  "positionY": 420,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "first_hv_circuits_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

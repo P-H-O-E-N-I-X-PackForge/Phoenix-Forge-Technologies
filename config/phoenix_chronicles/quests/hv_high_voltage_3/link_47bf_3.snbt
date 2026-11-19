@@ -1,0 +1,30 @@
+{
+  "chapter": "HV_HIGH_VOLTAGE_3",
+  "description": "",
+  "id": "link_47bf_3",
+  "link_target": "phoenix_chronicles:first_ev_circuits_3",
+  "parent": "none",
+  "positionX": 900,
+  "positionY": 462,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "blue_alloy_3",
+      "required": 1b
+    },
+    {
+      "id": "link_2583_3",
+      "required": 1b
+    },
+    {
+      "id": "the_cleanroom_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

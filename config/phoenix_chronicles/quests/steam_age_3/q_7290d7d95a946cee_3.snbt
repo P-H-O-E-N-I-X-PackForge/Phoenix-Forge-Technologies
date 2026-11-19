@@ -1,0 +1,104 @@
+{
+  "chapter": "STEAM_AGE_3",
+  "description": 'The Steam Seperator is a machine that uses steam to spin §4impure dusts§r into §auseable dusts§r. Also wonderfully pairs with the steam grinder and is why they are often used together.
+
+A major benefit to steam multiblocks is that they §bparallel§r recipes. This lets you run recipes many times faster than even your electric machines can handle. With this, you should be running these multis §6well into late HV§r.
+
+
+Because of this, its time to spin, spin, spin.
+
+
+
+---
+
+
+
+"You find the traditional method of sieving resources §acalming and relaxing§r, however it has started to cost a §ctoll on your health§r. Deciding to §9not harm yourself further§r, you ponder a §anew way to separate items, a way to sieve them§r.
+
+You think about the other machines you\'ve created and decide to put to use your §3steam§r. You design a machine with hundreds of tiny holes in a chamber with a slotted bottom leading to separate boxes on a grid pattern.
+
+It shoots steam at §dhigh speeds§r around the machine in such a manner it separates the resources similar to how people use to §6pan for gold§r."',
+  "id": "q_7290d7d95a946cee_3",
+  "parent": "none",
+  "positionX": 1060,
+  "positionY": 660,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "steam_production_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 4,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "You Spin Me Right Round Baby",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"steam separator"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_7290d7d95a946cee_task_0_copy_09cc4b1d",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 16,
+      "description": '"Steam Machine Casing"',
+      "item_id": "gtceu:steam_machine_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_7290d7d95a946cee_task_1_copy_81533c70",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Steam Output Bus"',
+      "item_id": "gtceu:steam_output_bus",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_7290d7d95a946cee_task_2_copy_ff56a81a",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Steam Input Bus"',
+      "item_id": "gtceu:steam_input_bus",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_7290d7d95a946cee_task_3_copy_a23dc6f8",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Steam Input Hatch"',
+      "item_id": "gtceu:steam_input_hatch",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_7290d7d95a946cee_task_4_copy_298f0d25",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain steam separator",
+  "visibility": "NORMAL"
+}

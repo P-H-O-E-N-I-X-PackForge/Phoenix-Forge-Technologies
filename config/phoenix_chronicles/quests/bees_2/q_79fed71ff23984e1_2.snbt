@@ -1,0 +1,24 @@
+{
+  "chapter": "BEES_2",
+  "description": "You need to turn the §7skeletal bee§r into a §cZomBee§r with §4256 rotten flesh§r to obtain this one.",
+  "id": "q_79fed71ff23984e1_2",
+  "parent": "none",
+  "positionX": 1380,
+  "positionY": 900,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Braiiiiinssss!!!",
+  "tasks": [
+    {
+      "description": '"Zombie Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_79fed71ff23984e1_task_0_copy_527aa9d0",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Zombie Bee",
+  "visibility": "NORMAL"
+}

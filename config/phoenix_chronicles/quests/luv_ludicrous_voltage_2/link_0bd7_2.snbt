@@ -1,0 +1,38 @@
+{
+  "chapter": "LUV_LUDICROUS_VOLTAGE_2",
+  "description": "",
+  "id": "link_0bd7_2",
+  "link_target": "phoenix_chronicles:polybenzimidazole_2",
+  "parent": "none",
+  "positionX": 630,
+  "positionY": 480,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "upgrading_your_ebf_iii_2",
+      "required": 1b
+    },
+    {
+      "id": "phenol_2",
+      "required": 1b
+    },
+    {
+      "id": "nitric_acid_2",
+      "required": 1b
+    },
+    {
+      "id": "ammonia_2",
+      "required": 1b
+    },
+    {
+      "id": "large_chemical_reactor_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

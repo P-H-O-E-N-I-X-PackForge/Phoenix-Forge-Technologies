@@ -1,0 +1,71 @@
+{
+  "chapter": "ORE_GENERATION_2",
+  "description": "An excellent Iron-Copper hybrid vein.
+
+Chalcopyrite will play an integral role in the late game, when you're looking to get your hands on some Platinum Group Sludge.",
+  "icon_item": "gtceu:pyrite_ore",
+  "id": "pyrite_2",
+  "parent": "none",
+  "positionX": 580,
+  "positionY": 220,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ore_generation_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Source of Copper, Iron",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw chalcopyrite"',
+      "item_id": "gtceu:raw_chalcopyrite",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:pyrite_task_0_copy_0cfaa72e",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw iron"',
+      "item_id": "minecraft:raw_iron",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:pyrite_task_1_copy_754f2a77",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw pyrite"',
+      "item_id": "gtceu:raw_pyrite",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:pyrite_task_2_copy_fa495c85",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw copper"',
+      "item_id": "minecraft:raw_copper",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:pyrite_task_3_copy_9d4d759c",
+      "type": "item_check"
+    }
+  ],
+  "title": "Pyrite",
+  "visibility": "NORMAL"
+}

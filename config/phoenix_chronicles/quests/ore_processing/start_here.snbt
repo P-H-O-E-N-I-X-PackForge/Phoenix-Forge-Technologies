@@ -1,0 +1,33 @@
+{
+  "chapter": "ORE_PROCESSING",
+  "description": "Hello! You're probably looking to set up §abasic ore processing§r. This quest line will try to guide you through the necessary motions. As always, it's §6important§r to make the disclaimer that this isn't the only §o\"meta\"§r way to process your ores - a strong ore processing facility will treat each ore depending on the demands of your §bGregTech§r factory. We emphasise that you shouldn't take this guide as gospel.
+
+Ready to get §2into the weeds§r?",
+  "icon_item": "gtceu:gold_ore",
+  "id": "start_here",
+  "parent": "none",
+  "positionX": 340,
+  "positionY": 247,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ore_processing_part_two",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "From one Ore, a great many dusts shall flow...",
+  "tasks": [
+    {
+      "description": '"One small step for Ore..."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:start_here_task_0",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Start here!",
+  "visibility": "NORMAL"
+}

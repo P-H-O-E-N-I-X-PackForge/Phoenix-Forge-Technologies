@@ -1,0 +1,26 @@
+{
+  "chapter": "PROGRESSION_2",
+  "description": "",
+  "id": "link_0b48_2",
+  "link_target": "phoenix_chronicles:wetware_mainframe_the_uhv_circuit_2",
+  "parent": "none",
+  "positionX": 740,
+  "positionY": 980,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "data_module_2",
+      "required": 1b
+    },
+    {
+      "id": "link_5197_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

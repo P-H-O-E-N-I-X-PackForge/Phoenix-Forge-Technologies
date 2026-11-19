@@ -1,0 +1,34 @@
+{
+  "chapter": "BEES_3",
+  "description": "A fascinating evolution, capturing the ancient essence of preserved life!
+
+This §eAmber Bee§r hums with a §6fossilized glow§r, a true relic of the past.
+
+To obtain this §6precious§r friend, you'll need a §6Resin Bee§r and §f168 styrene butadiene pulp§r.",
+  "id": "q_18f41b5c4bd2060b_3",
+  "parent": "none",
+  "positionX": 540,
+  "positionY": 300,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_6b61b1831f56abc0_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Trapping mobs for their DNA? No, it's because they are pretty.",
+  "tasks": [
+    {
+      "description": '"Amber Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_18f41b5c4bd2060b_task_0_copy_40a26b52",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Amber Bee",
+  "visibility": "NORMAL"
+}

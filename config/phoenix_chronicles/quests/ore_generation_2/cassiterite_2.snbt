@@ -1,0 +1,47 @@
+{
+  "chapter": "ORE_GENERATION_2",
+  "description": "A pure, very rich Tin vein - excellent for early game. You'll be over the moon to find one of these in the §6Steam Age§r.",
+  "icon_item": "gtceu:cassiterite_ore",
+  "id": "cassiterite_2",
+  "parent": "none",
+  "positionX": 700,
+  "positionY": 340,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ore_generation_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "#1 Source of Tin",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw tin"',
+      "item_id": "gtceu:raw_tin",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:cassiterite_task_0_copy_a58a5526",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw cassiterite"',
+      "item_id": "gtceu:raw_cassiterite",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:cassiterite_task_1_copy_cd1d0f96",
+      "type": "item_check"
+    }
+  ],
+  "title": "Cassiterite",
+  "visibility": "NORMAL"
+}

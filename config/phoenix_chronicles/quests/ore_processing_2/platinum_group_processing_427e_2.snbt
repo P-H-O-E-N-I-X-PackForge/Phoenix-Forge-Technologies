@@ -1,0 +1,46 @@
+{
+  "chapter": "ORE_PROCESSING_2",
+  "description": "You'll want to send off the following ores to §aPlatinum Group Processing§r:
+
+- Purified Chalcopyrite Ore
+- Purified Tetrahedrite Ore
+- Purified Chalcocite Ore
+- Purified Bornite Ore
+- Purified Sheldonite Ore
+- Purified Pentlandite Ore
+
+Treat these ores with §eNitric Acid§r to receive your §5Platinum Group sludge§r, alongside a Sulfuric byproduct fluid. What you do with these §boutputs§r... is up to you to figure out!
+
+§8(Hint: It's in the EV chapter.)",
+  "icon_item": "gtceu:platinum_group_sludge_dust",
+  "id": "platinum_group_processing_427e_2",
+  "parent": "none",
+  "positionX": 180,
+  "positionY": 727,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "weve_got_some_purified_ore_whats_next_2",
+      "required": 1b
+    },
+    {
+      "id": "platinum_group_processing_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Quite the rabbit hole to jump down...",
+  "tasks": [
+    {
+      "description": '"The Entire Platline In 50 Hours"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:platinum_group_processing_427e_task_0_copy_c98ca419",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Platinum Group Processing",
+  "visibility": "NORMAL"
+}

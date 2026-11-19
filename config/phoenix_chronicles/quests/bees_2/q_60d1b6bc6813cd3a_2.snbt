@@ -1,0 +1,34 @@
+{
+  "chapter": "BEES_2",
+  "description": "A shimmer of pure magic, captured in a buzzing form!
+
+This §5Arcane Crystal Bee§r hums with ancient energies, a true conduit of mystical power.
+
+To obtain this §b enchanted§r friend, you'll need §54 blocks of arcane crystal§r. Prepare to unlock hidden secrets!",
+  "id": "q_60d1b6bc6813cd3a_2",
+  "parent": "none",
+  "positionX": 1420,
+  "positionY": 580,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_397edaefd995a733_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "I do indeed love crystals, and this one is arcane!!!!",
+  "tasks": [
+    {
+      "description": '"Arcane Crystal Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_60d1b6bc6813cd3a_task_0_copy_30aeed11",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Arcane Crystal Bee",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "BEES_2",
+  "description": "A flexible and natural home, perfect for your buzzing friends!
+
+To craft this §a simple§r nest, you'll need a §6wooden sword§r and §2sugarcane§r. It's a sweet spot to start your apiary!",
+  "id": "q_3c77208b91d20e31_2",
+  "parent": "none",
+  "positionX": 580,
+  "positionY": 980,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "HEXAGON",
+  "subtitle": "This seems like a nice home.",
+  "tasks": [
+    {
+      "description": '"Reed Nest"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_3c77208b91d20e31_task_0_copy_6be58b5c",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Reed Nest",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,59 @@
+{
+  "chapter": "IV_INSANE_VOLTAGE_3",
+  "description": "The §aHPIC§r unlocks §3IV Energy Hatches§r and §3Dynamos§r... You know the drill!
+
+Making an §3IV Chemical Reactor§r is §doptional§r. You can craft this with a §3Large Chemical Reactor§r if you wish.
+
+If you wish to automate your LCR with patterns, circle back to the P2P Tunnel Quest for more information.",
+  "icon_item": "gtceu:hpic_chip",
+  "id": "high_power_integrated_circuit_3",
+  "parent": "none",
+  "positionX": 540,
+  "positionY": 533,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "upgrading_your_ebf_iii_3",
+      "required": 1b
+    },
+    {
+      "id": "indium_3",
+      "required": 1b
+    },
+    {
+      "id": "iv_assembler_3",
+      "required": 1b
+    },
+    {
+      "id": "large_chemical_reactor_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 1,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"HPIC Chip"',
+      "item_id": "gtceu:hpic_chip",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:high_power_integrated_circuit_task_0_copy_3505529f",
+      "type": "item_check"
+    }
+  ],
+  "title": "High Power Integrated Circuit",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "HEATING_COILS_2",
+  "description": "",
+  "id": "link_7189_2",
+  "link_target": "phoenix_chronicles:tritanium_2",
+  "parent": "none",
+  "positionX": 1020,
+  "positionY": 260,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "duranium_2",
+      "required": 1b
+    },
+    {
+      "id": "fusion_reactor_ii_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

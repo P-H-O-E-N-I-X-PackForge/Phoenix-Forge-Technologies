@@ -1,0 +1,52 @@
+{
+  "chapter": "ORE_PROCESSING_2",
+  "description": "The Electromagnetic Separator is an interesting machine that skips §6two processing stages§r, but usually returns §2unique§r byproducts that aren't usually too simple to obtain. You'll need to process down pure dusts to use this - so §bmake sure§r you route any desired ores correctly.
+
+---
+
+
+You may §bappreciate§r performing this stage of processing on the following ores:
+
+- Bastnasite Ore §7(This is particularly strong for Neodymium!)§r
+- Naquadah Ore §7(The Enriched Naquadah byproduct is very powerful!)§r
+- Nickel Ore
+- Tin Ore
+- Goethite Ore
+- Hematite Ore
+- Chromite Ore
+- Ilmenite Ore
+- Pyrite Ore
+- Yellow Limonite Ore
+- Glauconite Sand Ore
+- Magnetite Ore
+- Vanadium Magnetite Ore
+- Granitic Mineral Sand Ore
+- Basaltic Mineral Sand Ore",
+  "icon_item": "gtceu:lv_electromagnetic_separator",
+  "id": "electromagnetic_separator_2",
+  "parent": "none",
+  "positionX": 220,
+  "positionY": 887,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "weve_got_some_purified_ore_whats_next_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Maximising Naquadah",
+  "tasks": [
+    {
+      "description": '"I\'m harnessing the power of magnetism!"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:electromagnetic_separator_task_0_copy_fd197c3c",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Electromagnetic Separator",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,30 @@
+{
+  "chapter": "UV_ULTIMATE_VOLTAGE_2",
+  "description": "",
+  "id": "link_395b_2",
+  "link_target": "phoenix_chronicles:mass_data_storage_2",
+  "parent": "none",
+  "positionX": 270,
+  "positionY": 450,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "assembly_line_2",
+      "required": 1b
+    },
+    {
+      "id": "luv_superconductors_2",
+      "required": 1b
+    },
+    {
+      "id": "iv_superconductors_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

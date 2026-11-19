@@ -1,0 +1,147 @@
+{
+  "chapter": "STEAM_AGE_2",
+  "description": "The §6Large Steam Compressor§r uses steam pressure to quickly compress weaker materials, especially §aRubber§r. It's a bit pricey on fiery bronze, but I §a§lHIGHLY§r recommend it§r. Maybe you'll find other uses!
+
+(A word to the wise, you can make dense steel plates in a singleblock compressor)
+
+
+---
+
+
+
+\"While pondering primitive compression on a found notepad, an epiphany strikes! You could use steam from your boilers to compress items, similar to §1§lHydraulics§r!\"",
+  "id": "large_steam_compressor_2",
+  "optional": 1b,
+  "parent": "none",
+  "positionX": 500,
+  "positionY": 700,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 4,
+      "item_id": "phoenixcore:fiery_bronze_ingot",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 4,
+      "item_id": "gtceu:rubber_plate",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 2,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Under Pressure",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Large Steam Compressor"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_0_copy_ed23a390",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Steam Input Bus"',
+      "item_id": "gtceu:steam_input_bus",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_1_copy_658ae3fc",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Steam Input Hatch"',
+      "item_id": "gtceu:steam_input_hatch",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_2_copy_05a4b214",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Steam Output Bus"',
+      "item_id": "gtceu:steam_output_bus",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_3_copy_075513be",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Bronze Firebox Casing"',
+      "item_id": "gtceu:bronze_firebox_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_4_copy_0cc3ec4d",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 4,
+      "description": '"Bricked Bronze Casing"',
+      "item_id": "gtceu:bronze_brick_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_5_copy_582e10c4",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Bronze Machine Casing"',
+      "item_id": "gtceu:bronze_machine_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_6_copy_1c3f4fb4",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 22,
+      "description": '"Industrial Steam Casing"',
+      "item_id": "gtceu:industrial_steam_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_7_copy_fb83c356",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 16,
+      "description": '"Steam Machine Casing"',
+      "item_id": "gtceu:steam_machine_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_8_copy_f29e2a31",
+      "type": "item_check"
+    }
+  ],
+  "title": "Large Steam Compressor",
+  "visibility": "NORMAL"
+}

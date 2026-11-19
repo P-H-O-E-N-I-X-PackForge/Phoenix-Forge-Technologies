@@ -1,0 +1,26 @@
+{
+  "chapter": "MULTIBLOCK_DILEMMA_3",
+  "description": "",
+  "id": "link_5a1f_3",
+  "link_target": "phoenix_chronicles:the_cleanroom_3",
+  "parent": "none",
+  "positionX": 660,
+  "positionY": 180,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "polyethylene_3",
+      "required": 1b
+    },
+    {
+      "id": "advanced_circuit_assembler_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

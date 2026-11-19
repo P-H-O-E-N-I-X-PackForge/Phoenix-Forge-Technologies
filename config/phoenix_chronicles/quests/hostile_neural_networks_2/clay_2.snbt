@@ -1,0 +1,25 @@
+{
+  "chapter": "HOSTILE_NEURAL_NETWORKS_2",
+  "description": "Check out here to get yourself some clay",
+  "icon_item": "minecraft:clay",
+  "id": "clay_2",
+  "parent": "none",
+  "positionX": 180,
+  "positionY": 340,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Building The Base",
+  "tasks": [
+    {
+      "description": '"clay"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:clay_task_0_copy_3f11872e",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Clay",
+  "visibility": "NORMAL"
+}

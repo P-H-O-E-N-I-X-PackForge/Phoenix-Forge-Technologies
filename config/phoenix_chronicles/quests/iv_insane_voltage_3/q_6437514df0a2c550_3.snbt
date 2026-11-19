@@ -1,0 +1,47 @@
+{
+  "chapter": "IV_INSANE_VOLTAGE_3",
+  "description": "These allow the crafts you run in the §3assembler matrix§r to run in tandem, letting them complete even faster!
+
+The general advice towards the amount you want in a §67 cubed matrix§r is §l§990 of these§r with the rest being filled up with pattern and §95 speed cores§r.
+
+You can also change the amount of these versus pattern cores as they are not locked to a certain number.",
+  "id": "q_6437514df0a2c550_3",
+  "parent": "none",
+  "positionX": 570,
+  "positionY": 833,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_207036e606b325de_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 2,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Parallel for your crafts!",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"assembler matrix crafter"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_6437514df0a2c550_task_0_copy_2bdd441c",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain assembler matrix crafter",
+  "visibility": "NORMAL"
+}

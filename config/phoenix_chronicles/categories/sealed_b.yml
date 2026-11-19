@@ -1,0 +1,7 @@
+id: sealed_b
+display_name: "Sealed B"
+color: 8A8F99
+icon: "minecraft:sculk"
+enable_if: "conflux:discipline:sealed_b | !(conflux:discipline:phoenix | conflux:discipline:sculk | conflux:discipline:sealed_a | conflux:discipline:sealed_b | conflux:discipline:void)"
+chapters:
+  - SEALED_B

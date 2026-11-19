@@ -1,0 +1,34 @@
+{
+  "chapter": "BEES_2",
+  "description": "The §bSuper Factory§r bee is a bit of a §ememe§r.
+
+It gives you §bsfm§r cables to make upgrading your factory a §abit easier§r.
+
+To obtain it, you need §232§r sfm cables.",
+  "id": "q_70b6dd75a26d1888_2",
+  "parent": "none",
+  "positionX": 1340,
+  "positionY": 580,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_397edaefd995a733_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Supaman!",
+  "tasks": [
+    {
+      "description": '"Supa Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_70b6dd75a26d1888_task_0_copy_4b6bf6c8",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Supa Bee",
+  "visibility": "NORMAL"
+}

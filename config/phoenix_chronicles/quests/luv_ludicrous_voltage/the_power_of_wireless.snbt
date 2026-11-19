@@ -1,0 +1,39 @@
+{
+  "chapter": "LUV_LUDICROUS_VOLTAGE",
+  "description": "The §aWireless Connector§r will help with logistics, giving §9Wireless Transfer§r for your ME Network with unlimited range. The energy cost scales exponentially with transfer distance.",
+  "id": "the_power_of_wireless",
+  "parent": "none",
+  "positionX": 497,
+  "positionY": 685,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_4e99",
+      "required": 1b
+    },
+    {
+      "id": "quantum_tunnel",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "To infinity, and beyond!",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"wireless connect"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:the_power_of_wireless_task_0",
+      "type": "item_check"
+    }
+  ],
+  "title": "The Power of Wireless",
+  "visibility": "NORMAL"
+}

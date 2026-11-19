@@ -1,0 +1,30 @@
+{
+  "chapter": "BEES_2",
+  "description": "",
+  "id": "q_712305eb0864aa46_2",
+  "parent": "none",
+  "positionX": 740,
+  "positionY": 820,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_0b48f84041109121_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Wanna be a ranch hand?",
+  "tasks": [
+    {
+      "description": '"Rancher Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_712305eb0864aa46_task_0_copy_4ded6ca0",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Rancher Bee",
+  "visibility": "NORMAL"
+}

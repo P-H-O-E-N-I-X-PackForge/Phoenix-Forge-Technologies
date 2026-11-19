@@ -1,0 +1,58 @@
+{
+  "chapter": "ORE_GENERATION_2",
+  "description": "The most consistent source of Lead and Silver.",
+  "icon_item": "gtceu:galena_ore",
+  "id": "galena_2",
+  "parent": "none",
+  "positionX": 180,
+  "positionY": 420,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ore_generation_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Source of Lead, Silver",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw galena"',
+      "item_id": "gtceu:raw_galena",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:galena_task_0_copy_e2111fa4",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw silver"',
+      "item_id": "gtceu:raw_silver",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:galena_task_1_copy_fabb3d1d",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw lead"',
+      "item_id": "gtceu:raw_lead",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:galena_task_2_copy_d26bb213",
+      "type": "item_check"
+    }
+  ],
+  "title": "Galena",
+  "visibility": "NORMAL"
+}

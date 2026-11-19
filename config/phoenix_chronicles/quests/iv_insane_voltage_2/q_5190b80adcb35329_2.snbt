@@ -1,0 +1,47 @@
+{
+  "chapter": "IV_INSANE_VOLTAGE_2",
+  "description": "These speed cores allow the speeds in the §3assembler matrix§r to increase. The maximum benefit is §95§r, so don't make more as they will just be taking up space.
+
+As fewer of these are needed, the craft to make them is a lot more expensive.
+
+However, I highly suggest you make them.",
+  "id": "q_5190b80adcb35329_2",
+  "parent": "none",
+  "positionX": 690,
+  "positionY": 833,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_207036e606b325de_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 2,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Kicking up the speed of your crafts!",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"assembler matrix speed"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_5190b80adcb35329_task_0_copy_93d663d1",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain assembler matrix speed",
+  "visibility": "NORMAL"
+}

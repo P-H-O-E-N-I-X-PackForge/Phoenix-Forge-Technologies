@@ -1,0 +1,22 @@
+{
+  "chapter": "UV_ULTIMATE_VOLTAGE_3",
+  "description": "",
+  "id": "link_5bb6_3",
+  "link_target": "phoenix_chronicles:advanced_hpca_components_3",
+  "parent": "none",
+  "positionX": 540,
+  "positionY": 450,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "first_uv_circuits_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

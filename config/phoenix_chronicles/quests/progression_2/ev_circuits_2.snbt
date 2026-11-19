@@ -1,0 +1,33 @@
+{
+  "chapter": "PROGRESSION_2",
+  "description": "Circuits along this line are §5EV§r, and are interchangeable in recipes.
+
+The pattern stays the same: the rightmost circuit comes in §dlarger quantities§r and is overall §aeasier§r to produce.",
+  "hide_dep_line": 1b,
+  "icon_item": "gtceu:ev_machine_casing",
+  "id": "ev_circuits_2",
+  "parent": "none",
+  "positionX": 180,
+  "positionY": 580,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_39c4_2",
+      "required": 1b
+    },
+    {
+      "id": "link_0b4d_2",
+      "required": 1b
+    },
+    {
+      "id": "link_629e_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "§5EV§r Circuits",
+  "visibility": "NORMAL"
+}

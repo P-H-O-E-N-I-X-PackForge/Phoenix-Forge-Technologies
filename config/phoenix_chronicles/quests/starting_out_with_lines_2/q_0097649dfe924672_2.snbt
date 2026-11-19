@@ -1,0 +1,28 @@
+{
+  "chapter": "STARTING_OUT_WITH_LINES_2",
+  "description": "Enter the intricate world of §bPetrochemistry§r! This vast field transforms §oCarbon Compounds§r (like §eOil§r and §eWood Byproducts§r) into precise §aChemicals§r. These are vital for crafting everything from advanced §dPlastics§r to durable §dEpoxy Resins§r.
+
+Your first breakthrough: producing §aEthylene§r. This essential building block will allow you to synthesize your first plastic: §aPolyethylene§r!
+
+§r§l§6Pro Tip:§r Petrochemistry can feel overwhelming. Instead of exploring every oil's uses, §r§o§6focus on the recipes for the product you NEED.§r§o §6Build by demand!§r",
+  "id": "q_0097649dfe924672_2",
+  "parent": "none",
+  "positionX": 260,
+  "positionY": 380,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Petrochem!",
+  "tasks": [
+    {
+      "description": '"Oily"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_0097649dfe924672_task_0_copy_55293303",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Oily",
+  "visibility": "NORMAL"
+}

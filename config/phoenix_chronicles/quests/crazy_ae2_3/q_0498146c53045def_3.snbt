@@ -1,0 +1,25 @@
+{
+  "chapter": "CRAZY_AE2_3",
+  "description": "Some machines—especially in modpacks with GregTech or other tech-heavy mods—feature recipes with a probability of success. Automating these can be tricky, as failed crafts might waste resources or clog your system.
+
+Crazy AE2 Addons introduces tools specifically designed to handle such scenarios, allowing for reliable and intelligent automation of chance-based recipes.",
+  "id": "q_0498146c53045def_3",
+  "parent": "none",
+  "positionX": 220,
+  "positionY": 420,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "description": '"Chanced Recipes"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_0498146c53045def_task_0_copy_c4fc9428",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Chanced Recipes",
+  "visibility": "NORMAL"
+}

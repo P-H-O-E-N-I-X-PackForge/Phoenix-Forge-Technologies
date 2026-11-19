@@ -1,0 +1,37 @@
+{
+  "chapter": "ORE_PROCESSING",
+  "description": "As mentioned in the main sections of this quest book, this §5Indium setup§r has a limited lifetime, so don't stress over optimising every last detail.
+
+Simply mix §dPurified Galena§r and §eSphalerite§r together with some §aSulfuric Acid§r to obtain §9Indium Concentrate§r, then combine with Aluminium Dust in a Chemical Reactor for your prize!",
+  "icon_item": "gtceu:indium_dust",
+  "id": "indium_processing",
+  "parent": "none",
+  "positionX": 501,
+  "positionY": 728,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "weve_got_some_purified_ore_whats_next",
+      "required": 1b
+    },
+    {
+      "id": "indium",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Getting your first Indium has never been so fun.",
+  "tasks": [
+    {
+      "description": '"I won\'t get too attached to my Indium setup."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:indium_processing_task_0",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Indium Processing",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,62 @@
+{
+  "chapter": "ORE_GENERATION_2",
+  "description": "Hey, anyone remember Forestry?
+
+This is pretty much the one vein you want to tap in for Phosphorus - which requires quite a few steps of processing to obtain.
+
+Pyrochlore will eventually become extremely valuable, as it's a good source of Niobium.",
+  "icon_item": "gtceu:apatite_ore",
+  "id": "apatite_2",
+  "parent": "none",
+  "positionX": 500,
+  "positionY": 780,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ore_generation_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Source of Calcium, Phosphorus, Niobium",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw apatite"',
+      "item_id": "gtceu:raw_apatite",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:apatite_task_0_copy_7b24092a",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw tricalcium phosphate"',
+      "item_id": "gtceu:raw_tricalcium_phosphate",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:apatite_task_1_copy_6c5efe67",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw pyrochlore"',
+      "item_id": "gtceu:raw_pyrochlore",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:apatite_task_2_copy_a80b4a7c",
+      "type": "item_check"
+    }
+  ],
+  "title": "Apatite",
+  "visibility": "NORMAL"
+}

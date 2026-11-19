@@ -1,0 +1,95 @@
+{
+  "chapter": "IV_INSANE_VOLTAGE_2",
+  "description": "Better §aSMDs§r? SMDs that'll unlock far cheaper §7- §8and faster §7-§r Circuit recipes? We're sold!
+
+These'll require Alloys that you haven't made yet, most of which will be commonly used in §dLuV§r and onwards. Get on it!
+
+Whilst you don't need these right now, §aAdvanced SMDs§r will become a hard requirement for the §dCrystal§r Circuit line. Note that using these in your current circuits will §2halve§r the recipe duration.",
+  "icon_item": "gtceu:advanced_smd_transistor",
+  "id": "advanced_smds_2",
+  "parent": "none",
+  "positionX": 270,
+  "positionY": 443,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "hssg_coils_2",
+      "required": 1b
+    },
+    {
+      "id": "polybenzimidazole_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 1,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Advanced SMD Transistor"',
+      "item_id": "gtceu:advanced_smd_transistor",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:advanced_smds_task_0_copy_8b8cb1ac",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Advanced SMD Resistor"',
+      "item_id": "gtceu:advanced_smd_resistor",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:advanced_smds_task_1_copy_ca013d7c",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Advanced SMD Capacitor"',
+      "item_id": "gtceu:advanced_smd_capacitor",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:advanced_smds_task_2_copy_778070f1",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Advanced SMD Diode"',
+      "item_id": "gtceu:advanced_smd_diode",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:advanced_smds_task_3_copy_16bcd943",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Advanced SMD Inductor"',
+      "item_id": "gtceu:advanced_smd_inductor",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:advanced_smds_task_4_copy_288ba556",
+      "type": "item_check"
+    }
+  ],
+  "title": "Advanced SMDs",
+  "visibility": "NORMAL"
+}

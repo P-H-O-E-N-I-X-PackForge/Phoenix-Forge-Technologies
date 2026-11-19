@@ -1,0 +1,12 @@
+{
+  "showDevInfoByDefault": true,
+  "showFlagDisabledChapters": true,
+  "showFlagDisabledQuests": true,
+  "generateMdSidecarFiles": false,
+  "devModeDisabled": false,
+  "autoRegisterScreens": false,
+  "lastChapter": "GENESIS",
+  "taskInspectorW": -1,
+  "taskRewardW": -1,
+  "alwaysProfilerEnabled": false
+}

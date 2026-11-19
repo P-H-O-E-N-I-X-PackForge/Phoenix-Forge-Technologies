@@ -1,0 +1,34 @@
+{
+  "chapter": "BEES_2",
+  "description": "§aEwww§r, no one wants§2 toe paz§r!
+
+§cWait§r, that's §d§onot§r§r what you said? §4My bad§r, sorry about §athat§r.
+
+To obtain this bee you need 4 raw blocks of §2topaz§r.",
+  "id": "q_5c091e253fcf038e_2",
+  "parent": "none",
+  "positionX": 700,
+  "positionY": 500,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_397edaefd995a733_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Toe Paz? Is that what you said?",
+  "tasks": [
+    {
+      "description": '"Topaz Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_5c091e253fcf038e_task_0_copy_6df73929",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Topaz Bee",
+  "visibility": "NORMAL"
+}

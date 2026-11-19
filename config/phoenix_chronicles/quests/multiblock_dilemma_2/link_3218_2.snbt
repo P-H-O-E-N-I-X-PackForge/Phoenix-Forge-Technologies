@@ -1,0 +1,26 @@
+{
+  "chapter": "MULTIBLOCK_DILEMMA_2",
+  "description": "",
+  "id": "link_3218_2",
+  "link_target": "phoenix_chronicles:multiblock_miner_2",
+  "parent": "none",
+  "positionX": 780,
+  "positionY": 300,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "tungsten_2",
+      "required": 1b
+    },
+    {
+      "id": "ev_assembler_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

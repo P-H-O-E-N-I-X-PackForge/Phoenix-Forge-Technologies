@@ -1,0 +1,32 @@
+{
+  "enabled": {
+    "value": true,
+    "category": "General Settings",
+    "description": "Enable or disable the welcome message"
+  },
+  "welcomeMessage": {
+    "value": "Welcome to Phoenix Forge Technologies! I hope you enjoy the pack! Report any issues on the discord or github.",
+    "category": "General Settings",
+    "description": "The message to be displayed when a player joins the game for the first time"
+  },
+  "welcomeMessageColor": {
+    "value": 16711680,
+    "category": "Chat",
+    "description": "The RGB color code for the welcome message."
+  },
+  "clickableUrl": {
+    "value": "https://discord.gg/KBNst7hZ4C",
+    "category": "General Settings",
+    "description": "The URL to be opened when the player clicks the link"
+  },
+  "clickhere": {
+    "value": "\u00a7^[Discord Link]",
+    "category": "General Settings",
+    "description": "clickable text"
+  },
+  "clickableTextColor": {
+    "value": 15631086,
+    "category": "Chat",
+    "description": "The RGB color code for the clickable text '[Click here]"
+  }
+}

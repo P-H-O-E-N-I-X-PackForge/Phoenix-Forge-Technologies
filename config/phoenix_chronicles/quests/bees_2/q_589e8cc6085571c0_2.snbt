@@ -1,0 +1,38 @@
+{
+  "chapter": "BEES_2",
+  "description": "From the deepest, darkest corners, a new vibration emerges!
+
+This §8Sculk Bee§r hums with an eerie, §bpulsating energy§r, a guardian of the silent depths.
+
+To obtain this §1 mysterious§r friend, you'll need §b64 sculk §bblocks§r and a digger bee. Listen closely, for its presence is felt more than seen!",
+  "id": "q_589e8cc6085571c0_2",
+  "parent": "none",
+  "positionX": 1500,
+  "positionY": 580,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_6861703f9e2d8cc6_2",
+      "required": 1b
+    },
+    {
+      "id": "q_397edaefd995a733_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Super creepy.",
+  "tasks": [
+    {
+      "description": '"Sculk Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_589e8cc6085571c0_task_0_copy_cbf0cf09",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Sculk Bee",
+  "visibility": "NORMAL"
+}

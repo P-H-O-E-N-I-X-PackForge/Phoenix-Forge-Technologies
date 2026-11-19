@@ -1,0 +1,36 @@
+{
+  "chapter": "BEES_3",
+  "description": "They §c§okeep§r§r saying they will pay me in §aexperience§r.
+
+§6However§r, I want the §2money§r.
+
+§5Justice for unpaid interns!§r
+
+To obtain this bee you need 64 §axp shards§r from §bCrazy Ae2 addons§r.",
+  "id": "q_2600fdf12c248833_3",
+  "parent": "none",
+  "positionX": 540,
+  "positionY": 580,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_397edaefd995a733_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "In it for the Experience and the Exsposure.",
+  "tasks": [
+    {
+      "description": '"Experience Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_2600fdf12c248833_task_0_copy_95491e8b",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Experience Bee",
+  "visibility": "NORMAL"
+}

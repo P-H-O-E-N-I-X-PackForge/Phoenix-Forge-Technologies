@@ -1,0 +1,34 @@
+{
+  "chapter": "BEES_2",
+  "description": "Hot stuff coming through!
+
+This §4fiery§r bee is a true master of the §8underground§r, transforming raw power into essential resources!
+
+To obtain this §6molten§r friend, you'll need §aLeafcutter bee§r§r and §c4 lava buckets§r.",
+  "id": "q_03d347bb517b8423_2",
+  "parent": "none",
+  "positionX": 900,
+  "positionY": 820,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_52218b702fcbfeda_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "This one is quite.... coal.",
+  "tasks": [
+    {
+      "description": '"Coal Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_03d347bb517b8423_task_0_copy_6c17b007",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Coal Bee",
+  "visibility": "NORMAL"
+}

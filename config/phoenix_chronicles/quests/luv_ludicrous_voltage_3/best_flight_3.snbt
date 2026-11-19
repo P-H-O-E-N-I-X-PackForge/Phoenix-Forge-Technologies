@@ -1,0 +1,51 @@
+{
+  "chapter": "LUV_LUDICROUS_VOLTAGE_3",
+  "description": "The Advanced Quantum Chestplate combines protection, a personal battery and an §6ultimate Jetpack§r into a single powerful piece of gear.
+
+Note that this stores §oa lot§r of energy. You may want to invest in an §3LuV Turbo Charger§r.
+
+---
+
+
+§l§3Lore:§r§o This armor piece is inspired by the IndustrialCraft  Addon Gravisuite, which added the Gravitation Suit, analogous to this chestplate.",
+  "icon_item": "gtceu:quark_matter_chestplate",
+  "id": "best_flight_3",
+  "parent": "none",
+  "positionX": 721,
+  "positionY": 660,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ludicrous_batteries_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 5,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "I'll be seeing you in the skies!",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Advanced QuarkTech™ Suite Chestplate"',
+      "item_id": "gtceu:quark_matter_chestplate",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:best_flight_task_0_copy_13031ed6",
+      "type": "item_check"
+    }
+  ],
+  "title": "Best Flight!",
+  "visibility": "NORMAL"
+}

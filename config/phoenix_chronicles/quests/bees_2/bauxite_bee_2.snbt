@@ -1,0 +1,38 @@
+{
+  "chapter": "BEES_2",
+  "description": "A foundational resource, essential for building the future!
+
+This §cBauxite Bee§r is a diligent worker, extracting the very essence of aluminum from the earth.
+
+To obtain this §6ore-rich§r friend, you'll need §c4 blocks of bauxite§r and a §7Nickel§r bee. It's the start of something big!",
+  "id": "bauxite_bee_2",
+  "parent": "none",
+  "positionX": 1260,
+  "positionY": 580,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_397edaefd995a733_2",
+      "required": 1b
+    },
+    {
+      "id": "q_2110351b7b1ba6fd_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Basically aluminium, but don't tell him that.",
+  "tasks": [
+    {
+      "description": '"Bauxite"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:bauxite_bee_task_0_copy_f8d9c3f1",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Bauxite Bee",
+  "visibility": "NORMAL"
+}

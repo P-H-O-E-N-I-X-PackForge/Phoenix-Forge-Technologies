@@ -1,0 +1,32 @@
+{
+  "chapter": "BEES_2",
+  "description": "Say §echeese§r! This delightfully §6creamy§r bee is sure to bring a smile to your apiary.
+
+To obtain this §eflavorful§r friend, you'll need §e4 blocks of cheese§r. It's a truly gouda find!",
+  "id": "q_4a02d9880e20923b_2",
+  "parent": "none",
+  "positionX": 1020,
+  "positionY": 580,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_397edaefd995a733_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Everyone loves cheese. However, cheese does not like everyone.",
+  "tasks": [
+    {
+      "description": '"Cheesy Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_4a02d9880e20923b_task_0_copy_16048576",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Cheesy Bee",
+  "visibility": "NORMAL"
+}

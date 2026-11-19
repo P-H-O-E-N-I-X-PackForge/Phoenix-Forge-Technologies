@@ -1,0 +1,26 @@
+{
+  "chapter": "MULTIBLOCK_DILEMMA",
+  "description": "",
+  "id": "link_26a6",
+  "link_target": "phoenix_chronicles:worse_combustion",
+  "parent": "none",
+  "positionX": 180,
+  "positionY": 540,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "first_ev_circuits",
+      "required": 1b
+    },
+    {
+      "id": "source_imbued_titanium",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

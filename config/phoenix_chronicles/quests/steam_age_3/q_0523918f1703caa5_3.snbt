@@ -1,0 +1,30 @@
+{
+  "chapter": "STEAM_AGE_3",
+  "description": "A basic component for your first circuit. You can whack 6 §ftglass panes§r in your crafting table to get one of these. However, your §esand supply§r will dwindle fast as you use these for your §eVacuum Tubes§r.",
+  "icon_item": "gtceu:glass_tube",
+  "id": "q_0523918f1703caa5_3",
+  "parent": "none",
+  "positionX": 1460,
+  "positionY": 540,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Fragile",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Glass Tube"',
+      "item_id": "gtceu:glass_tube",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_0523918f1703caa5_task_0_copy_34b66bb2",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain Glass Tube",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,31 @@
+{
+  "chapter": "HOSTILE_NEURAL_NETWORKS_2",
+  "description": "Use the extractor to obtain clay balls from clay blocks.",
+  "icon_item": "minecraft:clay_ball",
+  "id": "q_4301af437f13241d_2",
+  "parent": "none",
+  "positionX": 180,
+  "positionY": 260,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "clay_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Extracting",
+  "tasks": [
+    {
+      "description": '"Clay Ball"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_4301af437f13241d_task_0_copy_e768e030",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Clay Ball",
+  "visibility": "NORMAL"
+}

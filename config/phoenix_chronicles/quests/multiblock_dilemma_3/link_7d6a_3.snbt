@@ -1,0 +1,26 @@
+{
+  "chapter": "MULTIBLOCK_DILEMMA_3",
+  "description": "",
+  "id": "link_7d6a_3",
+  "link_target": "phoenix_chronicles:research_station_3",
+  "parent": "none",
+  "positionX": 540,
+  "positionY": 660,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "iv_superconductors_3",
+      "required": 1b
+    },
+    {
+      "id": "zpm_superconductors_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

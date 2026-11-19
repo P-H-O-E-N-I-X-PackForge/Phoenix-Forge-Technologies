@@ -1,0 +1,58 @@
+{
+  "chapter": "IV_INSANE_VOLTAGE_2",
+  "description": "This is the §3main food for bees§r, used to breed, collect, and incubate them. The processing line to obtain them is pretty complicated as it requires you to make §6honey§r, §6honeycombs§r, and some other dessert-based materials.
+
+To get §6honeycombs§r you need to solidify honey with a honeycomb base. This base requires §l§9Polymethyl Methacrylate (PMMA)§r, an advanced acrylic used in place of glass in some real-world applications.
+
+You will want to stockpile both §6honeytreats§r and §6honeycombs§r, as well as making a few bases, as they will be used in producing materials using bees a bit later.",
+  "id": "q_3ea4c57a5fa7c276_2",
+  "parent": "none",
+  "positionX": 874,
+  "positionY": 297,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_0502_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 3,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "A Sweet Treat!",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"honey treat"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_3ea4c57a5fa7c276_task_0_copy_fc121611",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"honey comb base"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_3ea4c57a5fa7c276_task_1_copy_24d08ba4",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain honey treat",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,69 @@
+{
+  "chapter": "ORE_GENERATION_2",
+  "description": "Your one and only trusty source for Nickel.",
+  "icon_item": "gtceu:nickel_ore",
+  "id": "nickel_2",
+  "parent": "none",
+  "positionX": 220,
+  "positionY": 340,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ore_generation_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Source of Nickel, Cobalt",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw garnierite"',
+      "item_id": "gtceu:raw_garnierite",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:nickel_task_0_copy_8734fafc",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw nickel"',
+      "item_id": "gtceu:raw_nickel",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:nickel_task_1_copy_74d50746",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw cobaltite"',
+      "item_id": "gtceu:raw_cobaltite",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:nickel_task_2_copy_c60160d2",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw pentlandite"',
+      "item_id": "gtceu:raw_pentlandite",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:nickel_task_3_copy_ee9c6342",
+      "type": "item_check"
+    }
+  ],
+  "title": "Nickel",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,41 @@
+{
+  "chapter": "HV_HIGH_VOLTAGE_2",
+  "description": "If you're §lstill§r running off the §3Large Bronze Boiler§r, you may want to upgrade to the §3Large Steel Boiler§r.
+
+It's slightly more efficient than the §3LBB§r, and produces §d900 EU/t worth of Steam§r.
+
+We'd politely recommend that you try other power options at this point.",
+  "icon_item": "gtceu:steel_large_boiler",
+  "id": "one_hundred_million_pressure_cookers_2",
+  "optional": 1b,
+  "parent": "none",
+  "positionX": 360,
+  "positionY": 732,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "first_hv_circuits_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Steam isn't the only answer, but we won't stop you",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Large Steel Boiler"',
+      "item_id": "gtceu:steel_large_boiler",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:one_hundred_million_pressure_cookers_task_0_copy_c0b2ddbb",
+      "type": "item_check"
+    }
+  ],
+  "title": "One Hundred Million Pressure Cookers",
+  "visibility": "NORMAL"
+}

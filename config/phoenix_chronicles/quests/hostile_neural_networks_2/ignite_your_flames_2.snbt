@@ -1,0 +1,38 @@
+{
+  "chapter": "HOSTILE_NEURAL_NETWORKS_2",
+  "description": "Ignite your dormant ember in the ember igniter via lava and magma dust in order to unleash the power of flaming dust.",
+  "id": "ignite_your_flames_2",
+  "parent": "none",
+  "positionX": 340,
+  "positionY": 300,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "dormant_ember_2",
+      "required": 1b
+    },
+    {
+      "id": "q_4644112815b788f5_2",
+      "required": 1b
+    },
+    {
+      "id": "magma_dust_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Ignition",
+  "tasks": [
+    {
+      "description": '"Ignite!"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:ignite_your_flames_task_0_copy_9e36f1dc",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Ignite Your Flames!",
+  "visibility": "NORMAL"
+}

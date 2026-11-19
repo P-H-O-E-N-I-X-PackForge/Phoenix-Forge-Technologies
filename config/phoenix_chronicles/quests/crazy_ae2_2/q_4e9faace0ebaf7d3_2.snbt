@@ -1,0 +1,33 @@
+{
+  "chapter": "CRAZY_AE2_2",
+  "description": "The Spawner Controller is a multiblock system that simulates mob spawning from real Spawner blocks and inserts mobs directly into your ME network. This lets you capture mobs automatically without lag or real entity spawns.
+
+How It Works
+
+- Once formed, the structure disables all spawners inside.
+
+- Every 20 ticks, some mobs are inserted into the ME network.
+
+- The controller reads the mob type.
+
+- No real mob spawns - just clean, repeatable mob capture.",
+  "id": "q_4e9faace0ebaf7d3_2",
+  "parent": "none",
+  "positionX": 580,
+  "positionY": 620,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "description": '"Crazy"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_4e9faace0ebaf7d3_task_0_copy_f8c8abf6",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Crazy",
+  "visibility": "NORMAL"
+}

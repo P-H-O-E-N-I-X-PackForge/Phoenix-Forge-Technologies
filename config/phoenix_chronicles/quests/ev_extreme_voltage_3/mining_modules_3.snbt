@@ -1,0 +1,58 @@
+{
+  "chapter": "EV_EXTREME_VOLTAGE_3",
+  "description": "These modules significantly enhance your yields, providing §amore (and sometimes unique ores)§r than when doing the recipes without them. What more can one really say?
+
+§aEarthbound Mining Module:§r Used to boost the recipes of the §3Dimensional Anchor§r multiblock.
+
+§bSpace Mining Module:§r Used to boost the recipes of the §bAetherial Fabricator§r multiblock. You will §cneed this to progress to IV§r.",
+  "id": "mining_modules_3",
+  "parent": "none",
+  "positionX": 540,
+  "positionY": 180,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_06f7673cdefcda87_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 4,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Better Dimensional Mining!",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"earthbound miner module"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:mining_modules_task_0_copy_795abe23",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"space miner module"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:mining_modules_task_1_copy_dd013c13",
+      "type": "item_check"
+    }
+  ],
+  "title": "Mining Modules",
+  "visibility": "NORMAL"
+}

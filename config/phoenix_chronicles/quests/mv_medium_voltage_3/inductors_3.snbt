@@ -1,0 +1,38 @@
+{
+  "chapter": "MV_MEDIUM_VOLTAGE_3",
+  "description": "A Circuit Component that you can now make thanks to the §3MV Assembler§r.
+
+If you want the cheapest recipe, §aNickel-Zinc Ferrite§r is the way to go.",
+  "icon_item": "gtceu:inductor",
+  "id": "inductors_3",
+  "parent": "none",
+  "positionX": 1170,
+  "positionY": 593,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "capacitors_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Z = jwL",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Inductor"',
+      "item_id": "gtceu:inductor",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:inductors_task_0_copy_d295ee77",
+      "type": "item_check"
+    }
+  ],
+  "title": "Inductors",
+  "visibility": "NORMAL"
+}

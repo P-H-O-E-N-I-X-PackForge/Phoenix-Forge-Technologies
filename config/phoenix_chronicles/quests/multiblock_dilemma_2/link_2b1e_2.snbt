@@ -1,0 +1,30 @@
+{
+  "chapter": "MULTIBLOCK_DILEMMA_2",
+  "description": "",
+  "id": "link_2b1e_2",
+  "link_target": "phoenix_chronicles:fusion_reactor_iii_2",
+  "parent": "none",
+  "positionX": 1020,
+  "positionY": 660,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "wetware_mainframe_the_uhv_circuit_2",
+      "required": 1b
+    },
+    {
+      "id": "upgrading_your_assembly_line_iii_2",
+      "required": 1b
+    },
+    {
+      "id": "americium_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

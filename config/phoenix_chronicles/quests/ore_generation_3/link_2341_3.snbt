@@ -1,0 +1,22 @@
+{
+  "chapter": "ORE_GENERATION_3",
+  "description": "",
+  "id": "link_2341_3",
+  "link_target": "phoenix_chronicles:digital_miner_3",
+  "parent": "none",
+  "positionX": 1340,
+  "positionY": 580,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "first_mv_circuit_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

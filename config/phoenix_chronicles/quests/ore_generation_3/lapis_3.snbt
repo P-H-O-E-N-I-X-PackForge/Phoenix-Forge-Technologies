@@ -1,0 +1,71 @@
+{
+  "chapter": "ORE_GENERATION_3",
+  "description": "Did you know Lazurite and Sodalite can be used as substitutes for §9Lapis§r in enchanting?
+
+Sodalite is the most valuable Ore here, thanks to its useful electrolysis recipe when you get to §bMV§r.",
+  "icon_item": "gtceu:lapis_ore",
+  "id": "lapis_3",
+  "parent": "none",
+  "positionX": 180,
+  "positionY": 580,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ore_generation_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Source of Lapis Lazuli, Aluminium, Sodium, Chlorine",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw lazurite"',
+      "item_id": "gtceu:raw_lazurite",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:lapis_task_0_copy_2cd6161f",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw sodalite"',
+      "item_id": "gtceu:raw_sodalite",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:lapis_task_1_copy_964bfe75",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw lapis"',
+      "item_id": "gtceu:raw_lapis",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:lapis_task_2_copy_cb45b2e9",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw calcite"',
+      "item_id": "gtceu:raw_calcite",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:lapis_task_3_copy_3ed7ee92",
+      "type": "item_check"
+    }
+  ],
+  "title": "Lapis",
+  "visibility": "NORMAL"
+}

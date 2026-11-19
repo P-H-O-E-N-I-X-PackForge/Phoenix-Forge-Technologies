@@ -1,0 +1,32 @@
+{
+  "chapter": "BEES_2",
+  "description": "Chop, chop! This §aLumber Bee§r is a truly industrious variant, perfect for all your wooden needs!
+
+To obtain this §3resourceful§r friend, you'll need a §eYellow Carpenter Bee§r and §3128 of any Minecraft logs§r.",
+  "id": "q_0b48f84041109121_2",
+  "parent": "none",
+  "positionX": 740,
+  "positionY": 900,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_4ded4cf3959a603e_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Timberrrr!!!",
+  "tasks": [
+    {
+      "description": '"Lumber Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_0b48f84041109121_task_0_copy_48d1685a",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Lumber Bee",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,32 @@
+{
+  "chapter": "BEES_2",
+  "description": "Beyond the limits, into the boundless (Kind of)! This §5infinite§r bee might hold the very essence of creation within its form.
+
+To obtain this §dpseudo-cosmic§r friend, you'll need a §cblazing bee§r and §832 blocks of obsidian§r. Prepare for the ultimate journey!",
+  "id": "q_5ec22e78af109dfd_2",
+  "parent": "none",
+  "positionX": 1060,
+  "positionY": 820,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_4df619d2e4097aa2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "To Infinity, and beyond!",
+  "tasks": [
+    {
+      "description": '"Infinity Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_5ec22e78af109dfd_task_0_copy_af3a2190",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Infinity Bee",
+  "visibility": "NORMAL"
+}

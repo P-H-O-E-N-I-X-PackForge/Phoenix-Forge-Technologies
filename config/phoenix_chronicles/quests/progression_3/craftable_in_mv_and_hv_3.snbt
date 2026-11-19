@@ -1,0 +1,46 @@
+{
+  "chapter": "PROGRESSION_3",
+  "description": "§eMicro§r Circuits are where the §3Cleanroom§r becomes a requirement to progress.
+
+Don't get caught out by the §aMainframe§r - it requires a §3HV Circuit Assembler§r.",
+  "hide_dep_line": 1b,
+  "icon_item": "gtceu:hv_machine_hull",
+  "id": "craftable_in_mv_and_hv_3",
+  "parent": "none",
+  "positionX": 420,
+  "positionY": 180,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_0e8a_3",
+      "required": 1b
+    },
+    {
+      "id": "link_22cf_3",
+      "required": 1b
+    },
+    {
+      "id": "link_3361_3",
+      "required": 1b
+    },
+    {
+      "id": "link_2b8f_3",
+      "required": 1b
+    },
+    {
+      "id": "link_0b4d_3",
+      "required": 1b
+    },
+    {
+      "id": "link_0074_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Micro Miners",
+  "title": "Craftable in §bMV§r and §6HV§r",
+  "visibility": "NORMAL"
+}

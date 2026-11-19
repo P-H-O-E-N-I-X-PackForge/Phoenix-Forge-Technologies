@@ -1,0 +1,32 @@
+{
+  "chapter": "BEES_3",
+  "description": "This §8heavy§r hitter is known for its sturdy nature and ability to unearth valuable resources!
+
+To obtain this §7metallic§r friend, you'll need a §9blue banded bee§r and §f4 blocks of iron§r.",
+  "id": "q_0a709066de39d507_3",
+  "parent": "none",
+  "positionX": 1140,
+  "positionY": 820,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_68561766b704bc91_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Lead the way.",
+  "tasks": [
+    {
+      "description": '"Lead Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_0a709066de39d507_task_0_copy_d2f27980",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Lead Bee",
+  "visibility": "NORMAL"
+}

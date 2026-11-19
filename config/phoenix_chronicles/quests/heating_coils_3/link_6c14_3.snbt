@@ -1,0 +1,26 @@
+{
+  "chapter": "HEATING_COILS_3",
+  "description": "",
+  "id": "link_6c14_3",
+  "link_target": "phoenix_chronicles:naquadah_coils_3",
+  "parent": "none",
+  "positionX": 780,
+  "positionY": 180,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_0f86_3",
+      "required": 1b
+    },
+    {
+      "id": "link_76c6_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

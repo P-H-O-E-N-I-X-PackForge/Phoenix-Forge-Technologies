@@ -1,0 +1,44 @@
+{
+  "chapter": "EV_EXTREME_VOLTAGE_2",
+  "description": "You know the drill by now. It's an Assembler - what else do you need to know?",
+  "icon_item": "gtceu:ev_assembler",
+  "id": "ev_assembler_2",
+  "parent": "none",
+  "positionX": 540,
+  "positionY": 450,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_01e8_2",
+      "required": 1b
+    },
+    {
+      "id": "link_2",
+      "required": 1b
+    },
+    {
+      "id": "first_ev_circuits_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Pushing into EV",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"§5Advanced Assembler III§r"',
+      "item_id": "gtceu:ev_assembler",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:ev_assembler_task_0_copy_b0c0c7d2",
+      "type": "item_check"
+    }
+  ],
+  "title": "EV Assembler",
+  "visibility": "NORMAL"
+}

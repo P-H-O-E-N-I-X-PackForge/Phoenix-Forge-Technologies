@@ -1,0 +1,28 @@
+{
+  "chapter": "CRAZY_AE2",
+  "description": "With the Impulsed Pattern Provider, you gain precise control over crafting throughput. It sends patterns, and repeats on redstone pulse. This allows external logic (like detecting output success) to decide when the next attempt should be made - perfect for crafting systems where retries are expected.",
+  "id": "q_7ffacf69235b73f7",
+  "parent": "none",
+  "positionX": 260,
+  "positionY": 540,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"impulsed pattern provider"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_7ffacf69235b73f7_task_0",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain impulsed pattern provider",
+  "visibility": "NORMAL"
+}

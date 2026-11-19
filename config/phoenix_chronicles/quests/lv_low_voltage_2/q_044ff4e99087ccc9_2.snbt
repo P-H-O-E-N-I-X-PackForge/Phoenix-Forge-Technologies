@@ -1,0 +1,41 @@
+{
+  "chapter": "LV_LOW_VOLTAGE_2",
+  "description": "The ore washer uses §1water§r or §bdistilled water§r to purify crushed ores. It has two operational programs:
+
+Program 1: Accepts only normal §1water§r and washes ores §owithout§r byproducts at a faster rate than Program 2.
+
+Program 2: Accepts §1water§r or §bdistilled water§r, processing at a slower rate to yield byproducts. Using §bdistilled water§r makes this program twice as fast.",
+  "icon_item": "gtceu:lv_ore_washer",
+  "id": "q_044ff4e99087ccc9_2",
+  "optional": 1b,
+  "parent": "none",
+  "positionX": 354,
+  "positionY": 516,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "maceration_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "CIRCLE",
+  "subtitle": "Washing Your Ores",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Basic Ore Washer §r"',
+      "item_id": "gtceu:lv_ore_washer",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_044ff4e99087ccc9_task_0_copy_939c1938",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain Basic Ore Washer §r",
+  "visibility": "NORMAL"
+}

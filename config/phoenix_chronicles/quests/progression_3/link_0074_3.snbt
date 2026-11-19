@@ -1,0 +1,30 @@
+{
+  "chapter": "PROGRESSION_3",
+  "description": "",
+  "id": "link_0074_3",
+  "link_target": "phoenix_chronicles:best_lv_circuits_3",
+  "parent": "none",
+  "positionX": 420,
+  "positionY": 340,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "plastic_boards_3",
+      "required": 1b
+    },
+    {
+      "id": "capacitors_3",
+      "required": 1b
+    },
+    {
+      "id": "advanced_circuit_assembler_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

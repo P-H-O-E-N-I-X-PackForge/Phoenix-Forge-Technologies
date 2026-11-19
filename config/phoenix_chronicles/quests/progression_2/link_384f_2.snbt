@@ -1,0 +1,22 @@
+{
+  "chapter": "PROGRESSION_2",
+  "description": "",
+  "id": "link_384f_2",
+  "link_target": "phoenix_chronicles:best_luv_circuits_2",
+  "parent": "none",
+  "positionX": 740,
+  "positionY": 740,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "its_alive_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

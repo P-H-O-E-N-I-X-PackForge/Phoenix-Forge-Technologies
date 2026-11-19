@@ -1,0 +1,26 @@
+{
+  "chapter": "MV_MEDIUM_VOLTAGE_3",
+  "description": "",
+  "id": "link_6fca_3",
+  "link_target": "phoenix_chronicles:q_7567e885b7166603_3",
+  "parent": "none",
+  "positionX": 450,
+  "positionY": 593,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_1e9be8d3f8a602dc_3",
+      "required": 1b
+    },
+    {
+      "id": "aluminfrost_dust_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "STAR",
+  "title": "",
+  "visibility": "NORMAL"
+}

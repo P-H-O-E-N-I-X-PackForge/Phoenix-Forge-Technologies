@@ -1,0 +1,34 @@
+{
+  "chapter": "BEES_3",
+  "description": "A diligent builder, crafting its home with precision and care!
+
+This §8Mason Bee§r hums with a §7purposeful energy§r, a true architect of the apiary.
+
+To obtain this §f industrious§r friend, you'll find it from a §6reed nest§r by using §ehoney treats§r. Its dedication to construction is truly inspiring!",
+  "id": "q_5f49701b58752350_3",
+  "parent": "none",
+  "positionX": 580,
+  "positionY": 900,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_3c77208b91d20e31_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Mason? I need some work done on my deck please!",
+  "tasks": [
+    {
+      "description": '"Mason Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_5f49701b58752350_task_0_copy_c8a3fe56",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Mason Bee",
+  "visibility": "NORMAL"
+}

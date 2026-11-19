@@ -1,0 +1,22 @@
+{
+  "chapter": "PROGRESSION_3",
+  "description": "",
+  "id": "link_3469_3",
+  "link_target": "phoenix_chronicles:even_more_iv_circuits_3",
+  "parent": "none",
+  "positionX": 580,
+  "positionY": 660,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_39c4_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

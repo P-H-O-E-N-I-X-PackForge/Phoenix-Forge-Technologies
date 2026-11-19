@@ -1,0 +1,56 @@
+{
+  "chapter": "STEAM_AGE_3",
+  "description": "Making wires by hand with your tools is pretty §cinefficient§r, but it is what must be done. I suggest perhaps making around half a stack of these to start with so you can make more than 2 resistors at a time.
+
+Now, you also see the recipe using §6fine wires§r, right? Making these in the crafting table takes one more ingot than the 1x wires, so it is §cnot a good idea§r to do so quite yet. However, you can use the §3wiremill§r once you reach LV to get 8 §6fine wires§r per ingot. So perhaps switching to them then, yes?",
+  "icon_item": "gtceu:copper_single_wire",
+  "id": "copper_wire_3",
+  "parent": "none",
+  "positionX": 1220,
+  "positionY": 340,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_43f5194067ddcb4b_3",
+      "required": 1b
+    },
+    {
+      "id": "q_2a2de8c29634494e_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 4,
+      "item_id": "minecraft:copper_ingot",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 2,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Conductive",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 16,
+      "description": '"copper single wire"',
+      "item_id": "gtceu:copper_single_wire",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:copper_wire_task_0_copy_60aecb4c",
+      "type": "item_check"
+    }
+  ],
+  "title": "Copper Wire",
+  "visibility": "NORMAL"
+}

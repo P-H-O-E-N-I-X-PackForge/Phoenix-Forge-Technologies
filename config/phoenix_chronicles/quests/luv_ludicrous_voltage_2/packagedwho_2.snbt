@@ -1,0 +1,39 @@
+{
+  "chapter": "LUV_LUDICROUS_VOLTAGE_2",
+  "description": "If recipe sizes are starting to worry you, don't worry - §2AE2§r now allows you to place an unlimited amount of items into a processing pattern.
+
+Thanks to this innovation, you can automate all the §3Assembly Line§r recipes.",
+  "id": "packagedwho_2",
+  "parent": "none",
+  "positionX": 444,
+  "positionY": 580,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_4e99_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 3,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "description": '"Wahey!"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:packagedwho_task_0_copy_213f830e",
+      "type": "checkmark"
+    }
+  ],
+  "title": "PackagedWho?",
+  "visibility": "NORMAL"
+}

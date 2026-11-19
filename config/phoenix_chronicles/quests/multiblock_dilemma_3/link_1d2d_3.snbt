@@ -1,0 +1,38 @@
+{
+  "chapter": "MULTIBLOCK_DILEMMA_3",
+  "description": "",
+  "id": "link_1d2d_3",
+  "link_target": "phoenix_chronicles:fusion_reactor_i_3",
+  "parent": "none",
+  "positionX": 780,
+  "positionY": 660,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "trinium_3",
+      "required": 1b
+    },
+    {
+      "id": "luv_superconductors_3",
+      "required": 1b
+    },
+    {
+      "id": "iv_superconductors_3",
+      "required": 1b
+    },
+    {
+      "id": "polybenzimidazole_3",
+      "required": 1b
+    },
+    {
+      "id": "first_zpm_circuits_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

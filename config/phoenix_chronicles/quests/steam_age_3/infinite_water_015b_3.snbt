@@ -1,0 +1,38 @@
+{
+  "chapter": "STEAM_AGE_3",
+  "description": "You will need §1water§r, and a §bLOT of it§r. Grabbing a million buckets every 5 seconds isn't efficient. So, make one of these to §bpassively generate water for you§r.",
+  "id": "infinite_water_015b_3",
+  "optional": 1b,
+  "parent": "none",
+  "positionX": 380,
+  "positionY": 780,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 2,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Thirsty",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"watercollector"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:infinite_water_015b_task_0_copy_954c0b20",
+      "type": "item_check"
+    }
+  ],
+  "title": "Infinite Water",
+  "visibility": "NORMAL"
+}

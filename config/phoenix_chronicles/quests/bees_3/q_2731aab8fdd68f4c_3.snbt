@@ -1,0 +1,34 @@
+{
+  "chapter": "BEES_3",
+  "description": "What if§2 I§r wanted to §astay here§r hmm?
+
+I don't need to §6floss§r, §4stay away dentists§r!
+
+To obtain this one you need 4 raw §2fluorite§r blocks.",
+  "id": "q_2731aab8fdd68f4c_3",
+  "parent": "none",
+  "positionX": 860,
+  "positionY": 500,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_397edaefd995a733_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Fluor it!",
+  "tasks": [
+    {
+      "description": '"Fluorite Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_2731aab8fdd68f4c_task_0_copy_eb7aee37",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Fluorite Bee",
+  "visibility": "NORMAL"
+}

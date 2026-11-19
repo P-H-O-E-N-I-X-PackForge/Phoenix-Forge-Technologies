@@ -1,0 +1,52 @@
+{
+  "chapter": "ORE_PROCESSING",
+  "description": 'One could define a Subnetwork §7(or "Subnet" for short)§r as any network that isn\'t part of your main network.
+
+The simplest way to create a Subnet is by attaching an §bME Interface§r to a §aStorage Bus§r. This means that the Storage Bus will treat the Interface as an inventory to be read from - i.e., it\'ll be able to see §5all of the items§r in the network connected to the Interface.
+
+As your main network will §4not§r be transferred through the Storage Bus, you\'ll need to give your subnet power from the main network with §6Quartz Fibre§r. Ensure that you don\'t accidentally connect the two networks with regular cabling.
+
+---
+
+
+Question is - how does this §abenefit you§r as a player? The logistics powers made available with subnetworking are immense, so we\'ll cover a few examples §9in light detail§r. The rest is left as an exercise to the reader!
+
+- A subnet for your ore processing system, which §bautomatically handles§r all the intermediate byproducts without them constantly entering and exiting your main network!
+- Really, it\'s useful to subnet §dlarger processing chains§r such as §ePlatinum processing§r. This way, you can ensure that byproducts can be appropriately recycled, and reduce overhead.
+
+
+
+---
+
+
+Subnets can be infinitely nested, but as always in §bmodded Minecraft§r, this should be performed in moderation (or even better, avoided), as many levels of nesting can cause §4performance issues§r when calculating the network.
+
+Oh... and if you\'ve re-enabled Channels in this pack, subnetworks only consume a single channel from your main network. What a bargain!',
+  "icon_item": "ae2:storage_bus",
+  "id": "subnets_101",
+  "parent": "none",
+  "positionX": 220,
+  "positionY": 317,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "applied_energistics_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Socially Distanced Network",
+  "tasks": [
+    {
+      "description": '"Sounds great to me."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:subnets_101_task_0",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Subnets 101",
+  "visibility": "NORMAL"
+}

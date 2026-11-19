@@ -1,0 +1,26 @@
+{
+  "chapter": "LUV_LUDICROUS_VOLTAGE_2",
+  "description": "",
+  "id": "link_2172_2",
+  "link_target": "phoenix_chronicles:advanced_smds_2",
+  "parent": "none",
+  "positionX": 720,
+  "positionY": 480,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "hssg_coils_2",
+      "required": 1b
+    },
+    {
+      "id": "link_0bd7_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

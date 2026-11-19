@@ -1,0 +1,33 @@
+{
+  "chapter": "GENESIS",
+  "description": "The §aIron Furnaces§r mod adds more furnaces to make smelting a little easier in the early game. While you won't be using these all the way through, they do add a nice touch as you begin your GregTech journey.",
+  "icon_item": "ironfurnaces:rainbow_coal",
+  "id": "irons_furnaces",
+  "parent": "none",
+  "positionX": 708,
+  "positionY": 660,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 1,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Fast Furnaces - Little Cost",
+  "tasks": [
+    {
+      "description": '"Check out furnaces"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:irons_furnaces_task_0",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Iron's Furnaces",
+  "visibility": "NORMAL"
+}

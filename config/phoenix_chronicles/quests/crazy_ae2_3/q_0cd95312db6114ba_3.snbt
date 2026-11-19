@@ -1,0 +1,36 @@
+{
+  "chapter": "CRAZY_AE2_3",
+  "description": "Managing large-scale crafting tasks just got easier! The Crazy Pattern Multiplier acts like a backpack for your patterns (holding up to 36 of them) and allows you to multiply all quantities using simple math expressions. Scale your recipes effortlessly and craft smarter, not harder.
+
+Hints:
+
+- Supports expressions like 2x(3+1), 1/2, or 1k.
+
+- To divide enter a fraction like 0.5 to halfen or 0.25 to quater it.
+
+- Can apply multipliers to patterns in its own inventory or any other inventory on right-click.",
+  "id": "q_0cd95312db6114ba_3",
+  "parent": "none",
+  "positionX": 460,
+  "positionY": 180,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"crazy pattern multiplier"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_0cd95312db6114ba_task_0_copy_789b898d",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain crazy pattern multiplier",
+  "visibility": "NORMAL"
+}

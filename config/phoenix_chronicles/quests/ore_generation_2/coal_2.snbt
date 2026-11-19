@@ -1,0 +1,38 @@
+{
+  "chapter": "ORE_GENERATION_2",
+  "description": "As an ore, Coal is hardly worth large-scale processing, because there are too many additional steps. required to turn it into usable fuel. It's still good to have some in your back pocket.
+
+Just run it through a Furnace.",
+  "icon_item": "minecraft:coal_ore",
+  "id": "coal_2",
+  "parent": "none",
+  "positionX": 740,
+  "positionY": 500,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ore_generation_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Source of pollution",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"coal"',
+      "item_id": "minecraft:coal",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:coal_task_0_copy_8e7ce34b",
+      "type": "item_check"
+    }
+  ],
+  "title": "Coal",
+  "visibility": "NORMAL"
+}

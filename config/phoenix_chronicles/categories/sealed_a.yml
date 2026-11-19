@@ -1,0 +1,7 @@
+id: sealed_a
+display_name: "Sealed A"
+color: 8A8F99
+icon: "minecraft:iron_bars"
+enable_if: "conflux:discipline:sealed_a | !(conflux:discipline:phoenix | conflux:discipline:sculk | conflux:discipline:sealed_a | conflux:discipline:sealed_b | conflux:discipline:void)"
+chapters:
+  - SEALED_A

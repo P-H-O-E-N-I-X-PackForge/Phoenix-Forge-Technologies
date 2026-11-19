@@ -1,0 +1,46 @@
+{
+  "chapter": "IV_INSANE_VOLTAGE_3",
+  "description": "These provide no benefit beyond just replacing the walls, allowing you to §9see in§r.
+
+They are not any cheaper, but they are §apretty§r!",
+  "id": "q_2f67f502bad01e3e_3",
+  "optional": 1b,
+  "parent": "none",
+  "positionX": 690,
+  "positionY": 773,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_207036e606b325de_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 2,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Seeing into the matrix.",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"assembler matrix glass"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_2f67f502bad01e3e_task_0_copy_fd0a0ae5",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain assembler matrix glass",
+  "visibility": "NORMAL"
+}

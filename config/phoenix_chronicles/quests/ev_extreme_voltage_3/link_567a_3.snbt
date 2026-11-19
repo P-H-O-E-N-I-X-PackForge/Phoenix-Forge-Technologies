@@ -1,0 +1,26 @@
+{
+  "chapter": "EV_EXTREME_VOLTAGE_3",
+  "description": "",
+  "id": "link_567a_3",
+  "link_target": "phoenix_chronicles:high_voltage_chemistry_3",
+  "parent": "none",
+  "positionX": 270,
+  "positionY": 900,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "first_hv_circuits_3",
+      "required": 1b
+    },
+    {
+      "id": "frost_reinforced_stained_steel_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

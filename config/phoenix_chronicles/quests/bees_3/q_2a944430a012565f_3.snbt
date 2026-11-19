@@ -1,0 +1,34 @@
+{
+  "chapter": "BEES_3",
+  "description": "One might say §othis bee§r ....
+
+Is quite §creal§r, some even say a §4gar§r.
+
+To obtain it you need 4 blocks of§4 realgar§r.",
+  "id": "q_2a944430a012565f_3",
+  "parent": "none",
+  "positionX": 460,
+  "positionY": 500,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_397edaefd995a733_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Keep it real yo!",
+  "tasks": [
+    {
+      "description": '"Realgar Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_2a944430a012565f_task_0_copy_5f485b1b",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Realgar Bee",
+  "visibility": "NORMAL"
+}

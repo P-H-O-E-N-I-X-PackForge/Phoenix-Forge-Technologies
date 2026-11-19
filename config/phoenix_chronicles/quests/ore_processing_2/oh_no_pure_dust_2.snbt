@@ -1,0 +1,31 @@
+{
+  "chapter": "ORE_PROCESSING_2",
+  "description": "A side product of sifting is the production of §dpure dusts§r. These shouldn't be sent back to your main storage, because they can't be used in recipes... and §3centrifuging§r them will give you a sweet, sweet extra byproduct.",
+  "icon_item": "gtceu:lv_centrifuge",
+  "id": "oh_no_pure_dust_2",
+  "parent": "none",
+  "positionX": 460,
+  "positionY": 927,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "sifting_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Fear not! We have our solution!",
+  "tasks": [
+    {
+      "description": '"Never mind, it\'s not as bad as I thought."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:oh_no_pure_dust_task_0_copy_37e7a364",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Oh no! Pure dust?!",
+  "visibility": "NORMAL"
+}

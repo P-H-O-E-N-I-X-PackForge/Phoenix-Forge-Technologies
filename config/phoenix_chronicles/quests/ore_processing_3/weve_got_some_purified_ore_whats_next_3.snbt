@@ -1,0 +1,39 @@
+{
+  "chapter": "ORE_PROCESSING_3",
+  "description": "From now onwards, you'll be sending §ball of your ores§r towards §6all kinds of places§r, depending on how far you are through your playthrough. Quests will unlock around this node when you §aunlock the ability§r to deal with them, so check back occasionally if you're feeling bored.",
+  "icon_item": "gtceu:purified_gold_ore",
+  "id": "weve_got_some_purified_ore_whats_next_3",
+  "parent": "none",
+  "positionX": 340,
+  "positionY": 727,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "washing_with_sodium_persulfate_3",
+      "required": 1b
+    },
+    {
+      "id": "washing_with_distilled_water_3",
+      "required": 1b
+    },
+    {
+      "id": "washing_with_mercury_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Started from the Raw Ore, now we here",
+  "tasks": [
+    {
+      "description": '"Alright, I\'ve read this!"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:weve_got_some_purified_ore_whats_next_task_0_copy_1e471f31",
+      "type": "checkmark"
+    }
+  ],
+  "title": "We've got some Purified Ore - what's next?",
+  "visibility": "NORMAL"
+}

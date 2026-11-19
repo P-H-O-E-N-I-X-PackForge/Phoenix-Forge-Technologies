@@ -1,0 +1,22 @@
+{
+  "chapter": "ZPM_ZERO_POINT_MODULE_3",
+  "description": "",
+  "id": "link_21a3_3",
+  "link_target": "phoenix_chronicles:naquadah_alloy_3",
+  "parent": "none",
+  "positionX": 180,
+  "positionY": 450,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "naquadah_chain_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

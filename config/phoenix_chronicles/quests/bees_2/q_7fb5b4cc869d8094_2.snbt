@@ -1,0 +1,34 @@
+{
+  "chapter": "BEES_2",
+  "description": "§oDude§r, you are making me §6hungry§r.
+
+§aMaybe§r you could make some §bcinnabons§r to fix that?
+
+To obtain this bee you need 4 blocks of raw §4cinnabar§r.",
+  "id": "q_7fb5b4cc869d8094_2",
+  "parent": "none",
+  "positionX": 620,
+  "positionY": 580,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_397edaefd995a733_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "A bit too close to Cinnabon.",
+  "tasks": [
+    {
+      "description": '"Cinnabar Bee"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:q_7fb5b4cc869d8094_task_0_copy_68eb0c8c",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Cinnabar Bee",
+  "visibility": "NORMAL"
+}

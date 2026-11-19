@@ -1,0 +1,48 @@
+{
+  "chapter": "LV_LOW_VOLTAGE_2",
+  "description": "This questline serves as a quick guide to §9GregTech Amperage§r. As for §dVoltage§r mechanics, we'll go over those once you reach §bMV§r.
+
+§6§lTL;DR:§r For safety, match the Amperage limit of your Cables with the max amount of Amps provided by your Energy Producers.
+
+§6This quest unlocks a new tutorial on Amperage in the §lTips and Tricks§r§6 tab - check it out to learn more!§r",
+  "icon_item": "gtceu:tin_quadruple_cable",
+  "id": "but_what_are_amps_2",
+  "parent": "none",
+  "positionX": 990,
+  "positionY": 270,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "battery_buffer_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 4,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Amps and You: a how-to",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 4,
+      "description": '"tin quadruple cable"',
+      "item_id": "gtceu:tin_quadruple_cable",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:but_what_are_amps_task_0_copy_59ae8ebf",
+      "type": "item_check"
+    }
+  ],
+  "title": "But what are Amps?",
+  "visibility": "NORMAL"
+}

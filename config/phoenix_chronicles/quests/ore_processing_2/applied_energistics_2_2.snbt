@@ -1,0 +1,31 @@
+{
+  "chapter": "ORE_PROCESSING_2",
+  "description": "Whilst the majority §7(if not all)§r of the listed steps can be automated §3using GregTech alone§r, savvy players may wish to use §dAE2§r for all their logistics needs. Here, we'll cover some methods you may not be aware of to help you elevate your §aOre Processing§r to the next level.",
+  "icon_item": "ae2:controller",
+  "id": "applied_energistics_2_2",
+  "parent": "none",
+  "positionX": 220,
+  "positionY": 247,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "start_here_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Let's look at what AE2 can do for you!",
+  "tasks": [
+    {
+      "description": '"Yes, I understand!"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:applied_energistics_2_task_0_copy_a5ee8dbb",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Applied Energistics 2",
+  "visibility": "NORMAL"
+}

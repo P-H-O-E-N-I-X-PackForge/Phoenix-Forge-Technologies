@@ -1,0 +1,40 @@
+{
+  "chapter": "LV_LOW_VOLTAGE_3",
+  "description": "When placed on a machine, pumps will transfer fluid. You can configure them to import or export.
+
+It can accept a §9Fluid Filter§r.",
+  "icon_item": "gtceu:lv_electric_pump",
+  "id": "q_2f7617c0c4b330de_3",
+  "parent": "none",
+  "positionX": 360,
+  "positionY": 180,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 1,
+      "item_id": "gtceu:lv_electric_motor",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "A crafting component, but also a cover!",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"LV Electric Pump"',
+      "item_id": "gtceu:lv_electric_pump",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_2f7617c0c4b330de_task_0_copy_0fa2bff8",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain LV Electric Pump",
+  "visibility": "NORMAL"
+}

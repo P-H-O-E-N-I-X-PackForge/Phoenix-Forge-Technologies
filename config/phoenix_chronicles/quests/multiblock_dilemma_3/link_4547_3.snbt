@@ -1,0 +1,31 @@
+{
+  "chapter": "MULTIBLOCK_DILEMMA_3",
+  "description": "",
+  "id": "link_4547_3",
+  "link_target": "phoenix_chronicles:large_turbine_mechanics_3",
+  "optional_prereq_min_count": 1,
+  "parent": "none",
+  "positionX": 900,
+  "positionY": 540,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_2468_3",
+      "required": 1b
+    },
+    {
+      "id": "link_278d_3",
+      "required": 1b
+    },
+    {
+      "id": "link_7b33_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 0b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

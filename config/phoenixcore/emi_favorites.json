@@ -1,0 +1,22 @@
+{
+  "scope": "GLOBAL",
+  "pages": {
+    "default": [
+      {
+        "stack": {
+          "type": "item",
+          "id": "minecraft:flowering_azalea",
+          "amount": 5
+        }
+      }
+    ]
+  },
+  "activeByWorld": {
+    "sp_New_World": "default",
+    "sp_New_World__1_": "default",
+    "sp_Non_op": "default",
+    "sp_New_World__2_": "default",
+    "sp_New_World__3_": "default"
+  },
+  "pageOrder": []
+}

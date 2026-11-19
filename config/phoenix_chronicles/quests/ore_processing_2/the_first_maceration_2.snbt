@@ -1,0 +1,33 @@
+{
+  "chapter": "ORE_PROCESSING_2",
+  "description": "All good ore processing lines start with a crush, and in your case, you'll want to macerate either your §5Raw Ore§r, or your Ore blocks (if you're using §dSilk Touch§r!)
+
+When you can make the large multiblock Miners, your ore yield is almost §aquadrupled§r further, and you won't need to macerate for the first step - the §bLarge Miner§r will output its ores as if they had been macerated.",
+  "icon_item": "gtceu:lv_macerator",
+  "id": "the_first_maceration_2",
+  "parent": "none",
+  "positionX": 340,
+  "positionY": 407,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "start_here_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Well. You've gotta start somewhere!",
+  "tasks": [
+    {
+      "description": '"I\'m feeling pretty crushed right now."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:the_first_maceration_task_0_copy_5f95a3ba",
+      "type": "checkmark"
+    }
+  ],
+  "title": "The First Maceration",
+  "visibility": "NORMAL"
+}

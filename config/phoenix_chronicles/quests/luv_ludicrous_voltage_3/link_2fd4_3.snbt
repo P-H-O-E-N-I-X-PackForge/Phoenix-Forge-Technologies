@@ -1,0 +1,22 @@
+{
+  "chapter": "LUV_LUDICROUS_VOLTAGE_3",
+  "description": "",
+  "id": "link_2fd4_3",
+  "link_target": "phoenix_chronicles:styrenebutadiene_rubber_3",
+  "parent": "none",
+  "positionX": 270,
+  "positionY": 660,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "high_voltage_chemistry_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

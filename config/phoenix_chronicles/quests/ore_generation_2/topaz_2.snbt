@@ -1,0 +1,65 @@
+{
+  "chapter": "ORE_GENERATION_2",
+  "description": "Both Topaz ores are excellent subjects for eventual electrolysis.
+
+This makes this vein one of the best Fluorine sources.",
+  "icon_item": "gtceu:netherrack_topaz_ore",
+  "id": "topaz_2",
+  "parent": "none",
+  "positionX": 1140,
+  "positionY": 420,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Source of Copper, Fluorine",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw blue topaz"',
+      "item_id": "gtceu:raw_blue_topaz",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:topaz_task_0_copy_c3f262a6",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw topaz"',
+      "item_id": "gtceu:raw_topaz",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:topaz_task_1_copy_7f114ef1",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw chalcocite"',
+      "item_id": "gtceu:raw_chalcocite",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:topaz_task_2_copy_b45e6c14",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw bornite"',
+      "item_id": "gtceu:raw_bornite",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:topaz_task_3_copy_e5bff1e4",
+      "type": "item_check"
+    }
+  ],
+  "title": "Topaz",
+  "visibility": "NORMAL"
+}

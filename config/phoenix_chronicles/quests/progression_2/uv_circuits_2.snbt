@@ -1,0 +1,27 @@
+{
+  "chapter": "PROGRESSION_2",
+  "description": "Circuits along this line are §3UV§r, and are interchangeable for each other.",
+  "hide_dep_line": 1b,
+  "icon_item": "gtceu:uv_machine_casing",
+  "id": "uv_circuits_2",
+  "parent": "none",
+  "positionX": 180,
+  "positionY": 900,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_607e_2",
+      "required": 1b
+    },
+    {
+      "id": "link_5197_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "§3UV§r Circuits",
+  "visibility": "NORMAL"
+}

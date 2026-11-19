@@ -1,0 +1,28 @@
+{
+  "chapter": "CRAZY_AE2",
+  "description": "Similar to the regular export bus, but made for mobs, it enables automated deployment of stored creatures into the world.",
+  "id": "q_3b1f8fa18f3a9ba5",
+  "parent": "none",
+  "positionX": 580,
+  "positionY": 540,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"mob export bus"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_3b1f8fa18f3a9ba5_task_0",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain mob export bus",
+  "visibility": "NORMAL"
+}

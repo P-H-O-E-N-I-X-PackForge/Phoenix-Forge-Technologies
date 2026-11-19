@@ -1,0 +1,50 @@
+{
+  "chapter": "STEAM_AGE_2",
+  "description": "This is one of the two big reasons you needed to make that §aSnad setup§r. The §bresistor§r needs some §epaper§r to craft, so this passive sugarcane will be very useful to help you get through these early tiers.",
+  "icon_item": "minecraft:paper",
+  "id": "q_43f5194067ddcb4b_2",
+  "parent": "none",
+  "positionX": 1220,
+  "positionY": 260,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_614a47c0fd24887d_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 2,
+      "item_id": "minecraft:paper",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 1,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "The Start of Written Language",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 8,
+      "description": '"paper"',
+      "item_id": "minecraft:paper",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_43f5194067ddcb4b_task_0_copy_b0e4d95b",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain paper",
+  "visibility": "NORMAL"
+}

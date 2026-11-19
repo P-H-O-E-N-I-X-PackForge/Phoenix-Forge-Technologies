@@ -1,0 +1,46 @@
+{
+  "chapter": "EV_EXTREME_VOLTAGE_3",
+  "description": 'Tungsten in Swedish translates directly as "Heavy Stone", which is pretty funny. You may know of this element as Wolfram too, hence its formula being W.
+
+§aTungsten§r will be the main §1IV§r Cable material, but will also show its face elsewhere!',
+  "icon_item": "gtceu:tungsten_ingot",
+  "id": "tungsten_3",
+  "parent": "none",
+  "positionX": 720,
+  "positionY": 630,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "tungsten_chain_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 3,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Wolfram Alpha",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"tungsten ingot"',
+      "item_id": "gtceu:tungsten_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:tungsten_task_0_copy_3236f338",
+      "type": "item_check"
+    }
+  ],
+  "title": "Tungsten",
+  "visibility": "NORMAL"
+}

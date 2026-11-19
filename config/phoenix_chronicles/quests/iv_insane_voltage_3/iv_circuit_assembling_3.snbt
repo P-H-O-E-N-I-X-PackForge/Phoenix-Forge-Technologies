@@ -1,0 +1,59 @@
+{
+  "chapter": "IV_INSANE_VOLTAGE_3",
+  "description": "Woah! It's been tough to get here. You'll appreciate not having to make a new polymer for Circuits Boards.
+
+The §3IV Circuit Assembler§r unlocks the §1Quantum§r Circuit line.
+
+This also unlocks the §6best recipe§r for §dMV Circuits§r.",
+  "icon_item": "gtceu:iv_circuit_assembler",
+  "id": "iv_circuit_assembling_3",
+  "parent": "none",
+  "positionX": 810,
+  "positionY": 443,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "radon_3",
+      "required": 1b
+    },
+    {
+      "id": "iridium_and_osmium_3",
+      "required": 1b
+    },
+    {
+      "id": "rtm_alloy_coils_3",
+      "required": 1b
+    },
+    {
+      "id": "nether_stars_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 3,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"§9Elite Circuit Assembler §r"',
+      "item_id": "gtceu:iv_circuit_assembler",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:iv_circuit_assembling_task_0_copy_70a45f4b",
+      "type": "item_check"
+    }
+  ],
+  "title": "IV Circuit Assembling",
+  "visibility": "NORMAL"
+}

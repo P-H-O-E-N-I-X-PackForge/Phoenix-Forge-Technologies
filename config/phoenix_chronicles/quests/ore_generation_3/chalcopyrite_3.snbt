@@ -1,0 +1,74 @@
+{
+  "chapter": "ORE_GENERATION_3",
+  "description": "A great vein for the early game. Copper and Tin to make Bronze, Realgar for your first source of Arsenic, and Zeolite for... nothing much.
+
+---
+
+
+§l§3Lore:§r§o As GregTech used to auto-generate its recipes, Zeolite used to electrolyze in batches of 141 dust at a time. Whoops!",
+  "icon_item": "gtceu:chalcopyrite_ore",
+  "id": "chalcopyrite_3",
+  "parent": "none",
+  "positionX": 660,
+  "positionY": 260,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ore_generation_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Source of Copper, Tin",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw chalcopyrite"',
+      "item_id": "gtceu:raw_chalcopyrite",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:chalcopyrite_task_0_copy_68001660",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw zeolite"',
+      "item_id": "gtceu:raw_zeolite",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:chalcopyrite_task_1_copy_45835665",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw cassiterite"',
+      "item_id": "gtceu:raw_cassiterite",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:chalcopyrite_task_2_copy_8eb243e6",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"raw realgar"',
+      "item_id": "gtceu:raw_realgar",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:chalcopyrite_task_3_copy_5d330461",
+      "type": "item_check"
+    }
+  ],
+  "title": "Chalcopyrite",
+  "visibility": "NORMAL"
+}

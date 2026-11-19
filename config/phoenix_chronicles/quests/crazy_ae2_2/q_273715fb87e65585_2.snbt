@@ -1,0 +1,32 @@
+{
+  "chapter": "CRAZY_AE2_2",
+  "description": "The ME Data Controller is the heart of Crazy AE2 Addons data system. It stores network variables extracted by Data Extractor and allows other blocks (like Display, Data Tracker or Data Processor) to use them.
+
+- Insert AE Cell Components into the controllers slots.
+
+- Each 1K of a Cell Component equals 1 variable of storage (16K = 16 variables, etc.).",
+  "id": "q_273715fb87e65585_2",
+  "parent": "none",
+  "positionX": 340,
+  "positionY": 700,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"me data controller"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_273715fb87e65585_task_0_copy_9ffc3db7",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain me data controller",
+  "visibility": "NORMAL"
+}

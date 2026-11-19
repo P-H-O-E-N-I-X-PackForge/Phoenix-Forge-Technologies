@@ -1,0 +1,30 @@
+{
+  "chapter": "HEATING_COILS_3",
+  "description": "",
+  "id": "link_10f2_3",
+  "link_target": "phoenix_chronicles:nichrome_coils_3",
+  "parent": "none",
+  "positionX": 420,
+  "positionY": 180,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_4999_3",
+      "required": 1b
+    },
+    {
+      "id": "ice_cold_3",
+      "required": 1b
+    },
+    {
+      "id": "nichrome_3",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}
