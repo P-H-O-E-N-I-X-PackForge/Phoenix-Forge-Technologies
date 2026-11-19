@@ -1,25 +1,13 @@
 {
   "disabled": [],
-  "globalScale": 0.7663934,
+  "globalScale": 1.0,
   "buttonScale": {},
   "buttonAnchor": {},
   "hideCount": {},
   "hoverCount": {
-    "phoenixcore_continuum": 12,
-    "phoenixcore_conflux": 21,
-    "phoenix_essentials.weather": 2,
-    "phoenix_essentials.gamemode": 1,
-    "phoenix_chronicles": 9,
-    "phoenix_essentials.trash": 2,
-    "phoenix_continuum": 6,
-    "phoenix_essentials.settings": 4,
-    "phoenix_domains": 9,
-    "phantasia": 20,
-    "phoenix_guilds": 12,
-    "phoenix_essentials.time": 5,
-    "phoenix_excavate": 4,
-    "solaris": 3,
-    "phoenix_archive": 4
+    "phoenixcore_conflux": 1,
+    "phoenix_excavate": 1,
+    "phoenix_archive": 3
   },
   "gravityMode": false,
   "gravityPlaced": []

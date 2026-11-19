@@ -2,93 +2,93 @@
   "ore": [
     {
       "type": "TAG",
-      "id": "forge:ores"
+      "id": "c:ores"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/coal"
+      "id": "c:ores/coal"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/iron"
+      "id": "c:ores/iron"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/copper"
+      "id": "c:ores/copper"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/gold"
+      "id": "c:ores/gold"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/redstone"
+      "id": "c:ores/redstone"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/lapis"
+      "id": "c:ores/lapis"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/diamond"
+      "id": "c:ores/diamond"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/emerald"
+      "id": "c:ores/emerald"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/quartz"
+      "id": "c:ores/quartz"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/netherite_scrap"
+      "id": "c:ores/netherite_scrap"
     }
   ],
   "any": [
     {
       "type": "TAG",
-      "id": "forge:ores"
+      "id": "c:ores"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/coal"
+      "id": "c:ores/coal"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/iron"
+      "id": "c:ores/iron"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/copper"
+      "id": "c:ores/copper"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/gold"
+      "id": "c:ores/gold"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/redstone"
+      "id": "c:ores/redstone"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/lapis"
+      "id": "c:ores/lapis"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/diamond"
+      "id": "c:ores/diamond"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/emerald"
+      "id": "c:ores/emerald"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/quartz"
+      "id": "c:ores/quartz"
     },
     {
       "type": "TAG",
-      "id": "forge:ores/netherite_scrap"
+      "id": "c:ores/netherite_scrap"
     },
     {
       "type": "TAG",

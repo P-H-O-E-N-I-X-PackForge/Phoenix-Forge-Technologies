@@ -107,3 +107,11 @@
 	enableTpx = true
 	#If false, disables /tpforce and /tphere entirely.
 	enableTpforce = true
+	#If false, disables /leaderboards and the leaderboards GUI entirely.
+	enableLeaderboards = true
+
+[leaderboards]
+	#Days per leaderboard season before it rolls over and crowns the top player in each category. 0 = no seasons (all-time only).
+	# Default: 7
+	# Range: 0 ~ 365
+	leaderboardSeasonDays = 7

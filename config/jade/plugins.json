@@ -20,7 +20,7 @@
     "fluid_storage.detailed": false,
     "next_entity_drop": true,
     "energy_storage": true,
-    "entity_armor.max_for_render": 40,
+    "entity_armor.max_for_render": 20,
     "breaking_progress": true,
     "tnt_stability": true,
     "item_storage.items_per_line": 9,
@@ -81,6 +81,7 @@
   "gtceu": {
     "primitive_pump": true,
     "auto_output_info": true,
+    "lockable_hatch_provider": true,
     "workable_provider": true,
     "transformer": true,
     "energy_converter_provider": true,

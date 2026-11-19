@@ -9,7 +9,7 @@ This is not a story of invention, but of reclamation.
 This is: §4§lPhoenix Forge Technologies§r§r
 
 And you WILL get back what you lost.',
-  "icon_item": "minecraft:writable_book",
+  "icon_item": "minecraft:tuff_brick_stairs",
   "id": "q_263fd1f608390bb8",
   "parent": "none",
   "positionX": 864,

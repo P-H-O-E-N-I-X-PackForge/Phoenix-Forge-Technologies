@@ -3001,7 +3001,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "PhoenixCore-0.8.0.jar",
+                    "file_name": "PhoenixCore-0.8.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -3009,16 +3009,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9705/579/PhoenixCore-0.8.0.jar",
-                    "id": "9705579",
+                    "url": "https://edge.forgecdn.net/files/9706/677/PhoenixCore-0.8.1.jar",
+                    "id": "9706677",
                     "parent_id": "1355504",
                     "hashes": {
-                        "sha1": "e3fe8f48de25247ef0ddd22587d9cd19a2c2701b",
-                        "md5": "aff4d54066150ebf93baf8bbe6bbe932"
+                        "sha1": "cb30885c4b55b2f1c613151d5fffd805766fed03",
+                        "md5": "1f5de38e84cc39e001465e72c1c81ba2"
                     },
                     "required_dependencies": [],
-                    "size": 27999846,
-                    "date_published": "2026-11-19T20:38:41.943Z"
+                    "size": 28042427,
+                    "date_published": "2026-11-19T22:09:59.283Z"
                 }
             ]
         },

@@ -1,50 +1,3 @@
-[inventoryButton]
-	#Set to 'NONE' for no inventory button. Set to 'NEAREST' for an inventory button that teleports to the nearest waystone. Set to 'ANY' for an inventory button that opens the waystone selection menu. Set to a waystone name for an inventory button that teleports to a specifically named waystone.
-	inventoryButton = ""
-	#The x position of the inventory button in the inventory.
-	inventoryButtonX = 58
-	#The y position of the inventory button in the inventory.
-	inventoryButtonY = 60
-	#The y position of the inventory button in the creative menu.
-	creativeInventoryButtonX = 88
-	#The y position of the inventory button in the creative menu.
-	creativeInventoryButtonY = 33
-
-[worldGen]
-	#Set to 'PRESET_FIRST' to first use names from the nameGenerationPresets. Set to 'PRESET_ONLY' to use only those custom names. Set to 'MIXED' to have some waystones use custom names, and others random names.
-	#Allowed Values: PRESET_FIRST, RANDOM_ONLY, PRESET_ONLY, MIXED
-	nameGenerationMode = "PRESET_FIRST"
-	#Set to REGULAR to have waystones spawn in some villages. Set to FREQUENT to have waystones spawn in most villages. Set to DISABLED to disable waystone generation in villages. Waystones will only spawn in vanilla or supported villages.
-	#Allowed Values: DISABLED, REGULAR, FREQUENT
-	spawnInVillages = "REGULAR"
-	#Set to 'DEFAULT' to only generate the normally textured waystones. Set to 'MOSSY' or 'SANDY' to generate all as that variant. Set to 'BIOME' to make the style depend on the biome it is generated in.
-	#Allowed Values: DEFAULT, MOSSY, SANDY, BLACKSTONE, RED_NETHER_BRICKS, DEEPSLATE, END_STONE, PURPUR, PRISMARINE, MUD_BRICKS, BIOME
-	wildWaystoneStyle = "BIOME"
-	#Approximate chunk distance between wild waystones being generated. Set to 0 to disable generation.
-	chunksBetweenWildWaystones = 25
-	#List of dimensions that wild waystones are allowed to spawn in. If left empty, all dimensions except those in wildWaystonesDimensionDenyList will be able to spawn waystones, provided the biomes are in the `has_structure/waystone` tag.
-	wildWaystonesDimensionAllowList = ["minecraft:the_end", "minecraft:overworld", "minecraft:the_nether"]
-	#List of dimensions that wild waystones are not allowed to spawn in, even if the biome is in the `has_structure/waystone` tag. Only used if wildWaystonesDimensionAllowList is empty.
-	wildWaystonesDimensionDenyList = []
-	#The template to use when generating new names. Supported placeholders are {Biome} (english biome name) and {MrPork} (the default name generator).
-	nameGenerationTemplate = "{MrPork}"
-	#These names will be used for the PRESET name generation mode. See the nameGenerationMode option for more info.
-	nameGenerationPresets = []
-
-[client]
-	#If enabled, the text overlay on waystones will no longer always render at full brightness.
-	disableTextGlow = false
-
-[compatibility]
-	#If enabled, JourneyMap waypoints will be created for each activated waystone.
-	journeyMap = true
-	#If enabled, JourneyMap waypoints will only be created if the mod 'JourneyMap Integration' is not installed
-	preferJourneyMapIntegrationMod = true
-	#If enabled, Waystones will add markers for waystones and sharestones to Dynmap.
-	dynmap = true
-	#Set to true to apply Waystones' entity teleport packet fix to all entity teleports, including vanilla and other mods.
-	fixVanillaTeleportBug = false
-
 [general]
 	#List of waystone origins that should prevent others from editing. PLAYER is special in that it allows only edits by the owner of the waystone.
 	restrictedWaystones = ["PLAYER"]
@@ -63,6 +16,39 @@
 	warpPlateCooldownTime = 20
 	#The time in ticks it takes to use a scroll. This is the charge-up time when holding right-click.
 	scrollUseTime = 32
+
+[inventoryButton]
+	#Set to 'NONE' for no inventory button. Set to 'NEAREST' for an inventory button that teleports to the nearest waystone. Set to 'ANY' for an inventory button that opens the waystone selection menu. Set to a waystone name for an inventory button that teleports to a specifically named waystone.
+	inventoryButton = ""
+	#The x position of the inventory button in the inventory.
+	inventoryButtonX = 58
+	#The y position of the inventory button in the inventory.
+	inventoryButtonY = 60
+	#The y position of the inventory button in the creative menu.
+	creativeInventoryButtonX = 88
+	#The y position of the inventory button in the creative menu.
+	creativeInventoryButtonY = 33
+
+[worldGen]
+	#Set to 'DEFAULT' to only generate the normally textured waystones. Set to 'MOSSY' or 'SANDY' to generate all as that variant. Set to 'BIOME' to make the style depend on the biome it is generated in.
+	#Allowed Values: DEFAULT, MOSSY, SANDY, BLACKSTONE, RED_NETHER_BRICKS, DEEPSLATE, END_STONE, PURPUR, PRISMARINE, MUD_BRICKS, BIOME
+	wildWaystoneStyle = "BIOME"
+	#Approximate chunk distance between wild waystones being generated. Set to 0 to disable generation.
+	chunksBetweenWildWaystones = 25
+	#List of dimensions that wild waystones are allowed to spawn in. If left empty, all dimensions except those in wildWaystonesDimensionDenyList will be able to spawn waystones, provided the biomes are in the `has_structure/waystone` tag.
+	wildWaystonesDimensionAllowList = ["minecraft:the_end", "minecraft:overworld", "minecraft:the_nether"]
+	#List of dimensions that wild waystones are not allowed to spawn in, even if the biome is in the `has_structure/waystone` tag. Only used if wildWaystonesDimensionAllowList is empty.
+	wildWaystonesDimensionDenyList = []
+	#Set to 'PRESET_FIRST' to first use names from the nameGenerationPresets. Set to 'PRESET_ONLY' to use only those custom names. Set to 'MIXED' to have some waystones use custom names, and others random names.
+	#Allowed Values: PRESET_FIRST, RANDOM_ONLY, PRESET_ONLY, MIXED
+	nameGenerationMode = "PRESET_FIRST"
+	#The template to use when generating new names. Supported placeholders are {Biome} (english biome name) and {MrPork} (the default name generator).
+	nameGenerationTemplate = "{MrPork}"
+	#These names will be used for the PRESET name generation mode. See the nameGenerationMode option for more info.
+	nameGenerationPresets = []
+	#Set to REGULAR to have waystones spawn in some villages. Set to FREQUENT to have waystones spawn in most villages. Set to DISABLED to disable waystone generation in villages. Waystones will only spawn in vanilla or supported villages.
+	#Allowed Values: DISABLED, REGULAR, FREQUENT
+	spawnInVillages = "REGULAR"
 
 [teleports]
 	#Set to false to simply disable all xp costs. See warpRequirements for more fine-grained control.
@@ -83,6 +69,20 @@
 	entityDenyList = ["minecraft:wither"]
 	#Set to true to enable warp modifier items for applying status effects on teleports.
 	enableModifiers = true
+
+[client]
+	#If enabled, the text overlay on waystones will no longer always render at full brightness.
+	disableTextGlow = false
+
+[compatibility]
+	#If enabled, JourneyMap waypoints will be created for each activated waystone.
+	journeyMap = true
+	#If enabled, JourneyMap waypoints will only be created if the mod 'JourneyMap Integration' is not installed
+	preferJourneyMapIntegrationMod = true
+	#If enabled, Waystones will add markers for waystones and sharestones to Dynmap.
+	dynmap = true
+	#Set to true to apply Waystones' entity teleport packet fix to all entity teleports, including vanilla and other mods.
+	fixVanillaTeleportBug = false
 
 [blueMap]
 	#Controls whether Waystones' BlueMap integration should be loaded

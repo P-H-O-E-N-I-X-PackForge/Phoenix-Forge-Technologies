@@ -51,3 +51,11 @@
 [requirements]
 	#If set, vein-mining only triggers when the player's held tool carries this enchantment (registry id, e.g. "minecraft:silk_touch", or a modded enchant's id). Leave blank (default) to require nothing. This only gates whether a break continues into a full vein-mine. It doesn't touch vanilla mining of the single block itself. For anything more elaborate than "needs one specific enchant" (a custom item, an NBT flag, a whole other mod's mechanic), use ExcavateAPI.registerItemGate(...) instead. This config option is just the no-code path for the common case.
 	requiredEnchantment = ""
+
+[machines]
+	#Whether machines that break blocks through a fake player (Create deployers, including ones on contraptions, and similar automation from other mods) may trigger vein-mining. Off by default. Fake players have no client to toggle vein-mining, so when this is on they use the shape and match mode set below instead of any player's own settings. Machines never use their owner's settings, tool, hunger or inventory, and their drops fall in the world instead of going to a player. Note that Create's drills, saws and harvesters break blocks without any player at all, so they can't trigger vein-mining whatever this is set to.
+	allowFakePlayerVeinMining = false
+	#Shape id used for machine vein-mines (only matters if allowFakePlayerVeinMining is on). Built-ins: blob, tunnel, layer, wall, staircase, shapeless. Still subject to the disabled-shapes list.
+	machineShape = "phoenix_excavate:blob"
+	#Match mode id used for machine vein-mines (only matters if allowFakePlayerVeinMining is on). Built-ins: exact, match_ore, match_any. Still subject to the disabled-match-modes list.
+	machineMatchMode = "phoenix_excavate:exact"

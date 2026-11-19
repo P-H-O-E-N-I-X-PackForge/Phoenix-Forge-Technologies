@@ -8,7 +8,9 @@ The early game is intended to be mostly §aeasy§r. To that end, rubber can be m
 
 
 ---",
+  "icon_texture": "phoenixcore:textures/item/pft_icon.png",
   "id": "phoenix_forge_technologies",
+  "node_size_px": 85,
   "parent": "none",
   "positionX": 708,
   "positionY": 460,

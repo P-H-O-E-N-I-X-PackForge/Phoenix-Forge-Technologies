@@ -20,13 +20,13 @@
     "description": "The URL to be opened when the player clicks the link"
   },
   "clickhere": {
-    "value": "\u00a7^[Discord Link]",
+    "value": "§^[Discord Link]",
     "category": "General Settings",
     "description": "clickable text"
   },
   "clickableTextColor": {
     "value": 15631086,
     "category": "Chat",
-    "description": "The RGB color code for the clickable text '[Click here]"
+    "description": "The RGB color code for the clickable text \u0027[Click here]"
   }
 }

@@ -64,3 +64,11 @@ build/
 .pakku/remote/
 .pakku/shelf/
 /kubejs_migration_backup/
+
+# --- Written by the game into the linked config folder ---
+config/solaris/mapdata/
+config/ars_nouveau/search_index/
+config/phoenix_essentials/player_index.json
+config/phoenix_essentials/leaderboards.json
+config/**/*.bak
+config/**/*.tmp

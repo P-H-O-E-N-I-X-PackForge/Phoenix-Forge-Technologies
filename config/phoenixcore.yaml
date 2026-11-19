@@ -206,10 +206,6 @@ wirelessTerminal:
   # Default: 8.0
   uvEmitterBonus: 8.0
 
-# Show the recipes that your discipline cannot use in the recipe viewer, marked with a
-# diamond, instead of hiding them. Useful to see what the other paths get. Default: false
-showOtherDisciplineRecipes: false
-
 # Whether buying a shop entry requires winning a quick timing minigame first.
 shopMinigameEnabled: true
 
@@ -222,107 +218,6 @@ wingsOfFire:
   # Sneak + right-click your own phoenix with an empty hand to tell it to stay where it is (in the air
   # too), and again to let it follow you. It un-stays when you ride it. Default: true
   stayCommand: true
-
-# Mobs in the Conflux dimensions. What spawns where is data: data/<namespace>/conflux/spawns/*.json.
-confluxSpawns:
-  # Whether the Conflux spawn lists are used at all. Default: true
-  enabled: true
-
-  # Ticks between spawn attempts near each player. Default: 400 (20 seconds)
-  intervalTicks: 400
-
-  # Chance each attempt actually spawns something. Default: 0.5
-  chance: 0.5
-
-  # Distance around a player, in blocks, within which a kind of mob counts toward its cap.
-  # Default: 96
-  countRadius: 96
-
-# Link between Conflux and the Solaris map (only used when Solaris is installed).
-confluxSolaris:
-  # Whether the Solaris link is used at all. Default: true
-  enabled: true
-
-  # Gate Solaris map features inside the Conflux dimensions behind research: the basic map needs a
-  # chosen discipline, and the underground map, globe view and mob display need that discipline's
-  # commitment node. Default: false
-  # Off by default so it never changes an existing world. Either way the gate ids
-  # conflux:discipline, conflux:discipline/<id>, conflux:core/<id> and conflux:node/<node id> can be
-  # used from Solaris's own progressionGates server config.
-  gateMapFeatures: false
-
-  # Pin the Conflux landforms (volcanoes, geysers, cenotes, floating islands...) a research team has
-  # found onto the Solaris map. Default: true
-  landformMarkers: true
-
-  # Draw where the physics of the landforms your team has found act on the Solaris map (updrafts, low
-  # gravity, conveyors, bounce pads, slick rock), and a live countdown above each geyser vent. Client side.
-  # Default: true
-  landformZones: true
-
-  # Paint the chasms of the Conflux Void (the places with no ground) as a deep abyss with twinkling stars on
-  # the Solaris map, instead of leaving them empty. Client side. Default: true
-  voidChasms: true
-
-  # Sculk Conflux: the world grows over the ground where players have spent time, and the Solaris map
-  # tints the chunks it knows. Server side for the growth. Default: true
-  familiarityGrowth: true
-
-  # Tint the chunks the Sculk knows on the Solaris map and minimap. Client side. Default: true
-  familiarityOverlay: true
-
-  # Show your team's Research Terminals and the Ethereal Spawn on the Solaris map. Default: true
-  researchSiteMarkers: true
-
-  # Show your team's Tesla towers and range extenders (green when online) and Continuum Launch
-  # Complexes on the Solaris map. Default: true
-  networkSiteMarkers: true
-
-  # Add a Continuum page to the Solaris map: a top-down map of each planet and moon you have found, with
-  # mapped deposits, your outpost and your personal dimension on it. Client side. Default: true
-  continuumPage: true
-
-  # List every Continuum body on the Solaris Continuum page and its search, including ones your team has
-  # not detected yet (shown dimmed, without markers). Off: only bodies you have detected. Default: true
-  continuumPageShowUndiscovered: true
-
-  # Ore sense: inside a Conflux dimension, mark the ore around you on the Solaris map. How much you see
-  # grows with your discipline's research: some ore is there, then which ore, then exactly where, how
-  # much and how deep. Default: true
-  oreSense: true
-
-  # Whether ore sense remembers what a team has sensed. PERSISTENT: it stays on their map and is
-  # refreshed when they return. LIVE: only the ore around the player right now is shown.
-  # Default: PERSISTENT. Scripts can change it per discipline through OreSenseApi.
-  # Allowed values:
-  # - PERSISTENT
-  # - LIVE
-  oreSenseMemory: PERSISTENT
-
-  # Comma-separated disciplines (phoenix, sculk, void, sealed_a, sealed_b) whose ore sense is always LIVE,
-  # whatever oreSenseMemory says. Default: empty
-  oreSenseLiveDisciplines: {}
-
-  # How many chunks around you ore sense looks. Default: 6
-  oreSenseRadiusChunks: 6
-
-  # Fewest ore blocks of one kind in a chunk before it is marked. Default: 6
-  oreSenseMinBlocks: 6
-
-  # Percent of your discipline's research nodes you need for ore sense to say which ore it is (tier 2).
-  # Any research at all gives tier 1. Default: 40
-  oreTier2Percent: 40
-
-  # Percent of your discipline's research nodes you need for ore sense to give the exact spot, amount
-  # and depth (tier 3). Default: 80
-  oreTier3Percent: 80
-
-  # How far past a landform's edge, in blocks, you have to be to discover it. Default: 48
-  discoverMargin: 48
-
-  # Tint the Solaris map with the accent colour of your Conflux discipline, and give each Conflux
-  # dimension its own fog of war. Client side. Default: true
-  disciplineSkin: true
 
 # Config options for OmniPacks base values
 OmniPackBaseValues:

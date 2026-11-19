@@ -3,6 +3,11 @@ features:
   # status, rebirth cooldown, energy bar) is drawn at all. Set to false to hide it entirely.
   techSuiteHUDEnabled: true
 
+  # Open the Tesla Tower as a full-screen, animated UI (a storm, the tower powering up, the network
+  # arcing to every machine drawing from it) instead of the stock machine panel. Off by default.
+  # Sneak-clicking the tower still opens the stock panel either way.
+  fullScreenTowerUi: false
+
   # The connection mode for Tesla Towers.
   # TEAM_AUTO: All towers under a team/player share the same cloud automatically.
   # DATA_STICK: Towers must be manually linked to hatches using a Data Stick.
