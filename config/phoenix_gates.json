@@ -1,0 +1,14 @@
+{
+  "_about": "Feature gates. 'feature' is what a mod asks about, 'scope' a dimension id (or, for continuum:* features, a body or system id) or * , 'anyOf' gate expressions: the feature is open when any of them is.",
+  "bindings": [
+    { "feature": "continuum:survey",  "anyOf": ["conflux:flag/space_survey"] },
+    { "feature": "continuum:extract", "anyOf": ["conflux:flag/space_extraction"] },
+    { "feature": "continuum:outpost", "anyOf": ["conflux:flag/space_outposts"] },
+    { "feature": "continuum:station", "anyOf": ["conflux:flag/space_stations"] },
+    { "feature": "continuum:rescue",  "anyOf": ["conflux:flag/space_rescue"] },
+    { "feature": "continuum:shell",   "anyOf": ["conflux:flag/space_shells"] },
+
+    { "feature": "continuum:station", "scope": "phoenix_continuum:tenebrae", "anyOf": ["conflux:flag/space_singularity_shield"] },
+    { "feature": "continuum:outpost", "scope": "phoenix_continuum:event",    "anyOf": ["conflux:flag/space_singularity_shield"] }
+  ]
+}

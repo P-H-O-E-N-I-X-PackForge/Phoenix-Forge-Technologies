@@ -493,8 +493,8 @@ teslaBatteries:
   # HV Tesla Battery capacity, in EU. Default 57,600,000.
   hvCapacity: 5.76E7
 
-  # EV Tesla Battery capacity, in EU. Default 37,500,000.
-  evCapacity: 3.75E7
+  # EV Tesla Battery capacity, in EU. Default 375,000,000.
+  evCapacity: 3.75E8
 
   # IV Tesla Battery capacity, in EU. Default 750,000,000.
   ivCapacity: 7.5E8

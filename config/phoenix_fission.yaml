@@ -15,7 +15,7 @@ fission:
   # tuned for the RATED heat model so the mod is playable out of the box.
   # Pack devs defining their own components (KubeJS) should set this to false.
   # Changing it needs a restart; components already placed in a world vanish when turned off.
-  defaultComponentsEnabled: true
+  defaultComponentsEnabled: false
 
   # Enable the Nuke block.
   nukeEnabled: true

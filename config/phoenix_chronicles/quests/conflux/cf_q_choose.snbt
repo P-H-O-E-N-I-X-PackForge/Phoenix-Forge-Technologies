@@ -1,0 +1,41 @@
+{
+  "chapter": "CONFLUX",
+  "description": "Each discipline is a way of working, and the Conflux will only teach you one. Choose with care.",
+  "icon_item": "minecraft:compass",
+  "id": "cf_q_choose",
+  "parent": "none",
+  "positionX": 270,
+  "positionY": 80,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "cf_q_begin",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "levels": 5,
+      "type": "xp"
+    }
+  ],
+  "shape": "CIRCLE",
+  "subtitle": "The Conflux",
+  "tags": [
+    "conflux"
+  ],
+  "tasks": [
+    {
+      "description": '"Choose a discipline"',
+      "discipline": "",
+      "optional": 0b,
+      "task_id": "phoenixcore:conflux/conflux/choose/t0",
+      "type": "conflux_discipline"
+    }
+  ],
+  "title": "Choose a Discipline",
+  "visibility": "NORMAL"
+}
