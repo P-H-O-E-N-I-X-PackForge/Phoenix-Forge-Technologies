@@ -180,6 +180,7 @@ normal p2ps
 Autocrafting
 second drawer upgrade
 4k storage components/fluid cells/crafting storage/etc
+travel anchors
 
 # EV 
 third drawer upgrade
@@ -195,7 +196,6 @@ greater energy card
 
 # IV
 4th drawer upgrade
-travel anchors
 64k storage component/crafting storage/etc
 expanded io port
 expanded pattern provider

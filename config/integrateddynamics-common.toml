@@ -1,6 +1,3 @@
-
-[core]
-
 	[core.general]
 		#The ingredient network observation frequency slowdown rate in ticks.
 		ingredientNetworkObserverFrequencyDecreaseFactor = 5
@@ -44,8 +41,10 @@
 		operatorRecursionLimit = 256
 		#If the version checker should be enabled.
 		versionChecker = true
-
-[general]
+		#If variable card IDs should be logged during evaluation. This is useful for debugging crashes caused by card evaluation.
+		logCardEvaluation = false
+		#When true, network elements will tick, irrespective of whether their chunk is loaded or not.
+		tickUnloadedNetworkElements = false
 
 	[general.general]
 		#The energy usage multiplier for networks.
@@ -104,8 +103,12 @@
 		diagnosticsWebServerPort = 3030
 		#The base energy usage for the machine reader.
 		machineReaderBaseConsumption = 1
-
-[machine]
+		#The minimum update intervals to enforce for specific parts. You can add entries in the form of 'integrateddynamics:machine_reader:10', where '10' refers to the number of ticks.
+		partMinimumUpdateIntervals = []
+		#The minimum update interval to enforce for all parts, in number of ticks.
+		partsMinimumUpdateInterval = 1
+		#The base energy usage for the delayer.
+		delayerBaseConsumption = 2
 
 	[machine.general]
 		#The maximum offset in blocks a part can target.
@@ -122,6 +125,16 @@
 		maxDirectionalConnectorOffset = 512
 		#The distance from which part offsets should be shown.
 		partOffsetRenderDistance = 16
+		#When true, disable the collision for cable.
+		disableCableCollision = false
+		#If encoded values may be decoded, by the Decode Value element of the Logic Programmer and by the Decode operator.
+		valueDecodingEnabled = true
+		#The maximum length of the text of an expression in the logic programmer.
+		expressionMaxLength = 8192
+		#The maximum length of an uncompressed encoded value, both when encoding and when decoding.
+		valueEncodingMaxLength = 65536
+		#The maximum nesting depth of an encoded value, both when encoding and when decoding.
+		valueEncodingMaxDepth = 512
 
 	[machine.cable]
 		#If cable shapes should be determined dynamically. Disable this if FPS issues would occur.
@@ -161,13 +174,13 @@
 		#The energy capacity of a mechanical drying basin.
 		capacity = 100000
 
-[worldgeneration]
+	[machine.coal_generator]
+		#The energy production rate (in RF/t) of the coal generator.
+		energyPerTick = 20
 
 	[worldgeneration.menril_log_filled]
 		#The 1/x chance at which Menril Wood will be filled with Menril Resin when generated, the higher this value, the lower the chance.
 		filledMenrilLogChance = 10
-
-[item]
 
 	[item.menril_berries]
 		#If the berries should give the night vision effect when eaten.
@@ -175,7 +188,6 @@
 
 	[item.on_the_dynamics_of_integration]
 		#If the info book should automatically obtained when the player first spawns.
-		obtainOnSpawn = true
+		obtainOnSpawn = false
 		#If the info book can give item rewards for tutorial completion.
 		bookRewards = true
-

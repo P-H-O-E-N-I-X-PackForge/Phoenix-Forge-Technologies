@@ -1,8 +1,6 @@
 # The Aether Crucible, and recipes that differ by discipline
 
-The Aether Crucible (`phoenixcore:aether_crucible`, around EV) is the everyday resource-production machine. It took over
-the common-ore work of the Dimensional Anchor and the Aetherial Fabricator: still good, not the best, with a slight edge
-from its logic. It has its own recipe type, `phoenixcore:aether_crucible`; it no longer runs assembler recipes.
+
 
 ## What it makes
 

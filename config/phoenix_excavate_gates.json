@@ -1,0 +1,4 @@
+{
+  "_about": "Tiers raise or lock Phoenix Excavate\u0027s settings per player as gates open. \u0027when\u0027 is a gate expression (a | b \u0026 !c), \u0027scope\u0027 a dimension id or *, and \u0027set\u0027 any of: maxVeinSizeCap, lockMaxVeinSize, lockRespectDurability, lockRespectHunger, lockRespectEnchantments, lockCollectToPlayer, lockToolTier, lockPlaceConsumesInventory, lockPlaceReplacesMatching, lockOreList, lockAnyList, disabledShapes, disabledMatchModes, harvestReplants, useExtraItems, veinBlocksPerTick, veinTriggerDebounceTicks, requiredEnchantment, allowFakePlayerVeinMining, machineShape, machineMatchMode, oreListDefaults, anyListDefaults. Tiers apply in order, so list them from the lowest up. Example (delete the underscore to use it): { \"when\": \"conflux:discipline\", \"set\": { \"maxVeinSizeCap\": 32, \"lockMaxVeinSize\": true } }",
+  "tiers": []
+}

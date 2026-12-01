@@ -1,6 +1,3 @@
-
-[core]
-
 	[core.general]
 		#If mod compatibility loader should crash hard if errors occur in that process.
 		crashOnModCompatCrash = false
@@ -10,10 +7,9 @@
 		analytics = true
 		#If the version checker should be enabled.
 		versionChecker = true
-
-[machine]
+		#Only enable this if you know what you are doing, as this will cause lag! This will log checks to the DataComparator where equal items have unequal data components.
+		debugLogUnequalItemDataComponents = false
 
 	[machine.general]
-		#The NBT Paths that should be filtered away when checking equality.
-		ignoreNbtPathsForEqualityFilters = ["$.ForgeCaps[\"astralsorcery:cap_item_amulet_holder\"]", "$.binding", "$.energy"]
-
+		#The data component types that should be filtered away when checking equality.
+		ignoreDataComponentsForEqualityFilters = []

@@ -12,7 +12,6 @@ Generated from `recipes-20261111-215134.csv` by `tools/dump_report.py`.
 | Material | Via | Dust made at | Ingot / gem made at | Plate made at | Rod made at | Gear made at | Forms |
 |---|---|---|---|---|---|---|---|
 | copper | ulv_electric_motor | ULV | - | ULV | ULV | - | 13 |
-| gallium_arsenide | solar_panel_ulv | ULV | ULV | ULV | - | - | 5 |
 | lead | dynamo_hatch_ulv | ULV | ULV | ULV | ULV | - | 15 |
 | magnetic_iron | voltage_coil_ulv | LV | LV | - | ULV | - | 7 |
 | rubber | ulv_electric_pump | ULV | ULV | ULV | ULV | - | 8 |
@@ -20,6 +19,10 @@ Generated from `recipes-20261111-215134.csv` by `tools/dump_report.py`.
 | tin | ulv_power_transformer | ULV | ULV | ULV | ULV | - | 13 |
 | wood | ulv_machine_hull | ULV | - | ULV | - | ULV | 8 |
 | wrought_iron | casing_ulv | ULV | ULV | ULV | ULV | ULV | 12 |
+
+look at lead and magnetic iron to see if they are actually needed
+
+
 
 
 ## First consumed at LV (17)
@@ -218,7 +221,7 @@ polyphenylene_sulfide, polyvinyl_butyral, polyvinyl_chloride, potash, potassium,
 potassium_feldspar, potassium_ferrocyanide, potassium_hydroxide, potassium_iodide, potassium_sulfate, potin, powellite, protactinium, prussian_blue, 
 
 
-pyrite, pyrochlore, pyrolusite, pyrope, quartz_sand, quicklime, rad_away, radium, rare_earth, rarest_metal_mixture, raw_rubber, raw_styrene_butadiene_rubber,
+quartz_sand, quicklime, rad_away, radium, rare_earth, rarest_metal_mixture, raw_rubber, raw_styrene_butadiene_rubber,
 realgar, red_alloy, red_garnet, red_granite, redrock, redstone, reinforced_epoxy_resin, rhodium, rock_salt, rubber_pressure, ruby, 
 ruthenium_tetroxide, ruthenium_trinium_americium_neutronate, rutile, salt, saltpeter, samarium, samarium_iron_arsenic_oxide, sapphire, scheelite, 
 sculk, silicon, silicon_dioxide, silver, titanium_carbide, titanium_trifluoride, titanium_tungsten_carbide, topaz, treated_wood,
@@ -226,4 +229,7 @@ treated_wood_pressure, tricalcium_phosphate, trinium_sulfide,
 trona, tuff, tungstate, tungstic_acid, uraninite, uranium_235, uranium_238, uranium_rhodium_dinaquadide, uranium_triplatinum, uvarovite,
 
 
-vanadium_magnetite, watertight_steel, wax, wheat, wulfenite, yellow_garnet, yellow_limonite, yttrium, zeolite, zeron_100, zinc, zinc_sulfide, zincite, zirconium
+ watertight_steel, wax, wheat, yttrium, zeolite, zeron_100, zinc, zinc_sulfide, zincite, zirconium
+
+## Ores
+pyrite, pyrochlore, pyrolusite, pyrope, vanadium_magnetite, wulfenite, yellow_garnet, yellow_limonite, 

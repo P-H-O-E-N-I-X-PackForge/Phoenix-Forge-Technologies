@@ -1,0 +1,11 @@
+{
+  "_about": "Pauses a Chunky pre-generation when the game struggles and resumes it when it recovers. pauseAboveMspt: server tick time (ms) that counts as struggling (50 is a full-speed server). minClientFps: in single player, a frame rate below this counts as struggling (0 turns that off). badSecondsToPause / goodSecondsToResume: how long it must stay bad or good before acting.",
+  "enabled": true,
+  "pauseAboveMspt": 70.0,
+  "resumeBelowMspt": 38.0,
+  "minClientFps": 20,
+  "resumeClientFps": 35,
+  "badSecondsToPause": 4,
+  "goodSecondsToResume": 25,
+  "autoResume": true
+}

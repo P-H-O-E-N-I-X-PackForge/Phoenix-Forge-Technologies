@@ -44,7 +44,7 @@ The trees ship inside the mod. Anything in `config/phoenix_conflux/research` is 
   `config/phoenix_conflux/research/phoenixconflux/discipline_phoenix.json`.
 * **Add a tree**: any new file, e.g. `config/phoenix_conflux/research/pft/steel_age.json` is the tree `pft:steel_age`.
 * **Remove a tree**: an empty file next to it, `discipline_sealed_b.deleted`.
-* **The in-game editor** (`/conflux editor`) now saves here, so what you build in game is a file you can commit.
+* **Editing in the Research Terminal** (right-click the canvas or sidebar as an op) saves here, so what you build in game is a file you can commit.
 * **Start from what exists**: `/conflux research export` writes every tree into the folder (it never overwrites a file that is
   already there). Edit, then `/reload` (or `/conflux research reload`).
 

@@ -862,7 +862,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "phoenix_continuum-0.2.5.jar",
+                    "file_name": "phoenix_continuum-0.2.7.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -870,18 +870,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9721/561/phoenix_continuum-0.2.5.jar",
-                    "id": "9721561",
+                    "url": "https://edge.forgecdn.net/files/9822/178/phoenix_continuum-0.2.7.jar",
+                    "id": "9822178",
                     "parent_id": "1760263",
                     "hashes": {
-                        "sha1": "3ea50067ff3d6ca810181a34655b21f4b388129a",
-                        "md5": "ac39317345fb89f6ae7948b3f6622d6d"
+                        "sha1": "b966d548bdffaefca19011077f2fcfa4ddd35403",
+                        "md5": "349f2a15f14194a06e45b321e6f3bc88"
                     },
                     "required_dependencies": [
                         "1647798"
                     ],
-                    "size": 1250808,
-                    "date_published": "2026-11-20T19:56:26.367Z"
+                    "size": 1293429,
+                    "date_published": "2026-11-26T03:45:48.433Z"
                 }
             ]
         },
@@ -1748,7 +1748,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "gtceu-1.21.1-8.0.1.jar",
+                    "file_name": "gtceu-1.21.1-8.0.2.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -1756,16 +1756,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9705/988/gtceu-1.21.1-8.0.1.jar",
-                    "id": "9705988",
+                    "url": "https://edge.forgecdn.net/files/9809/578/gtceu-1.21.1-8.0.2.jar",
+                    "id": "9809578",
                     "parent_id": "1815636",
                     "hashes": {
-                        "sha1": "e3b975fd5851d23e7411f4ade0294f69be38695d",
-                        "md5": "cdce3b101277c5ce222a926f73275206"
+                        "sha1": "06d74499cc029175f5e791819460b062219c552e",
+                        "md5": "4f9df81b1c73d7e151cf23260c1f4811"
                     },
                     "required_dependencies": [],
-                    "size": 17433057,
-                    "date_published": "2026-11-19T21:08:08.927Z"
+                    "size": 17438029,
+                    "date_published": "2026-11-25T13:38:57.653Z"
                 }
             ]
         },
@@ -2712,7 +2712,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "phantasia_neoforge-5.5.jar",
+                    "file_name": "Phantasia-5.6.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2720,18 +2720,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9694/747/phantasia_neoforge-5.5.jar",
-                    "id": "9694747",
+                    "url": "https://edge.forgecdn.net/files/9762/357/Phantasia-5.6.jar",
+                    "id": "9762357",
                     "parent_id": "1589286",
                     "hashes": {
-                        "sha1": "e03488ad680ae18ff0dec1033925e8e58c89d901",
-                        "md5": "47cdd269c33aee936669a5325be97cbf"
+                        "sha1": "eca3b7920c619a47cf400dc37ec17b7e0cd8d220",
+                        "md5": "2255d069673de8fcc3251b0e6623d694"
                     },
                     "required_dependencies": [
                         "1647798"
                     ],
-                    "size": 1336529,
-                    "date_published": "2026-11-19T02:49:50.657Z"
+                    "size": 1092086,
+                    "date_published": "2026-11-22T22:50:44.593Z"
                 }
             ]
         },
@@ -2789,7 +2789,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "phoenix_chronicles-neoforge-10.3.jar",
+                    "file_name": "phoenix_chronicles-neoforge-10.5.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2797,18 +2797,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9705/25/phoenix_chronicles-neoforge-10.3.jar",
-                    "id": "9705025",
+                    "url": "https://edge.forgecdn.net/files/9821/392/phoenix_chronicles-neoforge-10.5.jar",
+                    "id": "9821392",
                     "parent_id": "1614113",
                     "hashes": {
-                        "sha1": "4325908289ddda8d58bba16624de04f41fb5adcd",
-                        "md5": "a367c54412af5f21cbfc31164c7a2d45"
+                        "sha1": "eeab86aefeddaa16028cfd0779e84984b723e216",
+                        "md5": "8d0dd0db6fa02c42b66708fde30bb69d"
                     },
                     "required_dependencies": [
                         "1647798"
                     ],
-                    "size": 4317941,
-                    "date_published": "2026-11-19T19:50:29.740Z"
+                    "size": 4322119,
+                    "date_published": "2026-11-26T02:11:34.720Z"
                 }
             ]
         },
@@ -2827,7 +2827,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "phoenix_domains_neoforge-3.3.jar",
+                    "file_name": "phoenix_domains_neoforge-3.4.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2835,18 +2835,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9622/332/phoenix_domains_neoforge-3.3.jar",
-                    "id": "9622332",
+                    "url": "https://edge.forgecdn.net/files/9800/888/phoenix_domains_neoforge-3.4.jar",
+                    "id": "9800888",
                     "parent_id": "1622899",
                     "hashes": {
-                        "sha1": "51d7026dfb1c787d6c523ebeb7d793722735bc86",
-                        "md5": "7e9651d9d26e60e151a77af3b96bbdfc"
+                        "sha1": "eca303800a78bb1c07b7f489faf99e30366b185a",
+                        "md5": "50b67c486bb35bd84f0068ea637487e3"
                     },
                     "required_dependencies": [
                         "1647798"
                     ],
-                    "size": 432073,
-                    "date_published": "2026-11-15T01:59:28.200Z"
+                    "size": 432699,
+                    "date_published": "2026-11-24T22:13:53.967Z"
                 }
             ]
         },
@@ -2865,7 +2865,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "phoenix_essentials_neoforge-0.2.8.jar",
+                    "file_name": "phoenix_essentials_neoforge-0.2.9.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2873,18 +2873,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9707/737/phoenix_essentials_neoforge-0.2.8.jar",
-                    "id": "9707737",
+                    "url": "https://edge.forgecdn.net/files/9821/9/phoenix_essentials_neoforge-0.2.9.jar",
+                    "id": "9821009",
                     "parent_id": "1624827",
                     "hashes": {
-                        "sha1": "1b3b678144dc1f16bd0033298281efd77a313025",
-                        "md5": "373c7e333fcbfbafe5308d7488f102f4"
+                        "sha1": "7e8e0c9a9880a8905a7266745e8bbd921a3fe3c2",
+                        "md5": "7de357d5383438fcb5bd94cf52c405a9"
                     },
                     "required_dependencies": [
                         "1647798"
                     ],
-                    "size": 857509,
-                    "date_published": "2026-11-19T23:49:02.037Z"
+                    "size": 871353,
+                    "date_published": "2026-11-26T01:28:24.637Z"
                 }
             ]
         },
@@ -2903,7 +2903,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "phoenix_excavate_neoforge-0.3.3.jar",
+                    "file_name": "phoenix_excavate_neoforge-0.3.4.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2911,18 +2911,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9707/595/phoenix_excavate_neoforge-0.3.3.jar",
-                    "id": "9707595",
+                    "url": "https://edge.forgecdn.net/files/9801/819/phoenix_excavate_neoforge-0.3.4.jar",
+                    "id": "9801819",
                     "parent_id": "1624778",
                     "hashes": {
-                        "sha1": "e16a2a61f667c02f3783f7cb7e928caecf5e9924",
-                        "md5": "ada0edb70c6453b95d9a6ae47b0be1fa"
+                        "sha1": "3da100777736e1d5c2ece09607b94ea5ec289fa6",
+                        "md5": "3afdc39a979375cc755bc694cf9b35f6"
                     },
                     "required_dependencies": [
                         "1647798"
                     ],
-                    "size": 453151,
-                    "date_published": "2026-11-19T23:34:32.080Z"
+                    "size": 453174,
+                    "date_published": "2026-11-24T23:27:52.007Z"
                 }
             ]
         },
@@ -2941,7 +2941,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "phoenix-guilds-neoforge-2.1.jar",
+                    "file_name": "phoenix-guilds-neoforge-2.2.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2949,18 +2949,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9622/514/phoenix-guilds-neoforge-2.1.jar",
-                    "id": "9622514",
+                    "url": "https://edge.forgecdn.net/files/9877/472/phoenix-guilds-neoforge-2.2.jar",
+                    "id": "9877472",
                     "parent_id": "1612085",
                     "hashes": {
-                        "sha1": "f81beb1b0d545f4808d7f65f9c67e7364b8e1b28",
-                        "md5": "62aeb4ac6141941953327370d5e037f3"
+                        "sha1": "a51d02f685dd05b548d26629d912196dc729a99e",
+                        "md5": "236f7bcdc90e7ddd96a739dba432d59c"
                     },
                     "required_dependencies": [
                         "1647798"
                     ],
-                    "size": 189680,
-                    "date_published": "2026-11-15T02:16:23.580Z"
+                    "size": 190164,
+                    "date_published": "2026-11-28T21:18:53.193Z"
                 }
             ]
         },
@@ -2979,7 +2979,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "phoenix_tesla_network-0.5.1-neoforge.jar",
+                    "file_name": "phoenix_tesla_network-neoforge-0.5.3.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2987,16 +2987,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9717/593/phoenix_tesla_network-0.5.1-neoforge.jar",
-                    "id": "9717593",
+                    "url": "https://edge.forgecdn.net/files/9828/670/phoenix_tesla_network-neoforge-0.5.3.jar",
+                    "id": "9828670",
                     "parent_id": "1680918",
                     "hashes": {
-                        "sha1": "98a3a597f2290072a6ba623eab559e4942998988",
-                        "md5": "590775914ef946d337da1df6ff2d26fb"
+                        "sha1": "1706a35eb3c05195430d9eacf9782ba2f8c0eb4e",
+                        "md5": "0cffa8742408e094fe73e97030c327eb"
                     },
                     "required_dependencies": [],
-                    "size": 2584839,
-                    "date_published": "2026-11-20T15:30:39.003Z"
+                    "size": 2586765,
+                    "date_published": "2026-11-26T15:16:33.853Z"
                 }
             ]
         },
@@ -3128,7 +3128,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "phoenix-conflux-neoforge-0.2.4.jar",
+                    "file_name": "phoenix-conflux-neoforge-0.2.5.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -3136,16 +3136,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9721/430/phoenix-conflux-neoforge-0.2.4.jar",
-                    "id": "9721430",
+                    "url": "https://edge.forgecdn.net/files/9809/896/phoenix-conflux-neoforge-0.2.5.jar",
+                    "id": "9809896",
                     "parent_id": "1815952",
                     "hashes": {
-                        "sha1": "2973d658f6e9977c89942d6c8291c24ea6b29ca6",
-                        "md5": "0482ab4f4a0042deeb1b296dd7219234"
+                        "sha1": "b303244c7243bd2d62cf720991ba5c3ffdbead24",
+                        "md5": "a4dd0ebd3c8be04e1740a46a7b6aaa29"
                     },
                     "required_dependencies": [],
-                    "size": 6567887,
-                    "date_published": "2026-11-20T19:47:08.943Z"
+                    "size": 6529995,
+                    "date_published": "2026-11-25T14:04:10.490Z"
                 }
             ]
         },
@@ -3164,7 +3164,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "PhoenixCore-0.8.3.jar",
+                    "file_name": "PhoenixCore-0.8.5.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -3172,16 +3172,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9721/491/PhoenixCore-0.8.3.jar",
-                    "id": "9721491",
+                    "url": "https://edge.forgecdn.net/files/9876/450/PhoenixCore-0.8.5.jar",
+                    "id": "9876450",
                     "parent_id": "1355504",
                     "hashes": {
-                        "sha1": "36d71b8ba5c2349aa4507f962f6ec292db75d37f",
-                        "md5": "4c36dbaf8dc8deb0eb444eaa0aa39fd8"
+                        "sha1": "c890c012dc09b31a02f29982e7846611f02cab7b",
+                        "md5": "8ae3b2c6391f70601529ac3dee638514"
                     },
                     "required_dependencies": [],
-                    "size": 28041632,
-                    "date_published": "2026-11-20T19:50:46.313Z"
+                    "size": 28133849,
+                    "date_published": "2026-11-28T20:22:03.900Z"
                 }
             ]
         },
@@ -3200,7 +3200,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "phoenix-wik-neoforge-1.4.jar",
+                    "file_name": "phoenix-wik-neoforge-1.6.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -3208,16 +3208,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9707/431/phoenix-wik-neoforge-1.4.jar",
-                    "id": "9707431",
+                    "url": "https://edge.forgecdn.net/files/9822/192/phoenix-wik-neoforge-1.6.jar",
+                    "id": "9822192",
                     "parent_id": "1647798",
                     "hashes": {
-                        "sha1": "48142dfbace0f36d54736693f686bdde160dd0e6",
-                        "md5": "6c09001a0561323b5ac5cbf48cdeeeb3"
+                        "sha1": "3e301cf4e8a22489ef0db7352113098b3fe6f9de",
+                        "md5": "f085917448a301ecf9a39c0033c7cbde"
                     },
                     "required_dependencies": [],
-                    "size": 415068,
-                    "date_published": "2026-11-19T23:23:32.447Z"
+                    "size": 417771,
+                    "date_published": "2026-11-26T03:47:34.310Z"
                 }
             ]
         },
@@ -3700,7 +3700,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "solaris-neoforge-2.6.jar",
+                    "file_name": "solaris-neoforge-2.9.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -3708,18 +3708,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9721/617/solaris-neoforge-2.6.jar",
-                    "id": "9721617",
+                    "url": "https://edge.forgecdn.net/files/9850/739/solaris-neoforge-2.9.jar",
+                    "id": "9850739",
                     "parent_id": "1622856",
                     "hashes": {
-                        "sha1": "6f807c144f43ed55d3a8cb2183f0feab071c766f",
-                        "md5": "69b0d44abdb24b1a4335542f646cbe2a"
+                        "sha1": "7c161d485f26b51dda5b1ce7c3e42a0a006b7b71",
+                        "md5": "e0bdf7c6e265bbbc3861ea263905d692"
                     },
                     "required_dependencies": [
                         "1647798"
                     ],
-                    "size": 744394,
-                    "date_published": "2026-11-20T20:00:01.580Z"
+                    "size": 754449,
+                    "date_published": "2026-11-27T16:59:18.407Z"
                 }
             ]
         },
