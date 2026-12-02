@@ -22,7 +22,7 @@
   "icon_item": "minecraft:iron_ingot",
   "id": "resources_3",
   "parent": "none",
-  "positionX": 380,
+  "positionX": 372,
   "positionY": 580,
   "position_is_center": 1b,
   "prerequisites": [

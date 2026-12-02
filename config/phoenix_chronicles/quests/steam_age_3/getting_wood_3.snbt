@@ -7,6 +7,7 @@ Wood is pretty much used for everything! No one likes §cmanual labor§r, but it
 §a§lDon't forget to replant of course, you know the drill§r§r. Grab a stack, or 2, or 5, or maybe a whole chest full of wood?",
   "icon_item": "minecraft:dark_oak_log",
   "id": "getting_wood_3",
+  "node_size_px": 40,
   "parent": "none",
   "positionX": 500,
   "positionY": 580,

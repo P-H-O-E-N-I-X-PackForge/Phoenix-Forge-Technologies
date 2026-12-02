@@ -13,7 +13,8 @@ Maybe grab some §bpermafrost§r while you are there, it will be helpful later."
   "position_is_center": 1b,
   "prerequisites": [
     {
-      "id": "tools_for_resource_gathering_3",
+      "id": "exploration",
+      "link": 1b,
       "required": 1b
     }
   ],

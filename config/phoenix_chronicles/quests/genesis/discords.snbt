@@ -1,21 +1,36 @@
 {
   "chapter": "GENESIS",
-  "description": "You can join PFT's discord through this link here,
-https://discord.gg/KBNst7hZ4C
+  "description": "I has a discord for PFT and my other projects,
 
-If you have any questions or suggestions hop over there and chat with me, ill try my best to grow with all of you!
+If you have any questions or suggestions hop over there and chat with me, ill try my best to grow with all of you! We have seen some insane growth and awesome people join and we would love to have you too!
 
-Also be sure to check out Monifactory and Sky of Grind's discords as those communities are kind, and very much experts in all of greg related stuff.",
+I have also included the links for a few other packs that have some awesome devs if you want to check thier discords out!
+
+[PFT Discord](https://discord.gg/KBNst7hZ4C)
+
+[SoG Discord](https://discord.gg/mdd3qaEFkB)
+
+FTE Discord
+
+TFG Discord",
   "icon_item": "minecraft:book",
   "id": "discords",
-  "parent": "none",
-  "positionX": 588,
-  "positionY": 300,
+  "node_size_px": 53,
+  "parent": "phoenix_forge_technologies",
+  "positionX": 656,
+  "positionY": 320,
   "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "phoenix_forge_technologies",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,
-  "shape": "SQUARE",
+  "shape": "HEXAGON",
   "subtitle": "Check em out?",
   "tasks": [
     {

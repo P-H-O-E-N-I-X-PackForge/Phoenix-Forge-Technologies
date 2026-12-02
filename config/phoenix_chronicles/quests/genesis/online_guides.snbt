@@ -3,11 +3,19 @@
   "description": "https://wiki.gtnewhorizons.com/wiki/Electricity
 
 This website is for GregTech: New Horizons, but everything except the voltage names pertains to modern as well.",
+  "icon_item": "minecraft:written_book",
   "id": "online_guides",
   "parent": "none",
-  "positionX": 828,
-  "positionY": 300,
+  "positionX": 848,
+  "positionY": 184,
   "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "phoenix_forge_technologies",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,

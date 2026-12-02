@@ -19,8 +19,8 @@
   "icon_item": "gtceu:lv_electric_furnace",
   "id": "noob_traps",
   "parent": "none",
-  "positionX": 708,
-  "positionY": 260,
+  "positionX": 596,
+  "positionY": 284,
   "position_is_center": 1b,
   "prerequisites": [
     {

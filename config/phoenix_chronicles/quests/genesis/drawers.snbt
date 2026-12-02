@@ -1,14 +1,24 @@
 {
   "chapter": "GENESIS",
-  "description": "§aDrawers§r are a cheap and effective early-game storage solution that remains useful even into Late EV!
-
-You can significantly expand their capacity using §bDrawer Upgrades§r, with each upgrade providing §eFOUR TIMES§r the storage of the previous tier.",
+  "description": "ae2
+drums/supertanks
+crates/supercrates
+functional storage
+ars neauvo bookwryms
+",
   "icon_item": "functionalstorage:oak_1",
   "id": "drawers",
   "parent": "none",
-  "positionX": 196,
+  "positionX": 724,
   "positionY": 364,
   "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "phoenix_forge_technologies",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,
@@ -22,6 +32,6 @@ You can significantly expand their capacity using §bDrawer Upgrades§r, with ea
       "type": "checkmark"
     }
   ],
-  "title": "Drawers",
+  "title": "Storage Options",
   "visibility": "NORMAL"
 }

@@ -2789,7 +2789,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "phoenix_chronicles-neoforge-10.5.jar",
+                    "file_name": "phoenix_chronicles-neoforge-10.8.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2797,18 +2797,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9821/392/phoenix_chronicles-neoforge-10.5.jar",
-                    "id": "9821392",
+                    "url": "https://edge.forgecdn.net/files/9975/215/phoenix_chronicles-neoforge-10.8.jar",
+                    "id": "9975215",
                     "parent_id": "1614113",
                     "hashes": {
-                        "sha1": "eeab86aefeddaa16028cfd0779e84984b723e216",
-                        "md5": "8d0dd0db6fa02c42b66708fde30bb69d"
+                        "sha1": "044c7ac1e3734f9574b2823a3c278d4192bbecab",
+                        "md5": "2e88f70326f63f9083b588eac5d229c6"
                     },
                     "required_dependencies": [
                         "1647798"
                     ],
-                    "size": 4322119,
-                    "date_published": "2026-11-26T02:11:34.720Z"
+                    "size": 4350610,
+                    "date_published": "2026-12-02T19:02:34.640Z"
                 }
             ]
         },
@@ -3700,7 +3700,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "solaris-neoforge-2.9.jar",
+                    "file_name": "solaris-neoforge-3.0.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -3708,18 +3708,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9850/739/solaris-neoforge-2.9.jar",
-                    "id": "9850739",
+                    "url": "https://edge.forgecdn.net/files/9960/974/solaris-neoforge-3.0.jar",
+                    "id": "9960974",
                     "parent_id": "1622856",
                     "hashes": {
-                        "sha1": "7c161d485f26b51dda5b1ce7c3e42a0a006b7b71",
-                        "md5": "e0bdf7c6e265bbbc3861ea263905d692"
+                        "sha1": "b896952bcfc822f4fcd681fb3046b0ebc4acd951",
+                        "md5": "1ba107da82bf88a75a243a447ef29e38"
                     },
                     "required_dependencies": [
                         "1647798"
                     ],
-                    "size": 754449,
-                    "date_published": "2026-11-27T16:59:18.407Z"
+                    "size": 755153,
+                    "date_published": "2026-12-02T02:52:57.817Z"
                 }
             ]
         },

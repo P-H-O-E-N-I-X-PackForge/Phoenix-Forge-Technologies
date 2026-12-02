@@ -7,10 +7,18 @@ Quests: We try very hard to make quests interesting and tell you what needs done
 Multiblocks: Check out the Tips and Tricks quest page for more in-depth guides.",
   "icon_item": "minecraft:book",
   "id": "q_1bc893748cb03bef",
+  "node_size_px": 53,
   "parent": "none",
-  "positionX": 1028,
-  "positionY": 580,
+  "positionX": 488,
+  "positionY": 360,
   "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "phoenix_forge_technologies",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,

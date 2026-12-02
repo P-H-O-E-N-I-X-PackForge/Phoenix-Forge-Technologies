@@ -1,12 +1,32 @@
 {
   "chapter": "GENESIS",
-  "description": "The §aIron Furnaces§r mod adds more furnaces to make smelting a little easier in the early game. While you won't be using these all the way through, they do add a nice touch as you begin your GregTech journey.",
+  "description": "### Better Furnaces
+The §aIron Furnaces§r mod adds more furnaces to make smelting a little easier in the early game. While you won't be using these all the way through, they do add a nice touch as you begin your GregTech journey.
+
+They go from copper all the way to diamond. You might ask, where are the others? They have been very conviently removed to make way for the Multismelter.
+
+They also have upgrade items you can shift-right click on them to increase thier tier.
+
+### Upgrades
+The upgrades we have decided to keep are the 
+- Speed Upgrade
+- Factory Upgrade
+- Fuel Upgrade
+
+The rest were deemed..... non-condusive to our goals.",
   "icon_item": "ironfurnaces:rainbow_coal",
   "id": "irons_furnaces",
   "parent": "none",
-  "positionX": 708,
-  "positionY": 660,
+  "positionX": 424,
+  "positionY": 32,
   "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "phoenix_forge_technologies",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,

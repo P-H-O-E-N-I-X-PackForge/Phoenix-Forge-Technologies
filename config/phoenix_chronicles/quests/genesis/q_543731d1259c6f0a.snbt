@@ -1,18 +1,29 @@
 {
   "chapter": "GENESIS",
-  "description": "I'll be consistently working on this pack on GitHub, so if any of you would like to pop over there and help/take a look would be greatly appreciated!
+  "description": "All work done on PFT will be uploaded to github. Below are the links to both pack side and coremod side.
+Happy flying!
 
-https://github.com/Phoenixvine32908/Phoenix-Forge-Technologies
+[Pack Repo](https://github.com/P-H-O-E-N-I-X-PackForge/Phoenix-Forge-Technologies)
+[Coremod Repo](https://github.com/P-H-O-E-N-I-X-PackForge/PhoenixCore)
 
-If you want to collaborate just make a pull request and there is a very high chance I will approve it.
+If you want to collaborate just make a pull request or ping me over on discord to chat on things.
 
-I mainly work with §bKubeJS§r while I am also trying to learn java.",
+Most things are done in PhoenixCore but kubejs is perfectly find to contribute with.
+Would love to hear any feedback/issues anyone has as well!",
   "icon_item": "minecraft:dragon_head",
   "id": "q_543731d1259c6f0a",
+  "node_size_px": 53,
   "parent": "none",
-  "positionX": 708,
-  "positionY": 180,
+  "positionX": 352,
+  "positionY": 184,
   "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "phoenix_forge_technologies",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,

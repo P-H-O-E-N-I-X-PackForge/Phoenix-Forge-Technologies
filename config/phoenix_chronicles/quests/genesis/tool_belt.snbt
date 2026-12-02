@@ -8,12 +8,13 @@ The belt has a small initial inventory of a single tool. This can be expanded by
   "icon_item": "toolbelt:belt",
   "id": "tool_belt",
   "parent": "none",
-  "positionX": 268,
-  "positionY": 420,
+  "positionX": 536,
+  "positionY": -8,
   "position_is_center": 1b,
   "prerequisites": [
     {
-      "id": "q_4dc49ae1e9c61334",
+      "id": "phoenix_forge_technologies",
+      "link": 1b,
       "required": 1b
     }
   ],

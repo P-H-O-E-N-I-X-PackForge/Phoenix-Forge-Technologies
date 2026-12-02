@@ -43,6 +43,10 @@
     "style": "DOT_GRID",
     "display_name": "Hostile Neural Networks"
   },
+  "GENESIS": {
+    "style": "SOLID",
+    "color_alpha": 230
+  },
   "STEAM_AGE_2": {
     "style": "DOT_GRID",
     "display_name": "Early Ages"
@@ -82,5 +86,9 @@
   "STARTING_OUT_WITH_LINES_2": {
     "style": "DOT_GRID",
     "display_name": "Starting Out With Lines"
+  },
+  "LV_LOW_VOLTAGE": {
+    "style": "DOT_GRID",
+    "display_name": "LV: Low Voltage"
   }
 }

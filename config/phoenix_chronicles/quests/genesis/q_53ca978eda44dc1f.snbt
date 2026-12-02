@@ -16,8 +16,8 @@ There are some who prefer the complexity of channels. I can't really blame them,
   "icon_item": "ae2:fluix_smart_cable",
   "id": "q_53ca978eda44dc1f",
   "parent": "none",
-  "positionX": 708,
-  "positionY": 580,
+  "positionX": 800,
+  "positionY": -32,
   "position_is_center": 1b,
   "prerequisites": [
     {

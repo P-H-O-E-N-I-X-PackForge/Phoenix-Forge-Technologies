@@ -27,6 +27,8 @@ logs => can sustain 4 HPLB However, I do not suggest running liquid boilers beca
     },
     {
       "id": "fiery_bronze_3",
+      "line_shape": "STRAIGHT",
+      "line_style": "THIN",
       "required": 1b
     },
     {

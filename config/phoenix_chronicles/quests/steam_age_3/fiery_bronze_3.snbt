@@ -7,9 +7,16 @@ Don't worry, we won't make you jump through hoops here. Just smelt it in a furna
   "icon_item": "phoenixcore:fiery_bronze_ingot",
   "id": "fiery_bronze_3",
   "parent": "none",
-  "positionX": 500,
-  "positionY": 340,
+  "positionX": 668,
+  "positionY": 380,
   "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "dormant_ember_ore_3",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,

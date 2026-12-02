@@ -10,12 +10,7 @@ make the rarer ores actually rarer, its way too hard to find the iron/copper/etc
 
 tweak loot tables for starting chests in dims 
 
-chronicle's background opacity even though it is 0-100 its only ever changed at 0, its binary and it shouldnt be
-even in free mode when moving quests it still tries to snap
-we should turn the auto order and rotate into one single part of the right click context menu and add some shapes to the ordering and make all that a subscreen
-(also make sure it only targets selected quests if there are selected quests, the reason i want it is for easier qb making, like being able to choose a bunch of 
-shape/sizes and not have to manually try to make it look good)
-also when moving quests around in the backgrounds that have dots, kill the background dots and keep only the aligntment grid dots there
+
 
 we have no viable way for glowstone (no *bob* redstone doesn't count))
 
@@ -45,26 +40,19 @@ early ages quests
 
 early ages is pretty much just, variance quest explaning your conflux dim (abanonding and choosing a new disipline, worldgen, how hard terrain is to navigate,
 wood types to look for, show off a few structures, explaining the gravity parts, also give rubber saplings as reward)
-and ofc the progression 
-
-IMPORTANT, GIVE THE WATER SOURCE A RECIPE
-temp tooltip line for feather that says shop is currently being worked on 
-
-I'm thinking 
-
-also fixing up the existing quests, the only new thing is really explaining that conflux dim and rewriting base quests
-put custom shader quest at start that is displine one that explains difficulites, boons, 
-
-early ages chapter needs
-explain gt8 changes
+and ofc the progression
 explain how that specfic disipline of conflux behaves
 exploring tips and tricks (disipline depdent)
-a relook at how earlygame plays in relation to conflux
+write quests about using ars and getting to the leap glyph/research other forms of ars movement (tips quest)
+
+
+temp tooltip line for feather that says shop is currently being worked on 
+
+
 
 look at how component parts are done in ae2/extended ae/megacells
 
-ars' better books need gated to a tier, the only thing we really worry about is mining since the other ars features are fine (even encouraged)
-write quests about using ars and getting to the leap glyph/research other forms of ars movement
+
 
 look at how gregpacks and gregvaults are tiered, we might need to redo recipes
 

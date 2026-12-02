@@ -12,9 +12,16 @@ Force-Load Chunks: Hold §dShift§r while §bLeft-clicking§r or §cRight-clicki
   "icon_item": "minecraft:oak_door",
   "id": "ftbchunks",
   "parent": "none",
-  "positionX": 1108,
-  "positionY": 460,
+  "positionX": 400,
+  "positionY": -32,
   "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "phoenix_forge_technologies",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,
@@ -28,6 +35,6 @@ Force-Load Chunks: Hold §dShift§r while §bLeft-clicking§r or §cRight-clicki
       "type": "checkmark"
     }
   ],
-  "title": "FtbChunks",
+  "title": "Managing your lang.",
   "visibility": "NORMAL"
 }

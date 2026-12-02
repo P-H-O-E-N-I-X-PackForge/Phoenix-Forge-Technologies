@@ -14,9 +14,10 @@ Introducing three new steam-powered machines: the §6Steam Foundry§r, the §6St
 The new Steam Age tier material is §cFiery Bronze§r, crafted from a §e3:1:1§r ratio of §ecopper dust§r, §etin dust§r, and §cdormant ember dust§r to yield 4 §cFiery Bronze Dust§r, which can then be smelted into ingots.",
   "icon_item": "phoenixcore:fiery_bronze_ingot",
   "id": "steam_changes",
-  "parent": "none",
-  "positionX": 552,
-  "positionY": 416,
+  "node_size_px": 75,
+  "parent": "phoenix_forge_technologies",
+  "positionX": 668,
+  "positionY": -23,
   "position_is_center": 1b,
   "prerequisites": [
     {
@@ -33,7 +34,7 @@ The new Steam Age tier material is §cFiery Bronze§r, crafted from a §e3:1:1§
       "type": "xp"
     }
   ],
-  "shape": "SQUARE",
+  "shape": "STAR",
   "subtitle": "Let's Get Steamy",
   "tasks": [
     {

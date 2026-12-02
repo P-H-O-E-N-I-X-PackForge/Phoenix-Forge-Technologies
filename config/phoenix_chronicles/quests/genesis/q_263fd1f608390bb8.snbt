@@ -9,11 +9,12 @@ This is not a story of invention, but of reclamation.
 This is: §4§lPhoenix Forge Technologies§r§r
 
 And you WILL get back what you lost.',
-  "icon_item": "minecraft:tuff_brick_stairs",
+  "icon_item": "phoenixcore:phoenix_feather",
   "id": "q_263fd1f608390bb8",
+  "node_size_px": 58,
   "parent": "none",
-  "positionX": 864,
-  "positionY": 416,
+  "positionX": 600,
+  "positionY": -128,
   "position_is_center": 1b,
   "prerequisites": [
     {

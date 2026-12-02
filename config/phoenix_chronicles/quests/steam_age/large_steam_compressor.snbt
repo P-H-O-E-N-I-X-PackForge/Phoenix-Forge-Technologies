@@ -47,7 +47,7 @@
       "consume": 0b,
       "count": 1,
       "description": '"Large Steam Compressor"',
-      "item_id": "minecraft:air",
+      "item_id": "phoenixcore:large_steam_compressor",
       "optional": 0b,
       "sticky": 1b,
       "task_id": "phoenix_chronicles:large_steam_compressor_task_0",

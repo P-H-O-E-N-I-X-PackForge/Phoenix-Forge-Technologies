@@ -43,20 +43,21 @@ Now, let's delve into §eAmps and Converters§r.
 Finally, we have §bTransformers§r. These essential devices allow you to step up voltage tiers (e.g., multiple LV amps to higher MV packet strength), improving power efficiency over long distances. However, always remember: cable and wire amperage and voltage ratings must match the transmitted power! Failure to do so will result in a rather §4explosive§r situation.",
   "icon_item": "gtceu:plasma_large_turbine",
   "id": "q_2620df5043f6fbf5",
-  "parent": "none",
-  "positionX": 292,
-  "positionY": 588,
+  "node_size_px": 58,
+  "parent": "phoenix_forge_technologies",
+  "positionX": 753,
+  "positionY": 96,
   "position_is_center": 1b,
   "prerequisites": [
     {
-      "id": "power",
+      "id": "phoenix_forge_technologies",
       "required": 1b
     }
   ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,
-  "shape": "SQUARE",
+  "shape": "CIRCLE",
   "subtitle": "Slightly Complicated",
   "tasks": [
     {
