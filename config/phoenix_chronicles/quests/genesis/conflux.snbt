@@ -1,0 +1,33 @@
+{
+  "chapter": "GENESIS",
+  "description": "",
+  "icon_texture": "phoenixconflux:textures/gui/suite_conflux.png",
+  "id": "conflux",
+  "node_size_px": 94,
+  "parent": "phoenix_forge_technologies",
+  "positionX": 480,
+  "positionY": 224,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "phoenix_forge_technologies",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "DIAMOND",
+  "shape_texture": "ae2:textures/block/crafting/64k_storage.png",
+  "tasks": [
+    {
+      "body": "Or at least, try.",
+      "description": '"Understand the Conflux."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_info_1c59d0b415c24556bb03c341201d6a21",
+      "type": "info"
+    }
+  ],
+  "title": "Conflux",
+  "visibility": "NORMAL"
+}

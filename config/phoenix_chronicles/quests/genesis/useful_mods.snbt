@@ -1,0 +1,32 @@
+{
+  "chapter": "GENESIS",
+  "description": "",
+  "icon_item": "phoenix_chronicles:chronicle_book",
+  "id": "useful_mods",
+  "node_size_px": 64,
+  "parent": "phoenix_forge_technologies",
+  "positionX": 744,
+  "positionY": 208,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "phoenix_forge_technologies",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SHIELD",
+  "tasks": [
+    {
+      "body": "",
+      "description": '"Keeping important mods in mind."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_info_f4c17634b4b94ed69316c566d2c7ed1e",
+      "type": "info"
+    }
+  ],
+  "title": "Useful Mods",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,32 @@
+{
+  "chapter": "GENESIS",
+  "description": "",
+  "icon_item": "minecraft:knowledge_book",
+  "id": "using_emi",
+  "node_size_px": 41,
+  "parent": "phoenix_forge_technologies",
+  "positionX": 776,
+  "positionY": 32,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "phoenix_forge_technologies",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "body": "",
+      "description": '"Use it. USE IT."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_info_d0ae4335dae2443cafc9c94b4058eb1f",
+      "type": "info"
+    }
+  ],
+  "title": "Using EMI",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,40 @@
+{
+  "chapter": "GENESIS",
+  "description": "§bShift Right-Clicking§r a multiblock controller without anything in hand shows a §a3D preview§r of its structure. Doing the same while holding a §eTerminal§r will §2automatically build§r the multiblock.
+
+§cImportant Tip for Terminal Building§r: Keep your input/output buses and hatches in your AE2 system (or other storage). The terminal builds based on the JEI preview, which might place your I/O in unwanted locations. Attach them after the multiblock is formed.
+
+Check the §dMultiblock Dilemmas§r quest page for a list of available multiblocks. Happy building!
+
+§bShift Right-Click§r a machine to §aCOPY§r its settings (like program and outputs). Then, simply §aRight-Click§r another machine to §2PASTE§r those settings.
+
+This is incredibly useful for setting up complex systems quickly without manual configuration!",
+  "icon_item": "gtceu:rotary_hearth_furnace",
+  "id": "multiblocking.",
+  "node_size_px": 48,
+  "parent": "none",
+  "positionX": 448,
+  "positionY": 96,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "phoenix_forge_technologies",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "body": "",
+      "description": '"Understanding Multiblocks."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_info_0704ec6f8b4646c9954ce9bd505e742e",
+      "type": "info"
+    }
+  ],
+  "title": "Multiblocking.",
+  "visibility": "NORMAL"
+}

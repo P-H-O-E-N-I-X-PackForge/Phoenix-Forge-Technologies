@@ -1,0 +1,26 @@
+{
+  "background": "phoenix",
+  "chapter": "STEAM_AGE",
+  "description": "This is the quest explaining what makes Phoenix, Phoenix",
+  "id": "you_have_chosen_rebirth.",
+  "node_size": "LARGE",
+  "node_size_px": 102,
+  "parent": "none",
+  "positionX": 179,
+  "positionY": 587,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "HEXAGON",
+  "subtitle": "Your chosen conflux disipline has decided it shall be Phoenix.",
+  "tasks": [
+    {
+      "description": '"Do you accept your Disipline?"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_checkmark_a33cf5dabdc34aa9aa2cf859364a8aab",
+      "type": "checkmark"
+    }
+  ],
+  "title": "You Have Chosen Rebirth.",
+  "visibility": "NORMAL"
+}
