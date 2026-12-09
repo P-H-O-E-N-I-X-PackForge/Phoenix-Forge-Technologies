@@ -47,7 +47,7 @@ Now, you also see the recipe using §6fine wires§r, right? Making these in the 
       "item_id": "gtceu:copper_single_wire",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:copper_wire_task_0_copy_2581b1dc",
+      "task_id": "phoenix_chronicles:copper_wire_task_0_copy_ee0993b2",
       "type": "item_check"
     }
   ],

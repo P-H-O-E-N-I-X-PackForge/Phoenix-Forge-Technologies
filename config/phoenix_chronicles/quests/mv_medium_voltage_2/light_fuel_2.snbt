@@ -33,7 +33,7 @@ To automate this process, simply place your §3Chemical Reactor§r and your §3E
       "item_id": "gtceu:sulfuric_light_fuel_bucket",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:light_fuel_task_0_copy_477afb73",
+      "task_id": "phoenix_chronicles:light_fuel_task_0_copy_c770f7e9",
       "type": "item_check"
     },
     {
@@ -44,7 +44,7 @@ To automate this process, simply place your §3Chemical Reactor§r and your §3E
       "item_id": "gtceu:light_fuel_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:light_fuel_task_1_copy_1bece779",
+      "task_id": "phoenix_chronicles:light_fuel_task_1_copy_cc357ea4",
       "type": "item_check"
     }
   ],

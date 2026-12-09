@@ -29,7 +29,7 @@ You only need a little bit in §dLuV§r, but you'll want to automate it when you
       "item_id": "gtceu:pcb_coolant_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:dielectric_pcb_coolant_task_0_copy_be96d4d6",
+      "task_id": "phoenix_chronicles:dielectric_pcb_coolant_task_0_copy_d0074342",
       "type": "item_check"
     }
   ],

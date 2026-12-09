@@ -1,0 +1,64 @@
+{
+  "chapter": "EV_EXTREME_VOLTAGE_2_2",
+  "description": "You can now remotely expand your AE2 network if you're looking to move bases.
+
+A full set of two §3Quantum Tunnels§r is no slouch to craft, so you'll need to break a sweat if you want them.",
+  "icon_item": "ae2:quantum_link",
+  "id": "quantum_tunnel_2_2",
+  "parent": "none",
+  "positionX": 450,
+  "positionY": 1080,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "radon_2_2",
+      "required": 1b
+    },
+    {
+      "id": "hv_superconductors_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "[-h^2/2m∇^2 + V(x,t)]ψ(x,t) = iht'ψ(x,t)",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 2,
+      "description": '"ME Quantum Link Chamber"',
+      "item_id": "ae2:quantum_link",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:quantum_tunnel_task_0_copy_e45593af_copy_cbeb7f70",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 16,
+      "description": '"ME Quantum Ring"',
+      "item_id": "ae2:quantum_ring",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:quantum_tunnel_task_1_copy_23c5d85d_copy_f77c3615",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 2,
+      "description": '"Quantum Entangled Singularity"',
+      "item_id": "ae2:quantum_entangled_singularity",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:quantum_tunnel_task_2_copy_b6833acd_copy_2f8666a6",
+      "type": "item_check"
+    }
+  ],
+  "title": "Quantum Tunnel",
+  "visibility": "NORMAL"
+}

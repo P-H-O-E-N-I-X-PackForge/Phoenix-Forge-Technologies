@@ -36,13 +36,13 @@ This quest is §6optional§r and is just for fun. Feel free to hit the checkbox 
       "item_id": "gtceu:zero_point_module",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:zero_point_module_task_0_copy_12f95af0",
+      "task_id": "phoenix_chronicles:zero_point_module_task_0_copy_20db827a",
       "type": "item_check"
     },
     {
       "description": '"Complete Checkmark"',
       "optional": 0b,
-      "task_id": "phoenix_chronicles:zero_point_module_task_1_copy_95b948ea",
+      "task_id": "phoenix_chronicles:zero_point_module_task_1_copy_5cb8bf57",
       "type": "checkmark"
     }
   ],

@@ -39,7 +39,7 @@ However, the amount of §dTungsten§r required in crafting these is huge.
       "item_id": "gtceu:iv_electric_motor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_0_copy_3c551c75",
+      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_0_copy_b2adea9c",
       "type": "item_check"
     },
     {
@@ -50,7 +50,7 @@ However, the amount of §dTungsten§r required in crafting these is huge.
       "item_id": "gtceu:iv_electric_pump",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_1_copy_5c094b39",
+      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_1_copy_12b34f44",
       "type": "item_check"
     },
     {
@@ -61,7 +61,7 @@ However, the amount of §dTungsten§r required in crafting these is huge.
       "item_id": "gtceu:iv_conveyor_module",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_2_copy_e270c8fc",
+      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_2_copy_646d1741",
       "type": "item_check"
     },
     {
@@ -72,7 +72,7 @@ However, the amount of §dTungsten§r required in crafting these is huge.
       "item_id": "gtceu:iv_electric_piston",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_3_copy_447bff11",
+      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_3_copy_c7ef3258",
       "type": "item_check"
     },
     {
@@ -83,7 +83,7 @@ However, the amount of §dTungsten§r required in crafting these is huge.
       "item_id": "gtceu:iv_robot_arm",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_4_copy_fad35f54",
+      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_4_copy_35dc7c2f",
       "type": "item_check"
     },
     {
@@ -94,7 +94,7 @@ However, the amount of §dTungsten§r required in crafting these is huge.
       "item_id": "gtceu:iv_emitter",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_5_copy_eea796dc",
+      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_5_copy_37349f22",
       "type": "item_check"
     },
     {
@@ -105,7 +105,7 @@ However, the amount of §dTungsten§r required in crafting these is huge.
       "item_id": "gtceu:iv_sensor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_6_copy_892958e1",
+      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_6_copy_cbaef14d",
       "type": "item_check"
     }
   ],

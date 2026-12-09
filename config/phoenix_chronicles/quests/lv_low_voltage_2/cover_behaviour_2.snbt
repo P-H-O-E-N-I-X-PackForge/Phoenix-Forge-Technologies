@@ -61,7 +61,7 @@ Placing a cover of a lower voltage tier on a machine is §9safe§r.",
     {
       "description": '"I\'m an expert on Covers now, don\'t you worry."',
       "optional": 0b,
-      "task_id": "phoenix_chronicles:cover_behaviour_task_0_copy_471e65a9",
+      "task_id": "phoenix_chronicles:cover_behaviour_task_0_copy_b4051698",
       "type": "checkmark"
     }
   ],

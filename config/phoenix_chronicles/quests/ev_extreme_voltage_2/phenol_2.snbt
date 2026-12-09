@@ -53,7 +53,7 @@ If you're having trouble deciding between the options presented, here's the appe
       "item_id": "gtceu:phenol_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:phenol_task_0_copy_a5b5dcee",
+      "task_id": "phoenix_chronicles:phenol_task_0_copy_40a129a2",
       "type": "item_check"
     }
   ],

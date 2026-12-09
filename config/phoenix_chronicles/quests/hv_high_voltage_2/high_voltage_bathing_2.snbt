@@ -29,7 +29,7 @@ This is also required for §aEyes of Ender§r.",
       "item_id": "gtceu:hv_chemical_bath",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:high_voltage_bathing_task_0_copy_e40dab3e",
+      "task_id": "phoenix_chronicles:high_voltage_bathing_task_0_copy_2c373b6f",
       "type": "item_check"
     }
   ],

@@ -47,7 +47,7 @@ New Coil for Energy Hatch? §a✓§r
       "item_id": "gtceu:mpic_chip",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:power_integrated_circuit_task_0_copy_f1712283",
+      "task_id": "phoenix_chronicles:power_integrated_circuit_task_0_copy_f86a1379",
       "type": "item_check"
     },
     {
@@ -58,7 +58,7 @@ New Coil for Energy Hatch? §a✓§r
       "item_id": "gtceu:brown_glass_lens",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:power_integrated_circuit_task_1_copy_6f24d428",
+      "task_id": "phoenix_chronicles:power_integrated_circuit_task_1_copy_47f78d6f",
       "type": "item_check"
     }
   ],

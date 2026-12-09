@@ -37,7 +37,7 @@ Don't lie - §bCrystal Supercomputers§r sound really cool, right?",
       "item_id": "gtceu:crystal_processor_computer",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:more_zpm_circuits_task_0_copy_476a2365",
+      "task_id": "phoenix_chronicles:more_zpm_circuits_task_0_copy_1dac4cc0",
       "type": "item_check"
     }
   ],

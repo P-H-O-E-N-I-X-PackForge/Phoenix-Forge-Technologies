@@ -37,7 +37,7 @@ Alternatively, craft §agreen plant balls§r from leaves and a §a hammer§r if 
       "item_id": "gtceu:sticky_resin",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_42fb4fbcde41283b_task_0_copy_9e7520f4",
+      "task_id": "phoenix_chronicles:q_42fb4fbcde41283b_task_0_copy_31f0f1f0",
       "type": "item_check"
     }
   ],

@@ -51,7 +51,7 @@ If Lava is "too hot to handle", we\'ve included a §6direct crafting recipe§r f
       "item_id": "gtceu:sulfur_dust",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:s_is_for_sulfur_task_0_copy_3c3ec34b",
+      "task_id": "phoenix_chronicles:s_is_for_sulfur_task_0_copy_30b2be6b",
       "type": "item_check"
     }
   ],

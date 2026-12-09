@@ -24,12 +24,6 @@ This means you can safely step down your Cables in certain places - feel free to
   "positionX": 418,
   "positionY": 233,
   "position_is_center": 1b,
-  "prerequisites": [
-    {
-      "id": "but_what_are_amps_2",
-      "required": 1b
-    }
-  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,

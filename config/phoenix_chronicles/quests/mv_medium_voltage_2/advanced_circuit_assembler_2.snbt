@@ -43,7 +43,7 @@ At this point you should be placing an §3Extractor§r next to your Circuit Asse
       "item_id": "gtceu:mv_circuit_assembler",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:advanced_circuit_assembler_task_0_copy_3658c227",
+      "task_id": "phoenix_chronicles:advanced_circuit_assembler_task_0_copy_f0554649",
       "type": "item_check"
     }
   ],

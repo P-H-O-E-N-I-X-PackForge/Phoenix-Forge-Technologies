@@ -42,7 +42,7 @@ If you're stubborn enough to §oreally§r want to use GT tools in AE2 autocrafti
       "item_id": "ae2:molecular_assembler",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:autocrafting_task_0_copy_1e27bfef",
+      "task_id": "phoenix_chronicles:autocrafting_task_0_copy_51372b33",
       "type": "item_check"
     }
   ],

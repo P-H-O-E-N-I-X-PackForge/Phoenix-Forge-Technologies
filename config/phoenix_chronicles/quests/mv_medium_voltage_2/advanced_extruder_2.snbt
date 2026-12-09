@@ -45,7 +45,7 @@ You may also like to use it for §dPipes§r, §dLong Rods§r, and §dRotors§r."
       "item_id": "gtceu:mv_extruder",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:advanced_extruder_task_0_copy_ca061bb7",
+      "task_id": "phoenix_chronicles:advanced_extruder_task_0_copy_9287eb92",
       "type": "item_check"
     }
   ],

@@ -36,7 +36,7 @@ In the future, these may become more difficult to make.
       "item_id": "gtceu:crystal_soc",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:crystal_soc_task_0_copy_c5d5f85e",
+      "task_id": "phoenix_chronicles:crystal_soc_task_0_copy_32311d53",
       "type": "item_check"
     }
   ],

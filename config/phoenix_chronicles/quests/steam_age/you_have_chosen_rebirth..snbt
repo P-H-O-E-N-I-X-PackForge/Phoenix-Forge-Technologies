@@ -1,17 +1,48 @@
 {
   "background": "phoenix",
   "chapter": "STEAM_AGE",
-  "description": "This is the quest explaining what makes Phoenix, Phoenix",
+  "description": "The §3Disicipline§r of §4Rebirth§r, of §cfire§r, of **losing** what *you thought you were* to gain something much better.
+
+You will experience much §cpain§r, much §estruggle§r, but it will shape you into who you *were meant to be*.
+
+Your §4Rebirth§r will require you to feed it with your progress, in loss you become great.
+
+§pPhoenix§r has a few key factors that make it different from the other §3Disiciplines§r.
+These include:
+- §4Volcanoes §r
+- §4Volcanic§r Terrain
+- Tones of {#895129}muted browns{reset}, *deep* **burning** §creds§r, and blacks that make you question who you are
+- Unique structures
+- Has difficult recipes
+- It's qol generosity is less forgiving
+
+If you decide to stick with §pPhoenix§r, you *will be rewarded*. But at what cost....
+
+[img:phoenix_chronicles:textures/custom/structure_phoenix.png,128,128,0]
+
+[img:phoenix_chronicles:textures/custom/volcano.png,128,128,0]
+
+
+---
+
+
+If you wish to abandon §pPhoenix§r, you may do so.
+
+Click the Conflux suite button and click the \"Abandon Disipline\" button in the left of that screen.
+
+[img:phoenixconflux:textures/gui/suite_conflux.png,128,128,0]
+
+[img:phoenix_chronicles:textures/custom/conflux_abanond_phoenix.png,120,155,0]",
   "id": "you_have_chosen_rebirth.",
   "node_size": "LARGE",
-  "node_size_px": 102,
+  "node_size_px": 77,
   "parent": "none",
-  "positionX": 179,
-  "positionY": 587,
+  "positionX": 174,
+  "positionY": 582,
   "position_is_center": 1b,
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
-  "shape": "HEXAGON",
+  "shape": "CIRCLE",
   "subtitle": "Your chosen conflux disipline has decided it shall be Phoenix.",
   "tasks": [
     {

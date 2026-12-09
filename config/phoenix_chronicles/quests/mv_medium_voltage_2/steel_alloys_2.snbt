@@ -45,7 +45,7 @@ Take some Blue Steel free of charge - it's twice as durable as Steel.",
       "item_id": "gtceu:vanadium_steel_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:steel_alloys_task_0_copy_8417bc9f",
+      "task_id": "phoenix_chronicles:steel_alloys_task_0_copy_5440ff73",
       "type": "item_check"
     }
   ],

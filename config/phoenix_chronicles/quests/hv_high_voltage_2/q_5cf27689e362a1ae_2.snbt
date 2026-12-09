@@ -27,7 +27,7 @@ After you mess around with it for a bit, try setting up a real set of Â§5SourceÂ
       "item_id": "ars_nouveau:dominion_wand",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_5cf27689e362a1ae_task_0_copy_82991f59",
+      "task_id": "phoenix_chronicles:q_5cf27689e362a1ae_task_0_copy_4abdafa5",
       "type": "item_check"
     }
   ],

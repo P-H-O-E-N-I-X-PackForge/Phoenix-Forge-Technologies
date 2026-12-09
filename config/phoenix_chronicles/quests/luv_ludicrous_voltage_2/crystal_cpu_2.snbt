@@ -48,7 +48,7 @@ After you get your first Chip, you can duplicate them with §9Europium§r. Don't
       "item_id": "gtceu:engraved_crystal_chip",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:crystal_cpu_task_0_copy_ebde00ad",
+      "task_id": "phoenix_chronicles:crystal_cpu_task_0_copy_4853b5cd",
       "type": "item_check"
     },
     {
@@ -59,7 +59,7 @@ After you get your first Chip, you can duplicate them with §9Europium§r. Don't
       "item_id": "gtceu:crystal_cpu",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:crystal_cpu_task_1_copy_4fcb9c1f",
+      "task_id": "phoenix_chronicles:crystal_cpu_task_1_copy_59ab2e9e",
       "type": "item_check"
     }
   ],

@@ -2,9 +2,8 @@
   "chapter": "STEAM_AGE_2",
   "description": "The new §eLow Voltage§r casing material. You can make the dust in a crafting table, then smelt said dust to get your first §6aurum steel ingots§r!
 
-These allow you to unlock the wonderful world of §3electricity§r. The ratio for §6aurum steel§r is 2 §7steel dust§r, 2 §cdormant ember dust§r, 1 §6aurum pulp§r, and one §6gold dust§r. It is quite a complex alloy, but it's worth it.
-
-(Btw, you can buy aurum saplings with feathers of rebirth)",
+These allow you to unlock the wonderful world of §3electricity§r. The ratio for §6aurum steel§r is 2 §7steel dust§r, 2 §cdormant ember dust§r, 1 §6aurum wood dust§r, and one §6gold dust§r. It is quite a complex alloy, but it's worth it.
+",
   "icon_item": "phoenixcore:aurum_steel_ingot",
   "id": "q_7979150b6c5a215a_2",
   "parent": "none",
@@ -39,7 +38,7 @@ These allow you to unlock the wonderful world of §3electricity§r. The ratio fo
       "item_id": "phoenixcore:aurum_steel_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7979150b6c5a215a_task_0_copy_d580b46b",
+      "task_id": "phoenix_chronicles:q_7979150b6c5a215a_task_0_copy_411eacdb",
       "type": "item_check"
     }
   ],

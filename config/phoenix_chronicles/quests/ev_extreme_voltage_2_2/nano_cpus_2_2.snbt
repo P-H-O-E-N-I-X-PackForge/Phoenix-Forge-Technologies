@@ -1,0 +1,71 @@
+{
+  "chapter": "EV_EXTREME_VOLTAGE_2_2",
+  "description": "§aNano CPU Wafers§r are made by infusing regular §aCPU Wafers§r with §dGlowstone§r and §9Raw Carbon Fibers§r.
+
+They will be needed in large quantities when making the §5Nano§r line of Circuits.
+
+Higher-tier polymers will increase your yield of §9Raw Carbon Fibers§r. One §dEpoxy§r is enough for a full stack.
+
+§9Tip:§r Don't like mining §dGlowstone§r? Check out Redstone ore processing.",
+  "icon_item": "gtceu:nano_cpu_wafer",
+  "id": "nano_cpus_2_2",
+  "parent": "none",
+  "positionX": 720,
+  "positionY": 810,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "extreme_chemical_reactions_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 1,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 16,
+      "description": '"Raw Carbon Fibers"',
+      "item_id": "gtceu:carbon_fibers",
+      "optional": 1b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:nano_cpus_task_0_copy_389c06f1_copy_b83cea87",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Nano CPU Wafer"',
+      "item_id": "gtceu:nano_cpu_wafer",
+      "optional": 1b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:nano_cpus_task_1_copy_3cac7338_copy_0602d6ff",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Nano CPU Chip"',
+      "item_id": "gtceu:nano_cpu_chip",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:nano_cpus_task_2_copy_5db84f3a_copy_c787bc7c",
+      "type": "item_check"
+    }
+  ],
+  "title": "Nano CPUs",
+  "visibility": "NORMAL"
+}

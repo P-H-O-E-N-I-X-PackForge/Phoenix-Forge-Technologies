@@ -74,7 +74,7 @@ Shift-left-clicking Patterns will move them between the Player Inventory and the
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:pattern_modifier_task_0_copy_e4d90182",
+      "task_id": "phoenix_chronicles:pattern_modifier_task_0_copy_fd2ea22f",
       "type": "item_check"
     }
   ],

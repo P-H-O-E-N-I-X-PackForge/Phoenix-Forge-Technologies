@@ -15,7 +15,7 @@ The comb production stage is a significant bottleneck for your processing line, 
   "position_is_center": 1b,
   "prerequisites": [
     {
-      "id": "iv_circuits_2",
+      "id": "iv_circuits",
       "required": 1b
     },
     {
@@ -45,7 +45,7 @@ The comb production stage is a significant bottleneck for your processing line, 
       "item_id": "phoenixcore:simulated_colony",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:simulated_colony_task_0_copy_616cdae9",
+      "task_id": "phoenix_chronicles:simulated_colony_task_0_copy_8769a96c",
       "type": "item_check"
     },
     {
@@ -56,7 +56,7 @@ The comb production stage is a significant bottleneck for your processing line, 
       "item_id": "gtceu:treated_wood_frame",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:simulated_colony_task_1_copy_01a24d2d",
+      "task_id": "phoenix_chronicles:simulated_colony_task_1_copy_71d70333",
       "type": "item_check"
     },
     {
@@ -67,7 +67,7 @@ The comb production stage is a significant bottleneck for your processing line, 
       "item_id": "gtceu:steel_frame",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:simulated_colony_task_2_copy_e1524026",
+      "task_id": "phoenix_chronicles:simulated_colony_task_2_copy_e8003710",
       "type": "item_check"
     },
     {
@@ -78,7 +78,7 @@ The comb production stage is a significant bottleneck for your processing line, 
       "item_id": "gtceu:treated_wood_planks",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:simulated_colony_task_3_copy_83c4b126",
+      "task_id": "phoenix_chronicles:simulated_colony_task_3_copy_66c3d5f4",
       "type": "item_check"
     },
     {
@@ -89,7 +89,7 @@ The comb production stage is a significant bottleneck for your processing line, 
       "item_id": "gtceu:tempered_glass",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:simulated_colony_task_4_copy_8e6774b2",
+      "task_id": "phoenix_chronicles:simulated_colony_task_4_copy_4f2e2b93",
       "type": "item_check"
     },
     {
@@ -100,7 +100,7 @@ The comb production stage is a significant bottleneck for your processing line, 
       "item_id": "gtceu:solid_machine_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:simulated_colony_task_5_copy_95a74f33",
+      "task_id": "phoenix_chronicles:simulated_colony_task_5_copy_5c5a92c0",
       "type": "item_check"
     },
     {
@@ -111,7 +111,7 @@ The comb production stage is a significant bottleneck for your processing line, 
       "item_id": "minecraft:dirt",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:simulated_colony_task_6_copy_4813bdfa",
+      "task_id": "phoenix_chronicles:simulated_colony_task_6_copy_cadf6b44",
       "type": "item_check"
     },
     {
@@ -122,7 +122,7 @@ The comb production stage is a significant bottleneck for your processing line, 
       "item_id": "minecraft:poppy",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:simulated_colony_task_7_copy_c536aebc",
+      "task_id": "phoenix_chronicles:simulated_colony_task_7_copy_cd064c6a",
       "type": "item_check"
     }
   ],

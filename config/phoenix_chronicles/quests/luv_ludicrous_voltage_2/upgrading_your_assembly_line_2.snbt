@@ -35,7 +35,7 @@ Don't forget that §d4 Amp§r variants exist!",
       "item_id": "gtceu:luv_energy_input_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:upgrading_your_assembly_line_task_0_copy_181b3418",
+      "task_id": "phoenix_chronicles:upgrading_your_assembly_line_task_0_copy_d46da52f",
       "type": "item_check"
     },
     {
@@ -46,7 +46,7 @@ Don't forget that §d4 Amp§r variants exist!",
       "item_id": "gtceu:luv_energy_output_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:upgrading_your_assembly_line_task_1_copy_0e5f74b7",
+      "task_id": "phoenix_chronicles:upgrading_your_assembly_line_task_1_copy_05388399",
       "type": "item_check"
     }
   ],

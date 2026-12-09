@@ -1,13 +1,24 @@
 {
   "chapter": "GENESIS",
-  "description": "With your first §8Steel§r under your belt §7(ha!)§r, you can make a §bTool Belt§r to free up inventory space from all those pesky GT tools. It can be equipped in its own §ddedicated Curio slot§r.
+  "description": "Managing all your tools can be *quite annoying* to handle.
+Luckily we have a §6solution§r!
 
-By default, the hotkey to open the belt is §eR§r, but you can rebind it if you prefer. From this GUI, you can place tools inside the belt's storage, and swap them with your §dmain-hand tool§r whenever is convenient.
+After making your first §6gregpack§r you can use its toolbelt module to carry around your tools in a special §bradial menu§r.
 
-The belt has a small initial inventory of a single tool. This can be expanded by combining the belt with §bBelt Pouches§r in an §aAnvil§r - the maximum slottage is §69 slots§r.",
-  "icon_item": "toolbelt:belt",
+To use the module you install it by §l§6Shift-Right-Clicking§r the module into the pack, and you can put tools in it's toolbelt section of the sidebar!
+
+
+---
+
+
+To open it without going into the §6backpac§rk, you can use the *default keybind R*. While in this menu you can §l§bLeft-Click§r to swap around the tool in your hand!
+
+[img:phoenix_chronicles:textures/custom/image.png,128,128,0]
+
+[img:phoenix_chronicles:textures/custom/radial_toolbelt.gif,200,128,0]",
+  "icon_item": "phoenixcore:toolbelt_module",
   "id": "tool_belt",
-  "parent": "none",
+  "parent": "phoenix_forge_technologies",
   "positionX": 536,
   "positionY": -8,
   "position_is_center": 1b,
@@ -21,14 +32,6 @@ The belt has a small initial inventory of a single tool. This can be expanded by
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,
-  "rewards": [
-    {
-      "count": 1,
-      "item_id": "toolbelt:pouch",
-      "push_to_ae2": 1b,
-      "type": "item"
-    }
-  ],
   "shape": "SQUARE",
   "subtitle": "Take some weight off your inventory",
   "tasks": [

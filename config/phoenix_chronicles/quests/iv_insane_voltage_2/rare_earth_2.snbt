@@ -53,7 +53,7 @@ The elements you can obtain are:
       "item_id": "gtceu:rare_earth_dust",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:rare_earth_task_0_copy_aa1cddd4",
+      "task_id": "phoenix_chronicles:rare_earth_task_0_copy_ef4f472d",
       "type": "item_check"
     }
   ],

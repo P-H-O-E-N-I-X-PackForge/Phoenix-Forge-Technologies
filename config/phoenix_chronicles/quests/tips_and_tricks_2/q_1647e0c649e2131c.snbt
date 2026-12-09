@@ -27,12 +27,6 @@ Taking the EBF as an example, any tier of Energy/Bus/Hatch can be used, and they
   "positionX": 180,
   "positionY": 312,
   "position_is_center": 1b,
-  "prerequisites": [
-    {
-      "id": "multiblock_techniques_2",
-      "required": 1b
-    }
-  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,

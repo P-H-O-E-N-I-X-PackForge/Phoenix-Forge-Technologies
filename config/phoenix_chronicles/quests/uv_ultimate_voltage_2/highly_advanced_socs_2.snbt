@@ -29,7 +29,7 @@ The drawback is that the recipe requires UV power, but that's no problem to you,
       "item_id": "gtceu:highly_advanced_soc",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:highly_advanced_socs_task_0_copy_bb0a31aa",
+      "task_id": "phoenix_chronicles:highly_advanced_socs_task_0_copy_a7714691",
       "type": "item_check"
     }
   ],

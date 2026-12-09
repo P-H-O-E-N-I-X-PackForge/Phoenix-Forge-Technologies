@@ -27,7 +27,7 @@
       "item_id": "gtceu:emerald_lens",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:download_more_ram_task_0_copy_f236a0c3",
+      "task_id": "phoenix_chronicles:download_more_ram_task_0_copy_cf589cee",
       "type": "item_check"
     },
     {
@@ -38,7 +38,7 @@
       "item_id": "gtceu:ram_wafer",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:download_more_ram_task_1_copy_7c45fad0",
+      "task_id": "phoenix_chronicles:download_more_ram_task_1_copy_0a731255",
       "type": "item_check"
     },
     {
@@ -49,7 +49,7 @@
       "item_id": "gtceu:ram_chip",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:download_more_ram_task_2_copy_81939207",
+      "task_id": "phoenix_chronicles:download_more_ram_task_2_copy_15137242",
       "type": "item_check"
     }
   ],

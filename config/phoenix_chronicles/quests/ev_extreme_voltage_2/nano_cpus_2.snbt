@@ -40,7 +40,7 @@ Higher-tier polymers will increase your yield of §9Raw Carbon Fibers§r. One §
       "item_id": "gtceu:carbon_fibers",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:nano_cpus_task_0_copy_a790edd9",
+      "task_id": "phoenix_chronicles:nano_cpus_task_0_copy_389c06f1",
       "type": "item_check"
     },
     {
@@ -51,7 +51,7 @@ Higher-tier polymers will increase your yield of §9Raw Carbon Fibers§r. One §
       "item_id": "gtceu:nano_cpu_wafer",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:nano_cpus_task_1_copy_f83cbb63",
+      "task_id": "phoenix_chronicles:nano_cpus_task_1_copy_3cac7338",
       "type": "item_check"
     },
     {
@@ -62,7 +62,7 @@ Higher-tier polymers will increase your yield of §9Raw Carbon Fibers§r. One §
       "item_id": "gtceu:nano_cpu_chip",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:nano_cpus_task_2_copy_f5e4f332",
+      "task_id": "phoenix_chronicles:nano_cpus_task_2_copy_5db84f3a",
       "type": "item_check"
     }
   ],

@@ -41,7 +41,7 @@ This is because of the §9Amperage§r mechanic... but that will be explained lat
       "item_id": "gtceu:lv_steam_turbine",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:electricity_generation_task_0_copy_eec43720",
+      "task_id": "phoenix_chronicles:electricity_generation_task_0_copy_086f5b2c",
       "type": "item_check"
     }
   ],

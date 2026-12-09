@@ -1,6 +1,8 @@
 {
   "chapter": "STEAM_AGE",
-  "description": "Sometimes when you have some crushed ores, you want to crush them again. The product of this process is §4impure dust§r. Now, you will want to put those in an §bOre Washer§r or a §5Centrifuge§r to get you §auseable dusts§r. With how slow ore washing is, I would suggest using the §6Steam Separator§r.",
+  "description": "Sometimes when you have some crushed ores, you want to crush them again. The product of this process is §4impure dust§r. 
+
+Now, you will want to put those in an §bOre Washer§r or a §5Centrifuge§r to get you §auseable dusts§r. With how slow ore washing is, I would suggest using the §6Steam Separator§r.",
   "icon_item": "gtceu:cobaltite_dust",
   "id": "purifying_ores",
   "parent": "none",

@@ -39,7 +39,7 @@ Higher Coil tiers provide a small energy discount - up to 70% with the best Coil
       "item_id": "gtceu:cracker",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:multiblock_cracking_task_0_copy_336c9ff4",
+      "task_id": "phoenix_chronicles:multiblock_cracking_task_0_copy_ef76d7f8",
       "type": "item_check"
     }
   ],

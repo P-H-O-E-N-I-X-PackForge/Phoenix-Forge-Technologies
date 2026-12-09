@@ -35,7 +35,7 @@ There are unique machines that do not process recipes, such as the §3Pump§r, �
     {
       "description": '"Hmm, how interesting!"',
       "optional": 0b,
-      "task_id": "phoenix_chronicles:machine_autooutput_behaviour_task_0_copy_4dce045b",
+      "task_id": "phoenix_chronicles:machine_autooutput_behaviour_task_0_copy_33931a7f",
       "type": "checkmark"
     }
   ],

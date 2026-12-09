@@ -66,7 +66,7 @@ Recipes here will require §aFluids§r, so it's a good idea to keep the §3Input
       "item_id": "gtceu:assembly_line",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:assembly_line_task_0_copy_d249335c",
+      "task_id": "phoenix_chronicles:assembly_line_task_0_copy_9f9b291e",
       "type": "item_check"
     }
   ],

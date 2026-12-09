@@ -34,7 +34,7 @@ Additionally, because Wetware was so expensive, using Crystal was preferred unle
       "item_id": "gtceu:wetware_printed_circuit_board",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:wetware_printed_circuit_board_task_0_copy_a178cfa0",
+      "task_id": "phoenix_chronicles:wetware_printed_circuit_board_task_0_copy_6c7d6060",
       "type": "item_check"
     }
   ],

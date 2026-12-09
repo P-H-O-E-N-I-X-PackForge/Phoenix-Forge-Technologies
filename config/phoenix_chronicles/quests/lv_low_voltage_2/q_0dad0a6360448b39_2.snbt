@@ -38,7 +38,7 @@ You §acan§r charge this in the charger slot of any §bGregTech machine§r.",
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_0dad0a6360448b39_task_0_copy_f9d3e924",
+      "task_id": "phoenix_chronicles:q_0dad0a6360448b39_task_0_copy_bc276c08",
       "type": "item_check"
     }
   ],

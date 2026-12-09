@@ -39,7 +39,7 @@ With that being said, Silicon Boules take an absolute age to craft, so consider 
       "item_id": "gtceu:silicon_boule",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:silicon_lottery_task_0_copy_9311909b",
+      "task_id": "phoenix_chronicles:silicon_lottery_task_0_copy_2f7a2e38",
       "type": "item_check"
     },
     {
@@ -50,7 +50,7 @@ With that being said, Silicon Boules take an absolute age to craft, so consider 
       "item_id": "gtceu:silicon_wafer",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:silicon_lottery_task_1_copy_8821c2ff",
+      "task_id": "phoenix_chronicles:silicon_lottery_task_1_copy_f5e81870",
       "type": "item_check"
     }
   ],

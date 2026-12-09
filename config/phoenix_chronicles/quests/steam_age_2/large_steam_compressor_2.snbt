@@ -47,10 +47,10 @@
       "consume": 0b,
       "count": 1,
       "description": '"Large Steam Compressor"',
-      "item_id": "minecraft:air",
+      "item_id": "phoenixcore:large_steam_compressor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:large_steam_compressor_task_0_copy_ed23a390",
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_0_copy_eb7d39e7",
       "type": "item_check"
     },
     {
@@ -61,7 +61,7 @@
       "item_id": "gtceu:steam_input_bus",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:large_steam_compressor_task_1_copy_658ae3fc",
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_1_copy_fe3df0de",
       "type": "item_check"
     },
     {
@@ -72,7 +72,7 @@
       "item_id": "gtceu:steam_input_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:large_steam_compressor_task_2_copy_05a4b214",
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_2_copy_878eb11d",
       "type": "item_check"
     },
     {
@@ -83,7 +83,7 @@
       "item_id": "gtceu:steam_output_bus",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:large_steam_compressor_task_3_copy_075513be",
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_3_copy_59636935",
       "type": "item_check"
     },
     {
@@ -94,7 +94,7 @@
       "item_id": "gtceu:bronze_firebox_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:large_steam_compressor_task_4_copy_0cc3ec4d",
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_4_copy_cd98f78b",
       "type": "item_check"
     },
     {
@@ -105,7 +105,7 @@
       "item_id": "gtceu:bronze_brick_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:large_steam_compressor_task_5_copy_582e10c4",
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_5_copy_a3213bbd",
       "type": "item_check"
     },
     {
@@ -116,7 +116,7 @@
       "item_id": "gtceu:bronze_machine_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:large_steam_compressor_task_6_copy_1c3f4fb4",
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_6_copy_97a5187e",
       "type": "item_check"
     },
     {
@@ -127,7 +127,7 @@
       "item_id": "gtceu:industrial_steam_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:large_steam_compressor_task_7_copy_fb83c356",
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_7_copy_6bf28139",
       "type": "item_check"
     },
     {
@@ -138,7 +138,7 @@
       "item_id": "gtceu:steam_machine_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:large_steam_compressor_task_8_copy_f29e2a31",
+      "task_id": "phoenix_chronicles:large_steam_compressor_task_8_copy_20064d03",
       "type": "item_check"
     }
   ],

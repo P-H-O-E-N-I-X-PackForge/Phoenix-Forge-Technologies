@@ -27,7 +27,7 @@
       "item_id": "gtceu:energy_crystal",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:super_batteries_task_0_copy_194ac873",
+      "task_id": "phoenix_chronicles:super_batteries_task_0_copy_da5bfefd",
       "type": "item_check"
     }
   ],

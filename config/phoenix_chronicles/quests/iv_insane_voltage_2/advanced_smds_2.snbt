@@ -42,7 +42,7 @@ Whilst you don't need these right now, §aAdvanced SMDs§r will become a hard re
       "item_id": "gtceu:advanced_smd_transistor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:advanced_smds_task_0_copy_8b8cb1ac",
+      "task_id": "phoenix_chronicles:advanced_smds_task_0_copy_e7282415",
       "type": "item_check"
     },
     {
@@ -53,7 +53,7 @@ Whilst you don't need these right now, §aAdvanced SMDs§r will become a hard re
       "item_id": "gtceu:advanced_smd_resistor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:advanced_smds_task_1_copy_ca013d7c",
+      "task_id": "phoenix_chronicles:advanced_smds_task_1_copy_4675933e",
       "type": "item_check"
     },
     {
@@ -64,7 +64,7 @@ Whilst you don't need these right now, §aAdvanced SMDs§r will become a hard re
       "item_id": "gtceu:advanced_smd_capacitor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:advanced_smds_task_2_copy_778070f1",
+      "task_id": "phoenix_chronicles:advanced_smds_task_2_copy_08e15110",
       "type": "item_check"
     },
     {
@@ -75,7 +75,7 @@ Whilst you don't need these right now, §aAdvanced SMDs§r will become a hard re
       "item_id": "gtceu:advanced_smd_diode",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:advanced_smds_task_3_copy_16bcd943",
+      "task_id": "phoenix_chronicles:advanced_smds_task_3_copy_2d9dd3d8",
       "type": "item_check"
     },
     {
@@ -86,7 +86,7 @@ Whilst you don't need these right now, §aAdvanced SMDs§r will become a hard re
       "item_id": "gtceu:advanced_smd_inductor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:advanced_smds_task_4_copy_288ba556",
+      "task_id": "phoenix_chronicles:advanced_smds_task_4_copy_ba78f6b3",
       "type": "item_check"
     }
   ],

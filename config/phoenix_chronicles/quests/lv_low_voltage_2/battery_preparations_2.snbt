@@ -23,7 +23,7 @@ Antimony is found in the §cNether§r, so don't forget to check its Ore Tab.
       "required": 2,
       "sticky": 1b,
       "tag": "forge:ingots/battery_alloy",
-      "task_id": "phoenix_chronicles:battery_preparations_task_0_copy_5428c6ed",
+      "task_id": "phoenix_chronicles:battery_preparations_task_0_copy_435f6503",
       "type": "tag_item"
     },
     {
@@ -34,7 +34,7 @@ Antimony is found in the §cNether§r, so don't forget to check its Ore Tab.
       "item_id": "gtceu:lv_battery_hull",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:battery_preparations_task_1_copy_71d12584",
+      "task_id": "phoenix_chronicles:battery_preparations_task_1_copy_4800fbae",
       "type": "item_check"
     }
   ],

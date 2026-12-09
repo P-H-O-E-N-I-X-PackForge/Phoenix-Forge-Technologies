@@ -26,7 +26,7 @@ Processes that deal with oil will use quite a lot of fluid storage, so maybe §a
       "item_id": "functionalstorage:fluid_1",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_1b8148b5662f6125_task_0_copy_628a9e0d",
+      "task_id": "phoenix_chronicles:q_1b8148b5662f6125_task_0_copy_78a46cff",
       "type": "item_check"
     }
   ],

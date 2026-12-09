@@ -40,7 +40,7 @@ One single §3Advanced Fluid Drilling Rig II§r should be enough to last you unt
       "item_id": "gtceu:ev_fluid_drilling_rig",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ludicrous_fluid_drilling_task_0_copy_f2db22e8",
+      "task_id": "phoenix_chronicles:ludicrous_fluid_drilling_task_0_copy_9d6e88f6",
       "type": "item_check"
     }
   ],

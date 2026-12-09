@@ -38,7 +38,7 @@ However, I highly suggest you make them.",
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_5190b80adcb35329_task_0_copy_93d663d1",
+      "task_id": "phoenix_chronicles:q_5190b80adcb35329_task_0_copy_75edda9e",
       "type": "item_check"
     }
   ],

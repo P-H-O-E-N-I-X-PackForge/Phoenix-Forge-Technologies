@@ -43,7 +43,7 @@ A good upgrade when you reach LV is using 4 §6copper foil§r per board instead 
       "item_id": "gtceu:resin_printed_circuit_board",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_5aad01b2636e58ee_task_0_copy_0a9aede9",
+      "task_id": "phoenix_chronicles:q_5aad01b2636e58ee_task_0_copy_06cb6152",
       "type": "item_check"
     }
   ],

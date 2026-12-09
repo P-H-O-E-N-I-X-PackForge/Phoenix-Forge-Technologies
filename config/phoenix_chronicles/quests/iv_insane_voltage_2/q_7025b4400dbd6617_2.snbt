@@ -38,7 +38,7 @@ Can you build the parallel infrastructure to sustain both critical power paths? 
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_0_copy_09ef4b5b",
+      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_0_copy_d137c791",
       "type": "item_check"
     },
     {
@@ -49,7 +49,7 @@ Can you build the parallel infrastructure to sustain both critical power paths? 
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_1_copy_d0c63304",
+      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_1_copy_bd5e8a4e",
       "type": "item_check"
     },
     {
@@ -60,7 +60,7 @@ Can you build the parallel infrastructure to sustain both critical power paths? 
       "item_id": "phoenixcore:fissile_reaction_safe_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_2_copy_d1e25a26",
+      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_2_copy_1edfb07c",
       "type": "item_check"
     },
     {
@@ -71,7 +71,7 @@ Can you build the parallel infrastructure to sustain both critical power paths? 
       "item_id": "phoenixcore:fissile_heat_safe_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_3_copy_aa72709a",
+      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_3_copy_caf85e4b",
       "type": "item_check"
     },
     {
@@ -82,7 +82,7 @@ Can you build the parallel infrastructure to sustain both critical power paths? 
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_4_copy_f35ea737",
+      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_4_copy_1b4915f6",
       "type": "item_check"
     },
     {
@@ -93,7 +93,7 @@ Can you build the parallel infrastructure to sustain both critical power paths? 
       "item_id": "gtceu:hssg_coil_block",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_5_copy_0f985b6c",
+      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_5_copy_238b1244",
       "type": "item_check"
     },
     {
@@ -104,7 +104,7 @@ Can you build the parallel infrastructure to sustain both critical power paths? 
       "item_id": "gtceu:ptfe_pipe_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_6_copy_f250f9df",
+      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_6_copy_3fca92c9",
       "type": "item_check"
     },
     {
@@ -115,7 +115,7 @@ Can you build the parallel infrastructure to sustain both critical power paths? 
       "item_id": "gtceu:tungstensteel_pipe_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_7_copy_979cb2c0",
+      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_7_copy_293f7dde",
       "type": "item_check"
     },
     {
@@ -126,7 +126,7 @@ Can you build the parallel infrastructure to sustain both critical power paths? 
       "item_id": "gtceu:heat_vent",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_8_copy_8efaaa07",
+      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_8_copy_b025d14f",
       "type": "item_check"
     },
     {
@@ -137,7 +137,7 @@ Can you build the parallel infrastructure to sustain both critical power paths? 
       "item_id": "gtceu:high_temperature_smelting_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_9_copy_d0267f0f",
+      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_9_copy_9b112d8c",
       "type": "item_check"
     },
     {
@@ -148,7 +148,7 @@ Can you build the parallel infrastructure to sustain both critical power paths? 
       "item_id": "minecraft:tinted_glass",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_10_copy_f2be2335",
+      "task_id": "phoenix_chronicles:q_7025b4400dbd6617_task_10_copy_3d28fcd5",
       "type": "item_check"
     }
   ],

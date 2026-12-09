@@ -46,7 +46,7 @@ Visiting §dThe End§r allows you to access a richer Bauxite vein, as well as §
       "item_id": "gtceu:bauxite_dust",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:almost_titanium_task_0_copy_6d7ca47a",
+      "task_id": "phoenix_chronicles:almost_titanium_task_0_copy_6767816e",
       "type": "item_check"
     },
     {
@@ -57,7 +57,7 @@ Visiting §dThe End§r allows you to access a richer Bauxite vein, as well as §
       "item_id": "gtceu:rutile_dust",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:almost_titanium_task_1_copy_10ac00ea",
+      "task_id": "phoenix_chronicles:almost_titanium_task_1_copy_e4b540b8",
       "type": "item_check"
     }
   ],

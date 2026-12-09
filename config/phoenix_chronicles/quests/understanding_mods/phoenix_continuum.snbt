@@ -1,0 +1,25 @@
+{
+  "chapter": "UNDERSTANDING_MODS",
+  "description": "",
+  "icon_texture": "phoenix_continuum:textures/gui/suite_continuum.png",
+  "id": "phoenix_continuum",
+  "parent": "none",
+  "positionX": 120,
+  "positionY": 200,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "CIRCLE",
+  "subtitle": "Spaced out",
+  "tasks": [
+    {
+      "body": "",
+      "description": '"Space is so cool."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_info_ad040df6eeb343c19c5a8adbc2f6f559",
+      "type": "info"
+    }
+  ],
+  "title": "Phoenix Continuum",
+  "visibility": "NORMAL"
+}

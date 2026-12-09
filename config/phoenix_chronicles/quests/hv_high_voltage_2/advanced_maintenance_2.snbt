@@ -48,7 +48,7 @@ The §3Configurable Maintenance Hatch§r is more interesting. You can configure 
       "item_id": "gtceu:configurable_maintenance_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:advanced_maintenance_task_0_copy_630d20d9",
+      "task_id": "phoenix_chronicles:advanced_maintenance_task_0_copy_e5431e8c",
       "type": "item_check"
     },
     {
@@ -59,7 +59,7 @@ The §3Configurable Maintenance Hatch§r is more interesting. You can configure 
       "item_id": "gtceu:auto_maintenance_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:advanced_maintenance_task_1_copy_5e7b18e7",
+      "task_id": "phoenix_chronicles:advanced_maintenance_task_1_copy_065bb2e4",
       "type": "item_check"
     }
   ],

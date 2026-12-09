@@ -1748,7 +1748,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "gtceu-1.21.1-8.0.2.jar",
+                    "file_name": "gtceu-1.21.1-8.0.4.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -1756,16 +1756,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9809/578/gtceu-1.21.1-8.0.2.jar",
-                    "id": "9809578",
+                    "url": "https://edge.forgecdn.net/files/10118/81/gtceu-1.21.1-8.0.4.jar",
+                    "id": "10118081",
                     "parent_id": "1815636",
                     "hashes": {
-                        "sha1": "06d74499cc029175f5e791819460b062219c552e",
-                        "md5": "4f9df81b1c73d7e151cf23260c1f4811"
+                        "sha1": "df0fe0f43e6589606a514a4861b03bd4c35a5cdf",
+                        "md5": "cf19d4207840323d535f00cdcefeb016"
                     },
                     "required_dependencies": [],
-                    "size": 17438029,
-                    "date_published": "2026-11-25T13:38:57.653Z"
+                    "size": 17443285,
+                    "date_published": "2026-12-07T17:43:27.343Z"
                 }
             ]
         },
@@ -2712,7 +2712,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "Phantasia-5.6.jar",
+                    "file_name": "phantasia_neoforge-5.6.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2720,18 +2720,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9762/357/Phantasia-5.6.jar",
-                    "id": "9762357",
+                    "url": "https://edge.forgecdn.net/files/9761/632/phantasia_neoforge-5.6.jar",
+                    "id": "9761632",
                     "parent_id": "1589286",
                     "hashes": {
-                        "sha1": "eca3b7920c619a47cf400dc37ec17b7e0cd8d220",
-                        "md5": "2255d069673de8fcc3251b0e6623d694"
+                        "sha1": "68765aa2d5f9ce6514d53acbb1d55d1af206c118",
+                        "md5": "bbc9d9efca1ccb381fd0d586c887c0af"
                     },
                     "required_dependencies": [
                         "1647798"
                     ],
-                    "size": 1092086,
-                    "date_published": "2026-11-22T22:50:44.593Z"
+                    "size": 1336588,
+                    "date_published": "2026-11-22T22:13:10.083Z"
                 }
             ]
         },
@@ -2789,7 +2789,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "phoenix_chronicles-neoforge-10.8.jar",
+                    "file_name": "phoenix_chronicles-neoforge-11.3.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2797,18 +2797,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9975/215/phoenix_chronicles-neoforge-10.8.jar",
-                    "id": "9975215",
+                    "url": "https://edge.forgecdn.net/files/10154/867/phoenix_chronicles-neoforge-11.3.jar",
+                    "id": "10154867",
                     "parent_id": "1614113",
                     "hashes": {
-                        "sha1": "044c7ac1e3734f9574b2823a3c278d4192bbecab",
-                        "md5": "2e88f70326f63f9083b588eac5d229c6"
+                        "sha1": "0d21f4d3a1167d1bac60ce6e6529e68795c4f1db",
+                        "md5": "30d76499af4a23b4e364889424b9c293"
                     },
                     "required_dependencies": [
                         "1647798"
                     ],
-                    "size": 4350610,
-                    "date_published": "2026-12-02T19:02:34.640Z"
+                    "size": 4482596,
+                    "date_published": "2026-12-09T03:22:10.760Z"
                 }
             ]
         },
@@ -3128,7 +3128,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "phoenix-conflux-neoforge-0.2.5.jar",
+                    "file_name": "phoenix-conflux-neoforge-0.2.7.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -3136,16 +3136,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9809/896/phoenix-conflux-neoforge-0.2.5.jar",
-                    "id": "9809896",
+                    "url": "https://edge.forgecdn.net/files/10147/390/phoenix-conflux-neoforge-0.2.7.jar",
+                    "id": "10147390",
                     "parent_id": "1815952",
                     "hashes": {
-                        "sha1": "b303244c7243bd2d62cf720991ba5c3ffdbead24",
-                        "md5": "a4dd0ebd3c8be04e1740a46a7b6aaa29"
+                        "sha1": "99dc95b37151c0aa7222dcf2d30b34728cf3ea0c",
+                        "md5": "766e3a9c277eae08ecca9ac084dce2ca"
                     },
                     "required_dependencies": [],
-                    "size": 6529995,
-                    "date_published": "2026-11-25T14:04:10.490Z"
+                    "size": 6541074,
+                    "date_published": "2026-12-08T21:50:59.783Z"
                 }
             ]
         },
@@ -3164,7 +3164,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "PhoenixCore-0.8.5.jar",
+                    "file_name": "PhoenixCore-0.8.6.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -3172,16 +3172,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9876/450/PhoenixCore-0.8.5.jar",
-                    "id": "9876450",
+                    "url": "https://edge.forgecdn.net/files/10118/408/PhoenixCore-0.8.6.jar",
+                    "id": "10118408",
                     "parent_id": "1355504",
                     "hashes": {
-                        "sha1": "c890c012dc09b31a02f29982e7846611f02cab7b",
-                        "md5": "8ae3b2c6391f70601529ac3dee638514"
+                        "sha1": "a311d52d3c7f4c3c93e5dfe369fa329cc44d8683",
+                        "md5": "e493850779f4fa74b3050cc87aae00e7"
                     },
                     "required_dependencies": [],
-                    "size": 28133849,
-                    "date_published": "2026-11-28T20:22:03.900Z"
+                    "size": 28296041,
+                    "date_published": "2026-12-07T17:55:49.143Z"
                 }
             ]
         },
@@ -3200,7 +3200,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "phoenix-wik-neoforge-1.6.jar",
+                    "file_name": "phoenix-wik-neoforge-1.8.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -3208,16 +3208,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9822/192/phoenix-wik-neoforge-1.6.jar",
-                    "id": "9822192",
+                    "url": "https://edge.forgecdn.net/files/10116/845/phoenix-wik-neoforge-1.8.jar",
+                    "id": "10116845",
                     "parent_id": "1647798",
                     "hashes": {
-                        "sha1": "3e301cf4e8a22489ef0db7352113098b3fe6f9de",
-                        "md5": "f085917448a301ecf9a39c0033c7cbde"
+                        "sha1": "38e2dd1e3d4e67cb7fefe1feba31b631d731433e",
+                        "md5": "df354c4e707443f12392552353f403fa"
                     },
                     "required_dependencies": [],
-                    "size": 417771,
-                    "date_published": "2026-11-26T03:47:34.310Z"
+                    "size": 421901,
+                    "date_published": "2026-12-07T16:43:14.870Z"
                 }
             ]
         },
@@ -3819,7 +3819,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "toomanyrecipeviewers-0.9.1+mc.21.1.jar",
+                    "file_name": "toomanyrecipeviewers-0.9.4-mc.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -3827,18 +3827,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9074/54/toomanyrecipeviewers-0.9.1+mc.21.1.jar",
-                    "id": "9074054",
+                    "url": "https://edge.forgecdn.net/files/9600/357/toomanyrecipeviewers-0.9.4-mc.21.1.jar",
+                    "id": "9600357",
                     "parent_id": "1727144",
                     "hashes": {
-                        "sha1": "41d78f19866925eab20c2924763311f3b7a40846",
-                        "md5": "9098fd5f47389759c0937ee04ddd23b2"
+                        "sha1": "b0f5b0a8defeb63528f048c9071d1e8e628acdc0",
+                        "md5": "d1613f4274619c434a859ecc71131bc6"
                     },
                     "required_dependencies": [
                         "580555"
                     ],
-                    "size": 1783400,
-                    "date_published": "2026-10-05T22:33:14.853Z"
+                    "size": 1843232,
+                    "date_published": "2026-11-13T22:02:55.963Z"
                 }
             ]
         },

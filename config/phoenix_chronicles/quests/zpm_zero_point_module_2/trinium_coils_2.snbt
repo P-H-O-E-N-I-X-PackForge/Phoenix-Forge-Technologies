@@ -37,7 +37,7 @@ These coils are required for progressing to the second half of §cZPM§r, and be
       "item_id": "gtceu:trinium_coil_block",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:trinium_coils_task_0_copy_1c896407",
+      "task_id": "phoenix_chronicles:trinium_coils_task_0_copy_ad6ada80",
       "type": "item_check"
     }
   ],

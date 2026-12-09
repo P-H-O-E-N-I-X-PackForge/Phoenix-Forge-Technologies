@@ -39,7 +39,7 @@ This Quest acts as a tutorial on how to use the P2P Tunnels to your own benefit.
       "item_id": "ae2:me_p2p_tunnel",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:p2p_tunnels_task_0_copy_e150151e",
+      "task_id": "phoenix_chronicles:p2p_tunnels_task_0_copy_e505e441",
       "type": "item_check"
     }
   ],

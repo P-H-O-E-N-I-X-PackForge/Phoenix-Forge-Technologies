@@ -66,7 +66,7 @@ It describes a machine capable of harnessing the power of §6bees§r to produce 
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_25e859663cf87f45_task_0_copy_2ac74cdf",
+      "task_id": "phoenix_chronicles:q_25e859663cf87f45_task_0_copy_2c320922",
       "type": "item_check"
     }
   ],

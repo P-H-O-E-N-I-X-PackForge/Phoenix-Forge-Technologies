@@ -33,7 +33,7 @@ The only ingredient that should be new to you are the §4Tritanium Frames§r.",
       "item_id": "gtceu:wetware_processor_mainframe",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:wetware_mainframe_the_uhv_circuit_task_0_copy_80d0af3a",
+      "task_id": "phoenix_chronicles:wetware_mainframe_the_uhv_circuit_task_0_copy_0bfb91cb",
       "type": "item_check"
     }
   ],

@@ -1,0 +1,51 @@
+{
+  "chapter": "EV_EXTREME_VOLTAGE_2_2",
+  "description": "Amperage goes up - we're now at a whopping §e6A§r per Superconductor (12 if using §5Source Titanium Fillament§r).",
+  "icon_item": "gtceu:uranium_triplatinum_double_wire",
+  "id": "ev_superconductors_2_2",
+  "parent": "none",
+  "positionX": 900,
+  "positionY": 1170,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "uranium_refinement_2_2",
+      "required": 1b
+    },
+    {
+      "id": "rtm_alloy_coils_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Power Creep",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"uranium triplatinum double wire"',
+      "item_id": "gtceu:uranium_triplatinum_double_wire",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:ev_superconductors_task_0_copy_8929d98a_copy_ee67ff10",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"source titanium filament double wire"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:ev_superconductors_task_1_copy_3c7a1765_copy_61af871e",
+      "type": "item_check"
+    }
+  ],
+  "title": "EV Superconductors",
+  "visibility": "NORMAL"
+}

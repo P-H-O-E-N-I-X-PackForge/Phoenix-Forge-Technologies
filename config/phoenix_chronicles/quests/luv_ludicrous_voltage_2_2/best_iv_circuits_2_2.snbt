@@ -1,0 +1,54 @@
+{
+  "chapter": "LUV_LUDICROUS_VOLTAGE_2_2",
+  "description": "The first circuit of the §9Crystal§r line.
+
+§l§3Lore:§r§o The concept of a Crystal Circuit has existed since the very early versions of GregTech. We're still not entirely sure if they exist in real life.",
+  "icon_item": "gtceu:crystal_processor",
+  "id": "best_iv_circuits_2_2",
+  "parent": "none",
+  "positionX": 810,
+  "positionY": 480,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_2172_2_2",
+      "required": 1b
+    },
+    {
+      "id": "multilayer_fiberreinforced_printed_circuit_board_2_2",
+      "required": 1b
+    },
+    {
+      "id": "crystal_cpu_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 3,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "I know where this is going!",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Crystal Processor"',
+      "item_id": "gtceu:crystal_processor",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:best_iv_circuits_task_0_copy_f03ad526_copy_c15f0104",
+      "type": "item_check"
+    }
+  ],
+  "title": "Best IV Circuits!",
+  "visibility": "NORMAL"
+}

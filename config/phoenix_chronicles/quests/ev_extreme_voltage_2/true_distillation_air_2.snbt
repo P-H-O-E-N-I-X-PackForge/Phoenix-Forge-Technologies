@@ -42,7 +42,7 @@ However, this will also give you both §6Helium§r and §6Argon§r - which are g
       "item_id": "gtceu:oxygen_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:true_distillation_air_task_0_copy_2f8af19d",
+      "task_id": "phoenix_chronicles:true_distillation_air_task_0_copy_aadea524",
       "type": "item_check"
     },
     {
@@ -53,7 +53,7 @@ However, this will also give you both §6Helium§r and §6Argon§r - which are g
       "item_id": "gtceu:nitrogen_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:true_distillation_air_task_1_copy_7f494e8f",
+      "task_id": "phoenix_chronicles:true_distillation_air_task_1_copy_c58a76f8",
       "type": "item_check"
     },
     {
@@ -64,7 +64,7 @@ However, this will also give you both §6Helium§r and §6Argon§r - which are g
       "item_id": "gtceu:helium_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:true_distillation_air_task_2_copy_cbd38d4b",
+      "task_id": "phoenix_chronicles:true_distillation_air_task_2_copy_dba181cc",
       "type": "item_check"
     },
     {
@@ -75,7 +75,7 @@ However, this will also give you both §6Helium§r and §6Argon§r - which are g
       "item_id": "gtceu:argon_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:true_distillation_air_task_3_copy_0d283eb7",
+      "task_id": "phoenix_chronicles:true_distillation_air_task_3_copy_a9b7d210",
       "type": "item_check"
     }
   ],

@@ -31,7 +31,7 @@ When crafting §9Source Gems§r, you have a choice: either cycle some of your §
       "item_id": "ars_nouveau:source_gem",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_79333ae8a6745e5d_task_0_copy_8fd27a79",
+      "task_id": "phoenix_chronicles:q_79333ae8a6745e5d_task_0_copy_7262d66d",
       "type": "item_check"
     }
   ],

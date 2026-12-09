@@ -1,0 +1,38 @@
+{
+  "chapter": "UV_ULTIMATE_VOLTAGE_2_2",
+  "description": "This is the §afinal silicon boule§r, which will allow you to produce a ton of wafers.
+
+It also unlocks the recipe for the §aHighly Advanced SoC§r, which is used to make cheaper §4wetware circuits§r.",
+  "icon_item": "gtceu:neutronium_boule",
+  "id": "neutroniumdoped_silicon_boule_2_2",
+  "parent": "none",
+  "positionX": 540,
+  "positionY": 270,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "neutronium_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Neutron -> Electron Holes",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Neutronium-doped Monocrystalline Silicon Boule"',
+      "item_id": "gtceu:neutronium_boule",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:neutroniumdoped_silicon_boule_task_0_copy_c0aca207_copy_a386cb87",
+      "type": "item_check"
+    }
+  ],
+  "title": "Neutronium-doped Silicon Boule",
+  "visibility": "NORMAL"
+}

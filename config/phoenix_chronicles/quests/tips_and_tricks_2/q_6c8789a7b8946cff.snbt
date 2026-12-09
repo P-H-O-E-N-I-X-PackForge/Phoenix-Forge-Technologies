@@ -42,12 +42,6 @@ Coils in the Multi Smelter reduce the amount of energy per operation whilst also
   "positionX": 420,
   "positionY": 313,
   "position_is_center": 1b,
-  "prerequisites": [
-    {
-      "id": "cupronickel_coils_2",
-      "required": 1b
-    }
-  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,

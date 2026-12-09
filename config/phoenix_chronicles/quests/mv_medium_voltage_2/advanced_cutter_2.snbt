@@ -45,7 +45,7 @@ Lubricant can be §3brewed§r from §eOil§r and §aTalc§r, §2Soapstone§r or 
       "item_id": "gtceu:mv_cutter",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:advanced_cutter_task_0_copy_e73ae69e",
+      "task_id": "phoenix_chronicles:advanced_cutter_task_0_copy_32641cf0",
       "type": "item_check"
     }
   ],

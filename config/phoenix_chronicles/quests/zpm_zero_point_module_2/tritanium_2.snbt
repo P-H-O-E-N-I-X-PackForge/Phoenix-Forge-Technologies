@@ -38,7 +38,7 @@ You'll need this to get the next tier of circuits, and for §3UV§r components.
       "item_id": "gtceu:tritanium_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:tritanium_task_0_copy_bfe1d06c",
+      "task_id": "phoenix_chronicles:tritanium_task_0_copy_47b0e262",
       "type": "item_check"
     }
   ],

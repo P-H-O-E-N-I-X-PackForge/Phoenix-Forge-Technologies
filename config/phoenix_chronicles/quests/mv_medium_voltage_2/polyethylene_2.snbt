@@ -41,7 +41,7 @@ For the polymerization process, add §aOxygen§r, which gives better returns tha
       "item_id": "gtceu:polyethylene_plate",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:polyethylene_task_0_copy_0041ea7a",
+      "task_id": "phoenix_chronicles:polyethylene_task_0_copy_3cf1c0fc",
       "type": "item_check"
     }
   ],

@@ -37,7 +37,7 @@ AE2 §9Printed Circuits§r are now made in the §3Forming Press§r.",
       "item_id": "ae2:calculation_processor_press",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:pressing_matters_task_0_copy_c74b2e6d",
+      "task_id": "phoenix_chronicles:pressing_matters_task_0_copy_9d041103",
       "type": "item_check"
     },
     {
@@ -48,7 +48,7 @@ AE2 §9Printed Circuits§r are now made in the §3Forming Press§r.",
       "item_id": "ae2:engineering_processor_press",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:pressing_matters_task_1_copy_1168f41a",
+      "task_id": "phoenix_chronicles:pressing_matters_task_1_copy_ff9643be",
       "type": "item_check"
     },
     {
@@ -59,7 +59,7 @@ AE2 §9Printed Circuits§r are now made in the §3Forming Press§r.",
       "item_id": "ae2:logic_processor_press",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:pressing_matters_task_2_copy_11c3a22b",
+      "task_id": "phoenix_chronicles:pressing_matters_task_2_copy_04911035",
       "type": "item_check"
     },
     {
@@ -70,7 +70,7 @@ AE2 §9Printed Circuits§r are now made in the §3Forming Press§r.",
       "item_id": "ae2:silicon_press",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:pressing_matters_task_3_copy_5f434030",
+      "task_id": "phoenix_chronicles:pressing_matters_task_3_copy_c9bc5574",
       "type": "item_check"
     }
   ],

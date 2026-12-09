@@ -43,7 +43,7 @@ You could also obtain §aAmmonia§r as a waste product from §dPlatinum Group Sl
       "item_id": "gtceu:ammonia_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ammonia_task_0_copy_ac001fd7",
+      "task_id": "phoenix_chronicles:ammonia_task_0_copy_3bc3aaa6",
       "type": "item_check"
     }
   ],

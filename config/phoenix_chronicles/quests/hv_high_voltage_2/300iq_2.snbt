@@ -51,7 +51,7 @@ You can also have a §dRestrictive Pipe§r in front of the output dump to ensure
       "item_id": "gtceu:item_tag_filter",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:300iq_task_0_copy_5c982837",
+      "task_id": "phoenix_chronicles:300iq_task_0_copy_0dfb05e9",
       "type": "item_check"
     }
   ],

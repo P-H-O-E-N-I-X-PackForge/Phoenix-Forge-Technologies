@@ -45,7 +45,7 @@
       "item_id": "gtceu:qbit_cpu_chip",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:qubit_cpus_task_0_copy_b7c6f89e",
+      "task_id": "phoenix_chronicles:qubit_cpus_task_0_copy_6e5cc2e0",
       "type": "item_check"
     }
   ],

@@ -28,7 +28,7 @@ You can put this off until §5EV§r.",
       "item_id": "gtceu:hv_circuit_assembler",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:hv_circuit_assembler_task_0_copy_8ae71c1b",
+      "task_id": "phoenix_chronicles:hv_circuit_assembler_task_0_copy_852f68db",
       "type": "item_check"
     }
   ],

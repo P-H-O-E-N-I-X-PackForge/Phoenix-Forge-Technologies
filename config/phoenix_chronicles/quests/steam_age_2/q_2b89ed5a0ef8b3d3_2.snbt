@@ -51,7 +51,7 @@ Once you have a little bit of steel, you can also make an §5Alloy Smelter§r an
       "item_id": "gtceu:steel_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_2b89ed5a0ef8b3d3_task_0_copy_a7b633c5",
+      "task_id": "phoenix_chronicles:q_2b89ed5a0ef8b3d3_task_0_copy_34c5fdbf",
       "type": "item_check"
     }
   ],

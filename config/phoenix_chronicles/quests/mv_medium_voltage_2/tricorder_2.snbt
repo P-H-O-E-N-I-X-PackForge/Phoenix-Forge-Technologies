@@ -44,7 +44,7 @@ It'll also display a percentage of fluid remaining in the fluid vein for the §3
       "item_id": "gtceu:portable_scanner",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:tricorder_task_0_copy_4c2684dd",
+      "task_id": "phoenix_chronicles:tricorder_task_0_copy_36c8e912",
       "type": "item_check"
     }
   ],

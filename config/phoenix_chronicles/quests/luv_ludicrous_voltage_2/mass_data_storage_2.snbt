@@ -53,7 +53,7 @@ You can use this behavior to §echain§r Data Banks as well. Connecting one Data
       "item_id": "gtceu:data_bank",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:mass_data_storage_task_0_copy_6abddcf3",
+      "task_id": "phoenix_chronicles:mass_data_storage_task_0_copy_2e5c9737",
       "type": "item_check"
     }
   ],

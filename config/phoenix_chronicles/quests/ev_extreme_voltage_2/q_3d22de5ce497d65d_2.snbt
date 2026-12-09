@@ -40,7 +40,7 @@ A word of advice: Always use the §aSpace Mining Module§r to significantly boos
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3d22de5ce497d65d_task_0_copy_c50aa29e",
+      "task_id": "phoenix_chronicles:q_3d22de5ce497d65d_task_0_copy_9b85bd50",
       "type": "item_check"
     },
     {
@@ -51,7 +51,7 @@ A word of advice: Always use the §aSpace Mining Module§r to significantly boos
       "item_id": "gtceu:stainless_steel_frame",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3d22de5ce497d65d_task_1_copy_ca5a6919",
+      "task_id": "phoenix_chronicles:q_3d22de5ce497d65d_task_1_copy_011c9185",
       "type": "item_check"
     },
     {
@@ -62,7 +62,7 @@ A word of advice: Always use the §aSpace Mining Module§r to significantly boos
       "item_id": "gtceu:kanthal_coil_block",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3d22de5ce497d65d_task_2_copy_4e02ef82",
+      "task_id": "phoenix_chronicles:q_3d22de5ce497d65d_task_2_copy_8b1d3825",
       "type": "item_check"
     },
     {
@@ -73,7 +73,7 @@ A word of advice: Always use the §aSpace Mining Module§r to significantly boos
       "item_id": "gtceu:clean_machine_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3d22de5ce497d65d_task_3_copy_4270d1fe",
+      "task_id": "phoenix_chronicles:q_3d22de5ce497d65d_task_3_copy_8ca76bae",
       "type": "item_check"
     }
   ],

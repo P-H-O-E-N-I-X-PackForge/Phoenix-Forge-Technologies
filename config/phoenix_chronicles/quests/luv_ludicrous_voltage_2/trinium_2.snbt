@@ -50,7 +50,7 @@ It also requires an §dLuV§r EBF to smelt! Perhaps dedicate a setup solely for 
       "item_id": "gtceu:trinium_sulfide_dust",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:trinium_task_0_copy_25341e12",
+      "task_id": "phoenix_chronicles:trinium_task_0_copy_3f7cb22d",
       "type": "item_check"
     },
     {
@@ -61,7 +61,7 @@ It also requires an §dLuV§r EBF to smelt! Perhaps dedicate a setup solely for 
       "item_id": "gtceu:trinium_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:trinium_task_1_copy_b56ee525",
+      "task_id": "phoenix_chronicles:trinium_task_1_copy_f094706c",
       "type": "item_check"
     }
   ],

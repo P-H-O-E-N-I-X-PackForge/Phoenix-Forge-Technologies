@@ -29,12 +29,6 @@ As you can see, there are upsides and downsides. It is a game of balance: ask yo
   "positionX": 497,
   "positionY": 233,
   "position_is_center": 1b,
-  "prerequisites": [
-    {
-      "id": "mv_components_2",
-      "required": 1b
-    }
-  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,

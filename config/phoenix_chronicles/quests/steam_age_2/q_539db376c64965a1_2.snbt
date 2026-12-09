@@ -63,7 +63,7 @@ Now you can begin making all those wonderful machines that require electricity. 
       "item_id": "gtceu:basic_electronic_circuit",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_539db376c64965a1_task_0_copy_8f95fda3",
+      "task_id": "phoenix_chronicles:q_539db376c64965a1_task_0_copy_e4b65bab",
       "type": "item_check"
     }
   ],

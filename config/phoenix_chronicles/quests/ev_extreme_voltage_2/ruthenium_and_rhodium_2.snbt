@@ -47,7 +47,7 @@ The §dSulfuric Acid§r will be perfectly recycled. You will also produce excess
       "item_id": "gtceu:inert_metal_mixture_dust",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ruthenium_and_rhodium_task_0_copy_84cb58a7",
+      "task_id": "phoenix_chronicles:ruthenium_and_rhodium_task_0_copy_2a590e92",
       "type": "item_check"
     },
     {
@@ -58,7 +58,7 @@ The §dSulfuric Acid§r will be perfectly recycled. You will also produce excess
       "item_id": "gtceu:ruthenium_dust",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ruthenium_and_rhodium_task_1_copy_83a48dcc",
+      "task_id": "phoenix_chronicles:ruthenium_and_rhodium_task_1_copy_afa7d9a0",
       "type": "item_check"
     },
     {
@@ -69,7 +69,7 @@ The §dSulfuric Acid§r will be perfectly recycled. You will also produce excess
       "item_id": "gtceu:rhodium_dust",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ruthenium_and_rhodium_task_2_copy_b9b0fda1",
+      "task_id": "phoenix_chronicles:ruthenium_and_rhodium_task_2_copy_bee35b0b",
       "type": "item_check"
     }
   ],

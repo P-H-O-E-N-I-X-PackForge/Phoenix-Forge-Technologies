@@ -41,7 +41,7 @@ Automating it may be a big hit to your resources, but you can safely batch craft
       "item_id": "gtceu:rocket_fuel_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:rocket_fuel_task_0_copy_9c586ffd",
+      "task_id": "phoenix_chronicles:rocket_fuel_task_0_copy_727877d8",
       "type": "item_check"
     }
   ],

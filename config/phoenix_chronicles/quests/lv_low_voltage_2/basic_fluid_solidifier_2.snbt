@@ -40,7 +40,7 @@ There will be more Fluids to solidify, so you may re-purpose your §3Fluid Solid
       "item_id": "gtceu:lv_fluid_solidifier",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:basic_fluid_solidifier_task_0_copy_1ed6d5f3",
+      "task_id": "phoenix_chronicles:basic_fluid_solidifier_task_0_copy_e4e16599",
       "type": "item_check"
     }
   ],

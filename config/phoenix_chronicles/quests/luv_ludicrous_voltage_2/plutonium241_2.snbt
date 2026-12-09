@@ -42,7 +42,7 @@ In the future, this material will require a §dNuclear Reactor§r to produce, bu
       "item_id": "gtceu:plutonium_241_dust",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:plutonium241_task_0_copy_cb9b9ca4",
+      "task_id": "phoenix_chronicles:plutonium241_task_0_copy_380bd434",
       "type": "item_check"
     }
   ],

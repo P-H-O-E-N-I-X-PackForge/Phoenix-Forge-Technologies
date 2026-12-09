@@ -40,7 +40,7 @@ In base GT: Modern, you would need to get superconductive coils which are unlock
       "item_id": "gtceu:active_transformer",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:active_transformer_task_0_copy_1e463959",
+      "task_id": "phoenix_chronicles:active_transformer_task_0_copy_0e9f8905",
       "type": "item_check"
     }
   ],

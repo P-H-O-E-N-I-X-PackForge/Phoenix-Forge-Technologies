@@ -39,7 +39,7 @@ Start producing glue right now and have it run passively for a while. You can us
       "item_id": "gtceu:glue_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:glued_task_0_copy_b104c299",
+      "task_id": "phoenix_chronicles:glued_task_0_copy_ef83b3b9",
       "type": "item_check"
     }
   ],

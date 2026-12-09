@@ -1,14 +1,20 @@
 {
   "chapter": "GENESIS",
-  "description": 'Claiming and Unclaiming Chunks:
+  "description": "You can claim and chunkload your chunks through **Phoenix Domains**.
 
-Open the Claim Manager: Click the §aMap Icon§r labeled "§aClaim Manager§r" in your inventory.
-Claim Chunks: §bLeft-click§r the chunks you want to claim (or drag-click for multiple).
-Unclaim Chunks: §cRight-click§r the chunks you want to unclaim (or drag-click for multiple).
-Force-Loading Chunks:
+### Claiming and Chunkloading Chunks:
 
-Access the Claim Manager: Click the §aMap Icon§r labeled "§aClaim Manager§r" in your inventory.
-Force-Load Chunks: Hold §dShift§r while §bLeft-clicking§r or §cRight-clicking§r the chunks you want to force-load.',
+Open the §bClaim Manager§r: Click the §6suite hud button§r top left of inventory with the map icon marked with a c in the corner. 
+
+[img:phoenix_domains:textures/gui/suite_bar_icon.png,64,64,0]
+
+Once you are here you can claim chunks by §b§lRight-Click§r, move around with middle click drag, and §l§6Shift-Right-Click§r to chunkload. To unclaim/unchunkload use §b§lLeft-Click§r and §l§6Shift-Left-Click§r respectively.
+
+Once a chunk is forceloaded it will keep acting as if you are nearby! 
+
+The amount of claims/chunkloads will increase as you progress and it depends on the {#7F00FF}Conflux Disipline§r chosen.
+
+",
   "icon_item": "minecraft:oak_door",
   "id": "ftbchunks",
   "parent": "none",

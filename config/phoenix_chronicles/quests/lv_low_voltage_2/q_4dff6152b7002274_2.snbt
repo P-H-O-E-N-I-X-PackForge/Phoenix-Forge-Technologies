@@ -32,7 +32,7 @@ You will need the multiblock version of this later for some more complicated rec
       "item_id": "gtceu:lv_sifter",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_4dff6152b7002274_task_0_copy_3f3a85a7",
+      "task_id": "phoenix_chronicles:q_4dff6152b7002274_task_0_copy_22a2797c",
       "type": "item_check"
     }
   ],

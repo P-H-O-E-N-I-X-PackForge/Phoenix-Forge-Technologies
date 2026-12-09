@@ -37,7 +37,7 @@ This unlocks the ability to convert one §6Ingot into one Plate§r, which is a b
       "item_id": "gtceu:lv_bender",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:basic_bender_task_0_copy_12d4a794",
+      "task_id": "phoenix_chronicles:basic_bender_task_0_copy_2ceeaea4",
       "type": "item_check"
     }
   ],

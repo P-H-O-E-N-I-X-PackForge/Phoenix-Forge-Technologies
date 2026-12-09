@@ -1,10 +1,20 @@
 {
   "chapter": "GENESIS",
-  "description": "EMI: Allows you to look through all the possible recipes for items/fluids. If you don't know something, this is the first thing to check.
+  "description": "There are quite a few useful quests to help teach you a lot of different tasks. 
 
-Quests: We try very hard to make quests interesting and tell you what needs done, so if you are confused about the methods of doing something, look through quests, there is (probably) a quest for it.
+Below is a table explaining where to find them and a little summary of how they help you.
 
-Multiblocks: Check out the Tips and Tricks quest page for more in-depth guides.",
+
+| Quest | Small Summary | Where to find them |
+|---|---|
+| EMI | This quest will help you learn how to use EMI, an incredibly helpful recipe viewer | [EMI Quest](quest:phoenix_chronicles:using_emi) |
+| Useful General Mods | Explaining where to find more info on commonly used general mods. | [General Mods Quest](quest:phoenix_chronicles:useful_mods) |
+| GT Multiblocks | Explaining how to interact with GT multiblocks. | [Multiblocks Quest](quest:phoenix_chronicles:multiblocking.) |
+
+
+
+
+",
   "icon_item": "minecraft:book",
   "id": "q_1bc893748cb03bef",
   "node_size_px": 53,

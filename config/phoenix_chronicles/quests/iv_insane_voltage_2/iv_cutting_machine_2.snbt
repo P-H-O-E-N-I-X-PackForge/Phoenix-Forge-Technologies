@@ -36,7 +36,7 @@ Upgrading this to its §2GCYM§r variant isn't a bad idea.",
       "item_id": "gtceu:iv_cutter",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:iv_cutting_machine_task_0_copy_c891d50c",
+      "task_id": "phoenix_chronicles:iv_cutting_machine_task_0_copy_528b5fac",
       "type": "item_check"
     },
     {
@@ -47,7 +47,7 @@ Upgrading this to its §2GCYM§r variant isn't a bad idea.",
       "item_id": "gtceu:large_cutter",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:iv_cutting_machine_task_1_copy_863c2cfb",
+      "task_id": "phoenix_chronicles:iv_cutting_machine_task_1_copy_cf7de258",
       "type": "item_check"
     }
   ],

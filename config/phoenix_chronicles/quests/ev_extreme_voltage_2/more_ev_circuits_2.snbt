@@ -41,7 +41,7 @@ Nice work, we suppose.",
       "item_id": "gtceu:nano_processor_assembly",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:more_ev_circuits_task_0_copy_96fd3fbd",
+      "task_id": "phoenix_chronicles:more_ev_circuits_task_0_copy_c515c40f",
       "type": "item_check"
     }
   ],

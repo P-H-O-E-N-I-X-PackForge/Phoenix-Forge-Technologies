@@ -57,7 +57,7 @@ Place the Drum above your Generator and right-click it with a §5Screwdriver§r 
       "item_id": "gtceu:lv_miner",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:digital_miner_task_0_copy_a12e421a",
+      "task_id": "phoenix_chronicles:digital_miner_task_0_copy_ec099712",
       "type": "item_check"
     }
   ],

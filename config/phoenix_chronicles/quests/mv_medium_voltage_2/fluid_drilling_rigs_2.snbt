@@ -73,7 +73,7 @@ A §3Basic Fluid Drilling Rig§r will last for 100,000 operations (with 1 second
       "item_id": "gtceu:mv_fluid_drilling_rig",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:fluid_drilling_rigs_task_0_copy_d30b76c6",
+      "task_id": "phoenix_chronicles:fluid_drilling_rigs_task_0_copy_107376c9",
       "type": "item_check"
     }
   ],

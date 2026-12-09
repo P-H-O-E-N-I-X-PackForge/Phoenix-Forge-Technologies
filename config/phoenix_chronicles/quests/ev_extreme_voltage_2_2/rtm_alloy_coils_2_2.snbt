@@ -1,0 +1,66 @@
+{
+  "chapter": "EV_EXTREME_VOLTAGE_2_2",
+  "description": "§aRTM Alloy Coils§r raise the Heat Capacity to a scorching §d4,500K§r.
+
+These will be required in §9IV§r, but as always, you should get them earlier for the §6Coil bonuses§r.
+
+§l§3Lore:§r§o These coils used to be Tungstensteel Coils. This however made most of the EV tier very easy to skip over and postpone to IV, so they were changed to the new RTM Alloy. GTNH was the first to make this change, and used TPV Alloy instead, made from Titanium, Platinum, and Vanadium.
+
+§o§7Which coil do you prefer?",
+  "icon_item": "gtceu:rtm_alloy_coil_block",
+  "id": "rtm_alloy_coils_2_2",
+  "parent": "none",
+  "positionX": 900,
+  "positionY": 450,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ev_assembler_2_2",
+      "required": 1b
+    },
+    {
+      "id": "extreme_mixing_2_2",
+      "required": 1b
+    },
+    {
+      "id": "nichrome_coils_2_2",
+      "required": 1b
+    },
+    {
+      "id": "ruthenium_and_rhodium_2_2",
+      "required": 1b
+    },
+    {
+      "id": "q_3856dbccaa6d2a58",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 2,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "What happened to my Tungstensteel!?",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 16,
+      "description": '"RTM Alloy Coil Block"',
+      "item_id": "gtceu:rtm_alloy_coil_block",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:rtm_alloy_coils_task_0_copy_ee64bfc7_copy_396b0730",
+      "type": "item_check"
+    }
+  ],
+  "title": "RTM Alloy Coils",
+  "visibility": "NORMAL"
+}

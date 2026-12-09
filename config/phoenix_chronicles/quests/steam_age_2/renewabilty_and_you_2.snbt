@@ -32,7 +32,7 @@ Check out the §b§lRenewability and You§r quest page for a more in-depth look 
     {
       "description": '"Renew"',
       "optional": 0b,
-      "task_id": "phoenix_chronicles:renewabilty_and_you_task_0_copy_f92040f8",
+      "task_id": "phoenix_chronicles:renewabilty_and_you_task_0_copy_58f2de13",
       "type": "checkmark"
     }
   ],

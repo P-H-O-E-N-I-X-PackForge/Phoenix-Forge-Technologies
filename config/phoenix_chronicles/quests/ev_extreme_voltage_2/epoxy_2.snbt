@@ -69,7 +69,7 @@ In general, closed loop setups are nice to prevent overproduction or overconsump
       "item_id": "gtceu:epoxy_plate",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:epoxy_task_0_copy_e778bdc5",
+      "task_id": "phoenix_chronicles:epoxy_task_0_copy_8296eb33",
       "type": "item_check"
     }
   ],

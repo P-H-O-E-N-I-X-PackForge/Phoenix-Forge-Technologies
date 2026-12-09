@@ -29,7 +29,7 @@ The choice is yours. Save more materials? Make Soldering Alloy. Spend less time 
       "item_id": "gtceu:soldering_alloy_dust",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:soldering_alloy_task_0_copy_22398d46",
+      "task_id": "phoenix_chronicles:soldering_alloy_task_0_copy_407590e1",
       "type": "item_check"
     }
   ],

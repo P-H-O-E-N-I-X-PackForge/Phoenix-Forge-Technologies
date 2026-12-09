@@ -34,7 +34,7 @@ Enable Item Voiding (in the controller GUI) if you don't want to build an Output
       "item_id": "gtceu:benzene_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:true_distillation_fuel_task_0_copy_7785cff7",
+      "task_id": "phoenix_chronicles:true_distillation_fuel_task_0_copy_af0d3922",
       "type": "item_check"
     },
     {
@@ -45,7 +45,7 @@ Enable Item Voiding (in the controller GUI) if you don't want to build an Output
       "item_id": "gtceu:butadiene_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:true_distillation_fuel_task_1_copy_f1c3a3d5",
+      "task_id": "phoenix_chronicles:true_distillation_fuel_task_1_copy_3960f9a5",
       "type": "item_check"
     },
     {
@@ -56,7 +56,7 @@ Enable Item Voiding (in the controller GUI) if you don't want to build an Output
       "item_id": "gtceu:ethylene_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:true_distillation_fuel_task_2_copy_f6004604",
+      "task_id": "phoenix_chronicles:true_distillation_fuel_task_2_copy_f1e98fea",
       "type": "item_check"
     },
     {
@@ -67,7 +67,7 @@ Enable Item Voiding (in the controller GUI) if you don't want to build an Output
       "item_id": "gtceu:methane_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:true_distillation_fuel_task_3_copy_0b16d275",
+      "task_id": "phoenix_chronicles:true_distillation_fuel_task_3_copy_989fa733",
       "type": "item_check"
     }
   ],

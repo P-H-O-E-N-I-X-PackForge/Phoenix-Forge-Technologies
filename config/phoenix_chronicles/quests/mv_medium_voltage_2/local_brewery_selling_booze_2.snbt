@@ -50,7 +50,7 @@ The Brewery is a very, very slow machine, but it requires almost no power to run
       "item_id": "gtceu:lv_brewery",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:local_brewery_selling_booze_task_0_copy_6e475d1a",
+      "task_id": "phoenix_chronicles:local_brewery_selling_booze_task_0_copy_ecc2713d",
       "type": "item_check"
     },
     {
@@ -61,7 +61,7 @@ The Brewery is a very, very slow machine, but it requires almost no power to run
       "item_id": "gtceu:lubricant_bucket",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:local_brewery_selling_booze_task_1_copy_d55af1bd",
+      "task_id": "phoenix_chronicles:local_brewery_selling_booze_task_1_copy_7eca85ae",
       "type": "item_check"
     }
   ],

@@ -41,7 +41,7 @@ These cannot be used in a §bDistillation Tower§r, but may be particularly usef
       "item_id": "gtceu:ev_input_hatch_4x",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:multiple_fluid_hatches_task_0_copy_2a9017f0",
+      "task_id": "phoenix_chronicles:multiple_fluid_hatches_task_0_copy_ed9daabf",
       "type": "item_check"
     }
   ],

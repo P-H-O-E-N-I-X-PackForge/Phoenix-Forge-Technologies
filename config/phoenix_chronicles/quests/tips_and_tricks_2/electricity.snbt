@@ -60,12 +60,6 @@ It is still possible to run §bMV§r Machines on §7LV§r lines, but only if the
   "positionX": 259,
   "positionY": 233,
   "position_is_center": 1b,
-  "prerequisites": [
-    {
-      "id": "electricity_generation_2",
-      "required": 1b
-    }
-  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,

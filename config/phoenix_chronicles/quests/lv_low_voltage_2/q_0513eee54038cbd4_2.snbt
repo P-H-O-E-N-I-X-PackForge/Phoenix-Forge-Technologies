@@ -45,7 +45,7 @@ By processing §fdirt§r, §fcobblestone§r, §fstone§r, §fgravel§r, §fsand�
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_0513eee54038cbd4_task_0_copy_35b14a8a",
+      "task_id": "phoenix_chronicles:q_0513eee54038cbd4_task_0_copy_ecf8de58",
       "type": "item_check"
     }
   ],

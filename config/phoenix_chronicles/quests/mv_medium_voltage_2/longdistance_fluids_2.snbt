@@ -40,7 +40,7 @@ These pipes have a reputation of being §4buggy§r to set up. If they don't seem
       "item_id": "gtceu:long_distance_fluid_pipeline_endpoint",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:longdistance_fluids_task_0_copy_6f24dee7",
+      "task_id": "phoenix_chronicles:longdistance_fluids_task_0_copy_aae0a280",
       "type": "item_check"
     },
     {
@@ -51,7 +51,7 @@ These pipes have a reputation of being §4buggy§r to set up. If they don't seem
       "item_id": "gtceu:long_distance_fluid_pipeline",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:longdistance_fluids_task_1_copy_ce9983ac",
+      "task_id": "phoenix_chronicles:longdistance_fluids_task_1_copy_84f82657",
       "type": "item_check"
     }
   ],

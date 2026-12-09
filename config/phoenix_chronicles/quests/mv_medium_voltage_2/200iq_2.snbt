@@ -44,7 +44,7 @@ What about the output of the §3Electrolyzer§r? You may want to route the Fluid
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:200iq_task_0_copy_1322b1a4",
+      "task_id": "phoenix_chronicles:200iq_task_0_copy_e277cc1d",
       "type": "item_check"
     }
   ],

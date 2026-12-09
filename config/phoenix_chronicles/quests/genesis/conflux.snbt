@@ -1,6 +1,65 @@
 {
   "chapter": "GENESIS",
-  "description": "",
+  "description": "§zConflux of Research§r (or §zConflux§r for short) is a unique system meant to show how a §aGT pack§r could be maybe a tad different.
+
+Basically, §zConflux§r is a reconstruction of §6gt research, worldgen, starting loop, and visuals§r. 
+There are three default choosable Disciplines.
+Each &3Discipline§r changes up 
+- §6Worldgen§r
+- §bResearch§r
+- §5QOL from mods§r.
+- &[uphill]Exploration§r Difficulty
+
+- Recipes
+
+Furthermore, there are quite a few unique endings depending on what your intial §3Disipline§r was and if you ever choose to abandon one!
+
+---
+
+
+With these being available there will be there §6§oslightly different ways§r to play and ways for us to be creative. 
+
+:::note §zConflux§r Information
+
+There is quite a lot of information to be taught about §zConflux§r so this quest will only serve as a basic *introduction*. 
+:::
+
+
+On the next page lies a *short explanation* of what each §3Discipline§r entails!
+
+:::warning Be Careful
+Do read carefully, previous §kfdgdfgfd§r regretted being so loose with their decision.
+:::
+
+
+---
+
+
+### §pPhoenix
+A §cvolcano§r world close to a gigantic dying §4red star§r bathed in it's light. 
+A world full of §clava§r and §cheat§r makes this one quite *§cdangerous§r* with less life abounding.
+Every recipe here is made considerably more §cdifficult§r along with traversing its terrain being a death trap. 
+
+Being here makes you think: Can I truly handle the §crebirth§r? Or will I burn and tarnish without ever §^shining§r.
+
+### §zVoid
+A space close to a §znebula§r and a {#270053}black hole§r. Life here is extremely prolonged due to the {#270070}black hole's§r time dilation. 
+A world full of lakes and §o§zweird gravitational§r anomalies as well as deep holes into it's surface.
+Recipe here are §b§olong but infinite§r, promoting patience and self reflection.
+
+Being here makes you think: Is someone §bwatching you§r, waiting to see if you meet it's &[plasma]desires§r?
+
+### §sSculk
+A living world with {#6F6369}mycelium§r painted in it's sky from it reaching towards the §3cosmos§r.
+A world full of §alife§r and §2§ocreeping things§r with many mushrooms and an alive but eerie vibe.
+Recipes here are exspensive but §oloop§r and §o§swind§r around themselves.
+
+Being here makes you think: Am I here merely because §sit §scalled for me§r? Was I ever my own self?
+
+:::note Secret §3Disciplines§r
+There are also 2 more secret §3Disciplines§r that can be chosen later in the pack to get a different ending.
+:::
+",
   "icon_texture": "phoenixconflux:textures/gui/suite_conflux.png",
   "id": "conflux",
   "node_size_px": 94,

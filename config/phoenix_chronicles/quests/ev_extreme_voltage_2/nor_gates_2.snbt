@@ -37,7 +37,7 @@ It is used for the §aData Orb§r (a key component for when you get into §3Rese
       "item_id": "gtceu:nor_memory_chip",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:nor_gates_task_0_copy_1ea90191",
+      "task_id": "phoenix_chronicles:nor_gates_task_0_copy_938d519d",
       "type": "item_check"
     }
   ],

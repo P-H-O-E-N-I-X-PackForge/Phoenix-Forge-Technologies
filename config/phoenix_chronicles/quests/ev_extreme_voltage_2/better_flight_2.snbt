@@ -52,7 +52,7 @@ Note that this stores §oa lot§r of energy, and uses it fairly fast. You may wa
       "item_id": "gtceu:nano_fiber_chestplate",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:better_flight_task_0_copy_426b61bd",
+      "task_id": "phoenix_chronicles:better_flight_task_0_copy_ee74b9ae",
       "type": "item_check"
     }
   ],

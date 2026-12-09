@@ -40,7 +40,7 @@ Side note - we can guarantee you have a sample of this with you right now! It\'s
       "item_id": "gtceu:hydrochloric_acid_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:hydrochloric_acid_task_0_copy_d39457cb",
+      "task_id": "phoenix_chronicles:hydrochloric_acid_task_0_copy_40ac4db3",
       "type": "item_check"
     }
   ],

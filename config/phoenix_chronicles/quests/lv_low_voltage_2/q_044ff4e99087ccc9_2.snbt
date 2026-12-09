@@ -32,7 +32,7 @@ Program 2: Accepts §1water§r or §bdistilled water§r, processing at a slower 
       "item_id": "gtceu:lv_ore_washer",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_044ff4e99087ccc9_task_0_copy_939c1938",
+      "task_id": "phoenix_chronicles:q_044ff4e99087ccc9_task_0_copy_e3b9b5da",
       "type": "item_check"
     }
   ],

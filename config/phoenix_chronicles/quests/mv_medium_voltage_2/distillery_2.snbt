@@ -73,7 +73,7 @@ You'll probably want many of them at as low-tier as possible to avoid the energy
     {
       "description": '"Distill"',
       "optional": 0b,
-      "task_id": "phoenix_chronicles:distillery_task_0_copy_a2320e88",
+      "task_id": "phoenix_chronicles:distillery_task_0_copy_6a2f4fb1",
       "type": "checkmark"
     }
   ],

@@ -15,10 +15,6 @@ While these ambered mobs cannot be used until §9LUV§r tier in the Melliferous 
     {
       "id": "q_12226c8c236371ce",
       "required": 1b
-    },
-    {
-      "id": "q_1ac7c1c845550c9c",
-      "required": 1b
     }
   ],
   "repeat_cooldown_hours": 24,

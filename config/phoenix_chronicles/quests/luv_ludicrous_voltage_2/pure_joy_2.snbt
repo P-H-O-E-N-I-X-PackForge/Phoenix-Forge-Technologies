@@ -66,7 +66,7 @@ You will notice that §9Samarium§r is required for §aLuV+ Motors§r. Samarium 
       "item_id": "gtceu:luv_electric_motor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:pure_joy_task_0_copy_337db1a3",
+      "task_id": "phoenix_chronicles:pure_joy_task_0_copy_8b286af5",
       "type": "item_check"
     },
     {
@@ -77,7 +77,7 @@ You will notice that §9Samarium§r is required for §aLuV+ Motors§r. Samarium 
       "item_id": "gtceu:luv_electric_piston",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:pure_joy_task_1_copy_7e4b9cf2",
+      "task_id": "phoenix_chronicles:pure_joy_task_1_copy_f9ef82a0",
       "type": "item_check"
     },
     {
@@ -88,7 +88,7 @@ You will notice that §9Samarium§r is required for §aLuV+ Motors§r. Samarium 
       "item_id": "gtceu:luv_electric_pump",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:pure_joy_task_2_copy_31e76006",
+      "task_id": "phoenix_chronicles:pure_joy_task_2_copy_45504a95",
       "type": "item_check"
     },
     {
@@ -99,7 +99,7 @@ You will notice that §9Samarium§r is required for §aLuV+ Motors§r. Samarium 
       "item_id": "gtceu:luv_conveyor_module",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:pure_joy_task_3_copy_f6a0dcbb",
+      "task_id": "phoenix_chronicles:pure_joy_task_3_copy_7330c124",
       "type": "item_check"
     },
     {
@@ -110,7 +110,7 @@ You will notice that §9Samarium§r is required for §aLuV+ Motors§r. Samarium 
       "item_id": "gtceu:luv_robot_arm",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:pure_joy_task_4_copy_94920390",
+      "task_id": "phoenix_chronicles:pure_joy_task_4_copy_58977b65",
       "type": "item_check"
     },
     {
@@ -121,7 +121,7 @@ You will notice that §9Samarium§r is required for §aLuV+ Motors§r. Samarium 
       "item_id": "gtceu:luv_emitter",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:pure_joy_task_5_copy_eadfc950",
+      "task_id": "phoenix_chronicles:pure_joy_task_5_copy_28392d8b",
       "type": "item_check"
     },
     {
@@ -132,7 +132,7 @@ You will notice that §9Samarium§r is required for §aLuV+ Motors§r. Samarium 
       "item_id": "gtceu:luv_sensor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:pure_joy_task_6_copy_37c5ef65",
+      "task_id": "phoenix_chronicles:pure_joy_task_6_copy_a6c52d0d",
       "type": "item_check"
     }
   ],

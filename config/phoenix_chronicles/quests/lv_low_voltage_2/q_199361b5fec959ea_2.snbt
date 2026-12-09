@@ -49,7 +49,7 @@ Each time you upgrade to a new tier of §3Circuit Assembler§r, you will be able
       "item_id": "gtceu:lv_circuit_assembler",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_199361b5fec959ea_task_0_copy_23dcc572",
+      "task_id": "phoenix_chronicles:q_199361b5fec959ea_task_0_copy_e959eb77",
       "type": "item_check"
     }
   ],

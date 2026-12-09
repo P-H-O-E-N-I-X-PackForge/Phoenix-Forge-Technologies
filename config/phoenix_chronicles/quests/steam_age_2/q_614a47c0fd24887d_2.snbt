@@ -40,7 +40,7 @@ Use a piston/observer to break cane early (collect with vacuum chest), then upgr
       "item_id": "utilitarian:snad",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_614a47c0fd24887d_task_0_copy_74659852",
+      "task_id": "phoenix_chronicles:q_614a47c0fd24887d_task_0_copy_c6295116",
       "type": "item_check"
     }
   ],

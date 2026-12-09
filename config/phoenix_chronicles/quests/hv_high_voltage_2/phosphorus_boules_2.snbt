@@ -47,7 +47,7 @@ Phosphorus-doped Silicon Boules typically yield §68 times§r more wafers than t
       "item_id": "gtceu:phosphorus_boule",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:phosphorus_boules_task_0_copy_251542b7",
+      "task_id": "phoenix_chronicles:phosphorus_boules_task_0_copy_0b88f807",
       "type": "item_check"
     },
     {
@@ -58,7 +58,7 @@ Phosphorus-doped Silicon Boules typically yield §68 times§r more wafers than t
       "item_id": "gtceu:hv_laser_engraver",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:phosphorus_boules_task_1_copy_c8b21671",
+      "task_id": "phoenix_chronicles:phosphorus_boules_task_1_copy_1bfdb65c",
       "type": "item_check"
     }
   ],

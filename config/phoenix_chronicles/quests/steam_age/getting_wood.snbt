@@ -4,7 +4,18 @@
 
 Wood is pretty much used for everything! No one likes §cmanual labor§r, but its your only choice till the §agreenhouse at mv§r.
 
-§a§lDon't forget to replant of course, you know the drill§r§r. Grab a stack, or 2, or 5, or maybe a whole chest full of wood?",
+§a§lDon't forget to replant of course, you know the drill§r§r. Grab a stack, or 2, or 5, or maybe a whole chest full of wood?
+
+Most wood you see around you can be used for *pretty much anythin*g. 
+{#895129}Rubber wood{reset} is, however, a bit different as it gives you quite a few good side resources.
+
+:::tip Wood
+{#895129}
+Rubber trees{reset} can be a bit hard to find (that's why this quest gives you a sapling).
+You can buy more saplings from the store. Including ones from different disciplines. 
+:::
+
+",
   "icon_item": "minecraft:dark_oak_log",
   "id": "getting_wood",
   "parent": "none",

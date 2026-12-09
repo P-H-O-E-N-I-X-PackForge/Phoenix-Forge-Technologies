@@ -44,7 +44,7 @@ Once caged, transform them to begin the §dBee Line§r proper! Remember to check
       "item_id": "phoenixcore:apis_progenitor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_0_copy_7485dcea",
+      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_0_copy_48491150",
       "type": "item_check"
     },
     {
@@ -55,7 +55,7 @@ Once caged, transform them to begin the §dBee Line§r proper! Remember to check
       "item_id": "gtceu:tungsten_steel_frame",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_1_copy_22760a26",
+      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_1_copy_89e14c73",
       "type": "item_check"
     },
     {
@@ -66,7 +66,7 @@ Once caged, transform them to begin the §dBee Line§r proper! Remember to check
       "item_id": "gtceu:treated_wood_frame",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_2_copy_1eb3e6ee",
+      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_2_copy_9bc949f0",
       "type": "item_check"
     },
     {
@@ -77,7 +77,7 @@ Once caged, transform them to begin the §dBee Line§r proper! Remember to check
       "item_id": "gtceu:tempered_glass",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_3_copy_d9d96999",
+      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_3_copy_0b1dba08",
       "type": "item_check"
     },
     {
@@ -88,7 +88,7 @@ Once caged, transform them to begin the §dBee Line§r proper! Remember to check
       "item_id": "gtceu:robust_machine_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_4_copy_3337b2d0",
+      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_4_copy_b6be5f24",
       "type": "item_check"
     },
     {
@@ -99,7 +99,7 @@ Once caged, transform them to begin the §dBee Line§r proper! Remember to check
       "item_id": "minecraft:dirt",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_5_copy_5d2b4d31",
+      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_5_copy_0f4e0b16",
       "type": "item_check"
     },
     {
@@ -110,7 +110,7 @@ Once caged, transform them to begin the §dBee Line§r proper! Remember to check
       "item_id": "minecraft:poppy",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_6_copy_9d758535",
+      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_6_copy_5147f924",
       "type": "item_check"
     }
   ],

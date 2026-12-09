@@ -48,7 +48,7 @@ You can also use §bEnderIO fluid conduits§r to pull liquids without the fluid 
       "item_id": "gtceu:steel_small_fluid_pipe",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:pipes_task_0_copy_2bf311af",
+      "task_id": "phoenix_chronicles:pipes_task_0_copy_40523d3d",
       "type": "item_check"
     }
   ],

@@ -46,7 +46,7 @@ Platinum is needed in small amounts for §dSMD Diodes§r, and for a plethora of 
       "item_id": "gtceu:platinum_dust",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:platinum_task_0_copy_8a045411",
+      "task_id": "phoenix_chronicles:platinum_task_0_copy_0a1c22ed",
       "type": "item_check"
     },
     {
@@ -57,7 +57,7 @@ Platinum is needed in small amounts for §dSMD Diodes§r, and for a plethora of 
       "item_id": "gtceu:platinum_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:platinum_task_1_copy_7aaa4a2b",
+      "task_id": "phoenix_chronicles:platinum_task_1_copy_79b05695",
       "type": "item_check"
     }
   ],

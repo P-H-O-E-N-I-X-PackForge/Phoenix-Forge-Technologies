@@ -28,7 +28,7 @@ Crafting them is §fstraightforward§r: simply §3can§r an §7empty fuel rod§r
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_06f2deb21e1a7084_task_0_copy_126ec0a5",
+      "task_id": "phoenix_chronicles:q_06f2deb21e1a7084_task_0_copy_7893bac2",
       "type": "item_check"
     }
   ],

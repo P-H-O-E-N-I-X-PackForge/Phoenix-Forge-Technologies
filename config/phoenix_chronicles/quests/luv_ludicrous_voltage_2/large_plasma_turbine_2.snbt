@@ -39,7 +39,7 @@ If you're the type to question how realistic Plasma Turbines are... look up Magn
       "item_id": "gtceu:plasma_large_turbine",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:large_plasma_turbine_task_0_copy_10a3175c",
+      "task_id": "phoenix_chronicles:large_plasma_turbine_task_0_copy_2e31269c",
       "type": "item_check"
     }
   ],

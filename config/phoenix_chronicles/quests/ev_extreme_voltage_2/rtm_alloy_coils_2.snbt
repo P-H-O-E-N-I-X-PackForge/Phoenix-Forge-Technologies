@@ -31,7 +31,7 @@ These will be required in §9IV§r, but as always, you should get them earlier f
       "required": 1b
     },
     {
-      "id": "q_3856dbccaa6d2a58_2",
+      "id": "q_3856dbccaa6d2a58",
       "required": 1b
     }
   ],
@@ -57,7 +57,7 @@ These will be required in §9IV§r, but as always, you should get them earlier f
       "item_id": "gtceu:rtm_alloy_coil_block",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:rtm_alloy_coils_task_0_copy_c713c365",
+      "task_id": "phoenix_chronicles:rtm_alloy_coils_task_0_copy_ee64bfc7",
       "type": "item_check"
     }
   ],

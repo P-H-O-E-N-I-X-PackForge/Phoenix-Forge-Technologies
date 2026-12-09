@@ -1,0 +1,48 @@
+{
+  "chapter": "EV_EXTREME_VOLTAGE_2_2",
+  "description": "The §3Cracker§r is a multiblock built with the sole purpose of cracking fluids. It comes with all the recipes of §3Chemical Reactor§r Cracking, but it is §6lossless§r.
+
+This is a great way to save a lot of Fuel in the long term!
+
+Higher Coil tiers provide a small energy discount - up to 70% with the best Coils available.",
+  "icon_item": "gtceu:cracker",
+  "id": "multiblock_cracking_2_2",
+  "parent": "none",
+  "positionX": 180,
+  "positionY": 1080,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "distillation_tower_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 3,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "You Crack Me Up",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Cracker"',
+      "item_id": "gtceu:cracker",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:multiblock_cracking_task_0_copy_ef76d7f8_copy_ff0e8d09",
+      "type": "item_check"
+    }
+  ],
+  "title": "Multiblock Cracking",
+  "visibility": "NORMAL"
+}

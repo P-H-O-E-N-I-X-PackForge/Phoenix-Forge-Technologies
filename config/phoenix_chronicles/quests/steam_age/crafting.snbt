@@ -4,9 +4,9 @@
 
 It is also pretty §6cheap to obtain§r, by sawing a normal crafting table. Moreover, it has a slab version too!
 
-The crafting upgrade goes in your §abackpack§r, to allow you to use the items in it to craft everything you can in a normal crafting table.
+There is also the crafting upgrade for your §aGregPack§r, which allows you to craft as if you had a crafting table in your §6backpack§r!
 
-However, using this upgrade instead of just putting your backpack next to a crafting station is §4not advised§r. The slot is better used for other upgrades.",
+You can also put your §6backpack§r next to your crafting station and it will behave like a chest!",
   "icon_item": "craftingstation:crafting_station",
   "id": "crafting",
   "parent": "none",

@@ -29,7 +29,7 @@ The §3HPCA Advanced Computation Component§r produces §a4x§r the computation 
       "item_id": "gtceu:hpca_advanced_computation_component",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:advanced_hpca_components_task_0_copy_81da8b0e",
+      "task_id": "phoenix_chronicles:advanced_hpca_components_task_0_copy_6a6aeb9f",
       "type": "item_check"
     }
   ],

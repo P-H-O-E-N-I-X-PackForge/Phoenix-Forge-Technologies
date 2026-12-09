@@ -41,7 +41,7 @@ The recipe chains are starting to get pretty long, so we recommend processing la
       "item_id": "gtceu:plastic_circuit_board",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:plastic_boards_task_0_copy_30340b15",
+      "task_id": "phoenix_chronicles:plastic_boards_task_0_copy_dd9477a2",
       "type": "item_check"
     },
     {
@@ -52,7 +52,7 @@ The recipe chains are starting to get pretty long, so we recommend processing la
       "item_id": "gtceu:plastic_printed_circuit_board",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:plastic_boards_task_1_copy_3032dc08",
+      "task_id": "phoenix_chronicles:plastic_boards_task_1_copy_d1d533c4",
       "type": "item_check"
     }
   ],

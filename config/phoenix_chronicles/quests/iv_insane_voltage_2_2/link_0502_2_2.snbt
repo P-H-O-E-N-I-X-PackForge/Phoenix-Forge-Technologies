@@ -1,0 +1,22 @@
+{
+  "chapter": "IV_INSANE_VOLTAGE_2_2",
+  "description": "",
+  "id": "link_0502_2_2",
+  "link_target": "phoenix_chronicles:voidium_touched_tungstensteel_2_2",
+  "parent": "none",
+  "positionX": 378,
+  "positionY": 617,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "extreme_mixing_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "STAR",
+  "title": "",
+  "visibility": "NORMAL"
+}

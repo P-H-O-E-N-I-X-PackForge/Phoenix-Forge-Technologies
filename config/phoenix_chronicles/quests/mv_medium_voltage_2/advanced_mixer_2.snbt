@@ -41,7 +41,7 @@ The dusts created in an §3MV Mixer§r have great utility.",
       "item_id": "gtceu:mv_mixer",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:advanced_mixer_task_0_copy_5ee0045b",
+      "task_id": "phoenix_chronicles:advanced_mixer_task_0_copy_776c3bd1",
       "type": "item_check"
     }
   ],

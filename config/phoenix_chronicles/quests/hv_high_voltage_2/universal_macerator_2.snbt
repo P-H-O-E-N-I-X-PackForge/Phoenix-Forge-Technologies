@@ -48,7 +48,7 @@ Despite the signicant improvements this machine provides, it still isn't complet
       "item_id": "gtceu:hv_macerator",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:universal_macerator_task_0_copy_8861837a",
+      "task_id": "phoenix_chronicles:universal_macerator_task_0_copy_75620ad1",
       "type": "item_check"
     }
   ],

@@ -57,7 +57,7 @@ This isn't the most efficient cost-to-production ratio, but the option is there 
       "item_id": "gtceu:phenol_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:true_distillation_organic_task_0_copy_d26382e6",
+      "task_id": "phoenix_chronicles:true_distillation_organic_task_0_copy_1ebf9eab",
       "type": "item_check"
     },
     {
@@ -68,7 +68,7 @@ This isn't the most efficient cost-to-production ratio, but the option is there 
       "item_id": "gtceu:benzene_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:true_distillation_organic_task_1_copy_9f1cbdf6",
+      "task_id": "phoenix_chronicles:true_distillation_organic_task_1_copy_50b0471b",
       "type": "item_check"
     },
     {
@@ -79,7 +79,7 @@ This isn't the most efficient cost-to-production ratio, but the option is there 
       "item_id": "gtceu:toluene_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:true_distillation_organic_task_2_copy_2fa3e031",
+      "task_id": "phoenix_chronicles:true_distillation_organic_task_2_copy_dd4f8e1e",
       "type": "item_check"
     },
     {
@@ -90,7 +90,7 @@ This isn't the most efficient cost-to-production ratio, but the option is there 
       "item_id": "gtceu:dimethylbenzene_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:true_distillation_organic_task_3_copy_646c529a",
+      "task_id": "phoenix_chronicles:true_distillation_organic_task_3_copy_e62669da",
       "type": "item_check"
     },
     {
@@ -101,7 +101,7 @@ This isn't the most efficient cost-to-production ratio, but the option is there 
       "item_id": "gtceu:acetic_acid_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:true_distillation_organic_task_4_copy_e4bb4899",
+      "task_id": "phoenix_chronicles:true_distillation_organic_task_4_copy_69aca95d",
       "type": "item_check"
     },
     {
@@ -112,7 +112,7 @@ This isn't the most efficient cost-to-production ratio, but the option is there 
       "item_id": "gtceu:methanol_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:true_distillation_organic_task_5_copy_b2868ff5",
+      "task_id": "phoenix_chronicles:true_distillation_organic_task_5_copy_84bd0c08",
       "type": "item_check"
     },
     {
@@ -123,7 +123,7 @@ This isn't the most efficient cost-to-production ratio, but the option is there 
       "item_id": "gtceu:acetone_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:true_distillation_organic_task_6_copy_5c739441",
+      "task_id": "phoenix_chronicles:true_distillation_organic_task_6_copy_0f6867eb",
       "type": "item_check"
     }
   ],

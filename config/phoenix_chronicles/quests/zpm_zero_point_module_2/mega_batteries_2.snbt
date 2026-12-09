@@ -36,7 +36,7 @@
       "item_id": "gtceu:energy_module",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:mega_batteries_task_0_copy_7437a4e5",
+      "task_id": "phoenix_chronicles:mega_batteries_task_0_copy_61e32128",
       "type": "item_check"
     },
     {
@@ -47,7 +47,7 @@
       "item_id": "gtceu:zpm_lapotronic_battery",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:mega_batteries_task_1_copy_48710d9b",
+      "task_id": "phoenix_chronicles:mega_batteries_task_1_copy_6c590cb3",
       "type": "item_check"
     }
   ],

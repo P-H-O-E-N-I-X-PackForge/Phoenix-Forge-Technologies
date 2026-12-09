@@ -1,0 +1,85 @@
+{
+  "chapter": "HV_HIGH_VOLTAGE_2_2",
+  "description": "The §3Cleanroom§r is a hollow multiblock free of contaminants. Going forward, most new §acircuit-related recipes§r, as well as some unique blocks like §3Fusion Casings§r, will need to be run in machines inside a Cleanroom.
+
+Creating it will put your §aPolyethylene§r automation to the test for all the §dPlascrete§r and/or §dCleanroom Glass§r you will make.
+
+We'll start you off with a 5x5x5 Cleanroom, but you should upgrade its size when you start feeling cramped.
+
+§6This quest unlocks a new tutorial on the Cleanroom in the §lTips and Tricks§r§6 tab - check it out to learn more!§r
+
+---
+
+
+§l§3Lore:§r§o The Cleanroom comes from GregTech 5, but as is often the case, the GT5 implementation is much more punishing. The recipes would run without regard to cleanliness, but had a % chance of completion equal to the cleanliness of the Cleanroom. This caused a lot of accidental voiding.
+
+§oFurthermore, if the Cleanroom had a maintenance issue, the cleanliness would cap out at 90%, which means 10% of items would be voided.
+
+§oThe GTCEu Cleanroom will §6never void§f recipe outputs.",
+  "icon_item": "gtceu:cleanroom",
+  "id": "the_cleanroom_2_2",
+  "parent": "none",
+  "positionX": 810,
+  "positionY": 552,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "polyethylene_2_2",
+      "required": 1b
+    },
+    {
+      "id": "advanced_circuit_assembler_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 4,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "STAR",
+  "subtitle": "They put me in a room... a clean room",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Cleanroom"',
+      "item_id": "gtceu:cleanroom",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:the_cleanroom_task_0_copy_7c2e1ec2_copy_2a2ff81a",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 8,
+      "description": '"Filter Casing"',
+      "item_id": "gtceu:filter_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:the_cleanroom_task_1_copy_bf938f1f_copy_e53931ed",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 50,
+      "description": '"Plascrete or Cleanroom Glass"',
+      "item_id": "gtceu:cleanroom_glass",
+      "optional": 1b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:the_cleanroom_task_2_copy_09f2e143_copy_eef8f4e3",
+      "type": "item_check"
+    }
+  ],
+  "title": "The Cleanroom",
+  "visibility": "NORMAL"
+}

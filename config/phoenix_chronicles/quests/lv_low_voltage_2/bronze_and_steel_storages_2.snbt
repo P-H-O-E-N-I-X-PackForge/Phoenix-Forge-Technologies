@@ -34,7 +34,7 @@ While the backpack §cmight not§r be your main storage, it is still nice to hav
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:bronze_and_steel_storages_task_0_copy_4a0dcdbc",
+      "task_id": "phoenix_chronicles:bronze_and_steel_storages_task_0_copy_6fcd43af",
       "type": "item_check"
     },
     {
@@ -48,7 +48,7 @@ While the backpack §cmight not§r be your main storage, it is still nice to hav
       },
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:bronze_and_steel_storages_task_1_copy_df52653b",
+      "task_id": "phoenix_chronicles:bronze_and_steel_storages_task_1_copy_48aa0f67",
       "type": "item_check"
     }
   ],

@@ -47,7 +47,7 @@ Doing so will require §9PBI§r... and Alloys that require §aHSS-G Coils§r in 
       "item_id": "gtceu:quantum_processor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:best_ev_circuits_task_0_copy_c35b21fb",
+      "task_id": "phoenix_chronicles:best_ev_circuits_task_0_copy_7888d66e",
       "type": "item_check"
     }
   ],

@@ -34,7 +34,7 @@ Your first §6moderator§r is the graphite moderator. With a §aEU Boost§r of �
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:moderators_and_coolers_task_0_copy_4a4e65c9",
+      "task_id": "phoenix_chronicles:moderators_and_coolers_task_0_copy_9fba4351",
       "type": "item_check"
     },
     {
@@ -45,7 +45,7 @@ Your first §6moderator§r is the graphite moderator. With a §aEU Boost§r of �
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:moderators_and_coolers_task_1_copy_94ec927d",
+      "task_id": "phoenix_chronicles:moderators_and_coolers_task_1_copy_be9bb181",
       "type": "item_check"
     }
   ],

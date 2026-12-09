@@ -1,6 +1,44 @@
 {
   "chapter": "GENESIS",
-  "description": "",
+  "description": "§b§lEMI§r is the list of all items and recipes in your inventory. Do note that §b§lEMI§r and §b§lJEI§r are used interchangeably, but are different.
+
+To see it in action, right-click or left-click (§6§l§nU§r and §6§l§nR§r also work) on an item/fluid on the right-hand side of your inventory. This will open up a recipe viewer page for you to look at and see what you need to prepare for.
+
+You can pin items, fluids, or recipes to your favorites section by pressing §6§l§nA§r on the icon on the right side, or the §9[+]§r icon in the recipe viewer!
+
+
+---
+
+
+§b§lReading GregTech Recipes§r
+You might have noticed that §bGT§r recipes and normal recipes differ in a few key ways.
+§bGT§r helpfully tells you (in order from top to bottom) the:
+- §eRecipe duration§r
+- §eTotal EU§r
+- §eUsage per tick§r
+
+It also tells you the §6base voltage§r of the recipe in the bottom right of the recipe. If you hover over it, it will tell you some info on changing the voltage. This can help you look through how times change depending on your voltage (word of advice: when you get to §5HV§r, the §6Large Chemical Reactor§r has §a§lperfect OC§r, so §6§lShift + Right-Click§r when you increase it).
+
+
+---
+
+
+§b§lEMI Autocrafting§r
+§7§oThe info below was written by another pack. I have personally never used EMI autocrafting, but I hope the below info helps you regardless.§r
+
+When looking at a recipe in EMI, you've likely noticed 3 buttons that appear on each recipe, being §c[❤]§r, §a[┴]§r, and §9[+]§r.
+
+Let's start with §9[+]§r, as it's the simplest: right-click a crafting table, look up the recipe you need and press the §9[+]§r button: if you have all required items for the recipe, this will put them all into the crafting table for you.
+
+§c[❤]§r and §a[┴]§r are used in tandem to create §arecipe trees§r. Pressing §a[┴]§r will pull up a §arecipe tree§r for that given item. Pressing §c[❤]§r on a recipe will mark it as the §cdefault recipe§r for that item, and will show that recipe (and the items used to craft it) in §arecipe trees§r. You can then add §cdefault recipes§r for the items used to craft that recipe, repeat ad nauseam. Note that you can click on an item in the §arecipe tree§r and its recipes will be pulled up.
+
+---
+
+In the §arecipe tree§r GUI, you can change the batch size by scrolling on the number to the right of the final result. Finally, and most importantly, you can press the §6Magnifying Glass§r to switch to §6Crafting Tree Mode§r, this will §edisplay the items that you need for every step to craft the number of items that you specified§r in your sidebar, and will dynamically update as you craft items. 
+
+You can click on these §6Synthetic Favorites§r with your Craft to Inventory bind (unbound by default) to §eautomatically craft and then push items back into your inventory§r when using a crafting table, or push the exact number of items needed if using a different inventory.§r
+
+Also note that EMI will mark chosen recipes persistent, meaning that as you save more and more recipes, EMI will remember them all, and will automatically use them when you pull up a §arecipe tree§r for any given item. Also, you can change the §cdefault recipe§r for an item, and EMI will automatically update the §arecipe tree§r as well. You can also click the §a[┴]§r button found in the bottom left of your inventory screen and it will pull up the §arecipe tree§r GUI as well.",
   "icon_item": "minecraft:knowledge_book",
   "id": "using_emi",
   "node_size_px": 41,

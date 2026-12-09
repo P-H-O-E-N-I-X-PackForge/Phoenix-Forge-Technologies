@@ -39,7 +39,7 @@ You most likely know by now that Arc Furnaces can recycle machines, so use them 
       "item_id": "gtceu:ev_arc_furnace",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:getting_rid_of_those_old_machines_task_0_copy_68b3026e",
+      "task_id": "phoenix_chronicles:getting_rid_of_those_old_machines_task_0_copy_42fb87cb",
       "type": "item_check"
     }
   ],

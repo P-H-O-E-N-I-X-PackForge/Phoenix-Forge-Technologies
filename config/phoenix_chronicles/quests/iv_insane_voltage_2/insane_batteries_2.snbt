@@ -49,7 +49,7 @@ Such a boost in power does not come cheap. Each §dLapotronic Energy Orb§r is w
       "item_id": "gtceu:lapotronic_energy_orb",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:insane_batteries_task_0_copy_8d7abe3b",
+      "task_id": "phoenix_chronicles:insane_batteries_task_0_copy_6a75c57c",
       "type": "item_check"
     },
     {
@@ -60,7 +60,7 @@ Such a boost in power does not come cheap. Each §dLapotronic Energy Orb§r is w
       "item_id": "gtceu:iv_lapotronic_battery",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:insane_batteries_task_1_copy_7f66b78d",
+      "task_id": "phoenix_chronicles:insane_batteries_task_1_copy_0b0c29b6",
       "type": "item_check"
     }
   ],

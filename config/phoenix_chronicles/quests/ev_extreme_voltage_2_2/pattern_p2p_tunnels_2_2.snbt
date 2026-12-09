@@ -1,0 +1,41 @@
+{
+  "chapter": "EV_EXTREME_VOLTAGE_2_2",
+  "description": "The §aPattern P2P Tunnel§r is an upgraded version of §9Item/Fluid P2P Tunnels§r.
+
+The input side is placed on an Pattern Provider containing patterns. It can have multiple outputs, which should connect to inventories.
+
+When multiple crafts of a single pattern are requested, the P2P Tunnel will evenly distribute the crafts between all of the connected outputs.
+
+The Pattern P2P Tunnel also respects §eBlocking Mode§r, which is set in the interface containing the patterns.",
+  "id": "pattern_p2p_tunnels_2_2",
+  "parent": "none",
+  "positionX": 854,
+  "positionY": 604,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "p2p_tunnels_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Pattern 2 Pattern",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"pattern p2p tunnel"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:pattern_p2p_tunnels_task_0_copy_19d6f244_copy_081e360d",
+      "type": "item_check"
+    }
+  ],
+  "title": "Pattern P2P Tunnels",
+  "visibility": "NORMAL"
+}

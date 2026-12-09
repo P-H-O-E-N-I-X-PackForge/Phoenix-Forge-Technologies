@@ -52,7 +52,7 @@ The §ccatch§r with the Steam seperator however, is that steam multiblocks can 
       "item_id": "gtceu:lv_centrifuge",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:basic_centrifuge_task_0_copy_e8a3e371",
+      "task_id": "phoenix_chronicles:basic_centrifuge_task_0_copy_3e76ef8f",
       "type": "item_check"
     }
   ],

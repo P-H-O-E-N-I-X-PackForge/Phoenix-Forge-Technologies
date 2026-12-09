@@ -39,7 +39,7 @@ Boosting the §eElectric Blast Furnace§r smelting of this dust will require §e
       "item_id": "phoenixcore:void_touched_tungsten_steel_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:voidium_touched_tungstensteel_task_0_copy_42236928",
+      "task_id": "phoenix_chronicles:voidium_touched_tungstensteel_task_0_copy_18576e77",
       "type": "item_check"
     },
     {
@@ -50,7 +50,7 @@ Boosting the §eElectric Blast Furnace§r smelting of this dust will require §e
       "item_id": "phoenixcore:void_touched_tungsten_steel_dust",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:voidium_touched_tungstensteel_task_1_copy_8701dd27",
+      "task_id": "phoenix_chronicles:voidium_touched_tungstensteel_task_1_copy_d89fb765",
       "type": "item_check"
     }
   ],

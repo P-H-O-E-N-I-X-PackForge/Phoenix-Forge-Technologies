@@ -37,7 +37,7 @@ These coils aren't needed for much, but they'll provide another perfect overcloc
       "item_id": "gtceu:tritanium_coil_block",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:tritanium_coils_task_0_copy_0d8301c1",
+      "task_id": "phoenix_chronicles:tritanium_coils_task_0_copy_5372e829",
       "type": "item_check"
     }
   ],

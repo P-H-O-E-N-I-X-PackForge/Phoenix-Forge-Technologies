@@ -38,7 +38,7 @@ WARNING:§r Plasmas in incompatible pipes will cause §cvoiding§r, §cpipe burn
     {
       "description": '"Complete Checkmark"',
       "optional": 0b,
-      "task_id": "phoenix_chronicles:fluid_of_the_stars_task_0_copy_fa424744",
+      "task_id": "phoenix_chronicles:fluid_of_the_stars_task_0_copy_15d14c8a",
       "type": "checkmark"
     }
   ],

@@ -40,7 +40,7 @@ The way you should obtain §aEthylene§r was described in the previous Quest, de
       "item_id": "gtceu:ethylene_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ethylene_task_0_copy_90b01c2f",
+      "task_id": "phoenix_chronicles:ethylene_task_0_copy_c841897a",
       "type": "item_check"
     }
   ],

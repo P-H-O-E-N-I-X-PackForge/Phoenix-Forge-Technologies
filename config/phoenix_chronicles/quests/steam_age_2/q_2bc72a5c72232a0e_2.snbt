@@ -37,7 +37,7 @@ I highly suggest making a system to provide everything to make these simpler. In
       "item_id": "gtceu:resistor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_2bc72a5c72232a0e_task_0_copy_f0999495",
+      "task_id": "phoenix_chronicles:q_2bc72a5c72232a0e_task_0_copy_1e704c49",
       "type": "item_check"
     }
   ],

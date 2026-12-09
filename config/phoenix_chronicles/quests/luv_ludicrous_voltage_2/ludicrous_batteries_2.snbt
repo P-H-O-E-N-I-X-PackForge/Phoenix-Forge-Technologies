@@ -48,7 +48,7 @@
       "item_id": "gtceu:lapotronic_energy_orb_cluster",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ludicrous_batteries_task_0_copy_3d278f77",
+      "task_id": "phoenix_chronicles:ludicrous_batteries_task_0_copy_492cd2d0",
       "type": "item_check"
     },
     {
@@ -59,7 +59,7 @@
       "item_id": "gtceu:luv_lapotronic_battery",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ludicrous_batteries_task_1_copy_783c437c",
+      "task_id": "phoenix_chronicles:ludicrous_batteries_task_1_copy_1759ef00",
       "type": "item_check"
     }
   ],

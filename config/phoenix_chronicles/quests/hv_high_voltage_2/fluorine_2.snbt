@@ -28,7 +28,7 @@ You can obtain it from §aLepidolite§r, §aBastnatite§r, and §aMica§r, but t
       "item_id": "gtceu:fluorine_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:fluorine_task_0_copy_66b23c98",
+      "task_id": "phoenix_chronicles:fluorine_task_0_copy_30182d5e",
       "type": "item_check"
     }
   ],

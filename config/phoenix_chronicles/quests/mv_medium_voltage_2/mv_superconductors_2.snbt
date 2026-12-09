@@ -38,7 +38,7 @@
       "item_id": "gtceu:magnesium_diboride_single_wire",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:mv_superconductors_task_0_copy_f2878718",
+      "task_id": "phoenix_chronicles:mv_superconductors_task_0_copy_d5d97b47",
       "type": "item_check"
     },
     {
@@ -49,7 +49,7 @@
       "item_id": "phoenixcore:cryogenic_aluminum_strand_single_wire",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:mv_superconductors_task_1_copy_85711e3d",
+      "task_id": "phoenix_chronicles:mv_superconductors_task_1_copy_09a3428c",
       "type": "item_check"
     }
   ],

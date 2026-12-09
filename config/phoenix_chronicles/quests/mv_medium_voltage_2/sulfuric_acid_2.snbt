@@ -43,7 +43,7 @@ To automate it, you will need §3three LV Chemical Reactors§r. We would recomme
       "item_id": "gtceu:sulfuric_acid_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:sulfuric_acid_task_0_copy_a005094d",
+      "task_id": "phoenix_chronicles:sulfuric_acid_task_0_copy_bd193d7a",
       "type": "item_check"
     }
   ],

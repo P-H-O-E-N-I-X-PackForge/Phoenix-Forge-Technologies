@@ -2,9 +2,10 @@
   "chapter": "STEAM_AGE_2",
   "description": "A mostly common ore, claimed to be the §cembers of a fire that once ravaged the world.§r
 
-You will need to grab some from the aptly named §cHeat§r§bFrost§r vein to complete this quest, as well as using the dust to make §4fiery bronze§r, your road to steam machines.
+To find this resource, go around looking for some {#895129}brown roses{reset} and the ore will be underneath them (maybe a bit deeper). 
+No it's not {#895129}chocolate{reset} silly, it's dormant ember! 
 
-Maybe grab some §bpermafrost§r while you are there, it will be helpful later.",
+§4Dormant ember§r is used to make §6fiery bronze§r to fuel your progression!",
   "icon_item": "phoenixcore:raw_dormant_ember",
   "id": "dormant_ember_ore_2",
   "parent": "none",
@@ -13,7 +14,8 @@ Maybe grab some §bpermafrost§r while you are there, it will be helpful later."
   "position_is_center": 1b,
   "prerequisites": [
     {
-      "id": "tools_for_resource_gathering_2",
+      "id": "exploration._2",
+      "link": 1b,
       "required": 1b
     }
   ],
@@ -45,7 +47,7 @@ Maybe grab some §bpermafrost§r while you are there, it will be helpful later."
       "item_id": "phoenixcore:raw_dormant_ember",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:dormant_ember_ore_task_0_copy_8bb2f0ce",
+      "task_id": "phoenix_chronicles:dormant_ember_ore_task_0_copy_d7882abd",
       "type": "item_check"
     }
   ],

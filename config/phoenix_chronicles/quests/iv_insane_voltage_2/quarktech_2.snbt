@@ -45,7 +45,7 @@
       "item_id": "gtceu:quark_matter_helmet",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:quarktech_task_0_copy_bca11e72",
+      "task_id": "phoenix_chronicles:quarktech_task_0_copy_7311e04b",
       "type": "item_check"
     },
     {
@@ -56,7 +56,7 @@
       "item_id": "gtceu:quark_matter_chestplate",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:quarktech_task_1_copy_ac86d839",
+      "task_id": "phoenix_chronicles:quarktech_task_1_copy_01d7f680",
       "type": "item_check"
     },
     {
@@ -67,7 +67,7 @@
       "item_id": "gtceu:quark_matter_leggings",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:quarktech_task_2_copy_24298731",
+      "task_id": "phoenix_chronicles:quarktech_task_2_copy_deafba74",
       "type": "item_check"
     },
     {
@@ -78,7 +78,7 @@
       "item_id": "gtceu:quark_matter_boots",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:quarktech_task_3_copy_28be7567",
+      "task_id": "phoenix_chronicles:quarktech_task_3_copy_e4c5bc07",
       "type": "item_check"
     }
   ],

@@ -33,7 +33,7 @@ If you hunger for §9even more§r storage, take a look at higher tier Super Tank
       "item_id": "gtceu:lv_super_tank",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:super_tank_task_0_copy_49ecaf56",
+      "task_id": "phoenix_chronicles:super_tank_task_0_copy_c6c09d34",
       "type": "item_check"
     }
   ],

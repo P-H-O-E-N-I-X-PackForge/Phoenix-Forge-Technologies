@@ -33,7 +33,7 @@ Get §eeither§r Battery to complete the Quest.",
       "required": 1,
       "sticky": 1b,
       "tag": "gtceu:batteries/mv",
-      "task_id": "phoenix_chronicles:better_batteries_task_0_copy_0f9cb841",
+      "task_id": "phoenix_chronicles:better_batteries_task_0_copy_c15db798",
       "type": "tag_item"
     }
   ],

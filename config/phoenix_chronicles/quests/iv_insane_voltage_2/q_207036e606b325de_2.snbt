@@ -40,7 +40,7 @@ Inside the assembler matrix is where your §bcores§r are and it needs to be com
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_207036e606b325de_task_0_copy_a3a1ecdd",
+      "task_id": "phoenix_chronicles:q_207036e606b325de_task_0_copy_359ae738",
       "type": "item_check"
     }
   ],

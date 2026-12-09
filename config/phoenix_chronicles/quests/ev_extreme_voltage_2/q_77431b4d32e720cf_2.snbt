@@ -62,7 +62,7 @@ Right click on a GT singleblock machine or a {#8F00FF}Tesla Hatch§r: Connects t
     {
       "description": '"Tesla!"',
       "optional": 0b,
-      "task_id": "phoenix_chronicles:q_77431b4d32e720cf_task_0_copy_1d1a7a18",
+      "task_id": "phoenix_chronicles:q_77431b4d32e720cf_task_0_copy_30aff9e9",
       "type": "checkmark"
     }
   ],

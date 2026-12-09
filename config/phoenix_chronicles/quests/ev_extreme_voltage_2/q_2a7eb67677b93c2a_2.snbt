@@ -36,7 +36,7 @@ The recipe itself is straightforward: a few §bHV material plates§r combined wi
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_2a7eb67677b93c2a_task_0_copy_bbb7ee2c",
+      "task_id": "phoenix_chronicles:q_2a7eb67677b93c2a_task_0_copy_24ee0ab7",
       "type": "item_check"
     }
   ],

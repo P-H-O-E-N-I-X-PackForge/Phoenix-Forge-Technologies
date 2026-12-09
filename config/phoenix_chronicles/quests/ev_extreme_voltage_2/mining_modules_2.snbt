@@ -38,7 +38,7 @@
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:mining_modules_task_0_copy_fd6925e7",
+      "task_id": "phoenix_chronicles:mining_modules_task_0_copy_ae42c648",
       "type": "item_check"
     },
     {
@@ -49,7 +49,7 @@
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:mining_modules_task_1_copy_73923391",
+      "task_id": "phoenix_chronicles:mining_modules_task_1_copy_4e26c03d",
       "type": "item_check"
     }
   ],

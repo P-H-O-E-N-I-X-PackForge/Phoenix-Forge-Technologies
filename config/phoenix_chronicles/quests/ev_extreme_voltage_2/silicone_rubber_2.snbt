@@ -42,7 +42,7 @@ Both these rubbers will be required once you make it to §dLuV§r.",
       "required": 1,
       "sticky": 1b,
       "tag": "forge:ingots/silicone_rubber",
-      "task_id": "phoenix_chronicles:silicone_rubber_task_0_copy_27fabaad",
+      "task_id": "phoenix_chronicles:silicone_rubber_task_0_copy_cb490ba6",
       "type": "tag_item"
     },
     {
@@ -51,7 +51,7 @@ Both these rubbers will be required once you make it to §dLuV§r.",
       "required": 1,
       "sticky": 1b,
       "tag": "forge:plates/silicone_rubber",
-      "task_id": "phoenix_chronicles:silicone_rubber_task_1_copy_d47bc152",
+      "task_id": "phoenix_chronicles:silicone_rubber_task_1_copy_aad1f5e8",
       "type": "tag_item"
     }
   ],

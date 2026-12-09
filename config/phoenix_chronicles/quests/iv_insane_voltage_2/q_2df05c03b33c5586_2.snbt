@@ -38,7 +38,7 @@ You need at least §9one§r to allow you to actually craft resources, but you ca
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_2df05c03b33c5586_task_0_copy_7fbcb5d1",
+      "task_id": "phoenix_chronicles:q_2df05c03b33c5586_task_0_copy_d8646860",
       "type": "item_check"
     }
   ],

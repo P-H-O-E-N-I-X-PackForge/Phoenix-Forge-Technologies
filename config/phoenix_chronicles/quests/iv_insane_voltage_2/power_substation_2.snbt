@@ -46,7 +46,7 @@ You can also use §9Substation Hatches§r to transmit many more amps. These hatc
       "item_id": "gtceu:power_substation",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:power_substation_task_0_copy_e85fae53",
+      "task_id": "phoenix_chronicles:power_substation_task_0_copy_c9533dac",
       "type": "item_check"
     }
   ],

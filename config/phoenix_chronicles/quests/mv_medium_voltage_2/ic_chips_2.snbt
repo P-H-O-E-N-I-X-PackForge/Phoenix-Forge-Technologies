@@ -29,7 +29,7 @@ This can be processed in a Cutter for IC Chips, which are important components t
       "item_id": "gtceu:ruby_lens",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ic_chips_task_0_copy_a5b5276b",
+      "task_id": "phoenix_chronicles:ic_chips_task_0_copy_5d3fff50",
       "type": "item_check"
     },
     {
@@ -40,7 +40,7 @@ This can be processed in a Cutter for IC Chips, which are important components t
       "item_id": "gtceu:ilc_wafer",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ic_chips_task_1_copy_76fde8d8",
+      "task_id": "phoenix_chronicles:ic_chips_task_1_copy_75231e10",
       "type": "item_check"
     },
     {
@@ -51,7 +51,7 @@ This can be processed in a Cutter for IC Chips, which are important components t
       "item_id": "gtceu:ilc_chip",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ic_chips_task_2_copy_c4d37d6a",
+      "task_id": "phoenix_chronicles:ic_chips_task_2_copy_839d8768",
       "type": "item_check"
     }
   ],

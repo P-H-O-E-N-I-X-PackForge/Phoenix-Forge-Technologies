@@ -48,7 +48,7 @@ You'll need at least an §9IV§r §3Large Chemical Reactor§r, but the average p
       "item_id": "gtceu:rarest_metal_mixture_dust",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:iridium_and_osmium_task_0_copy_05a875cc",
+      "task_id": "phoenix_chronicles:iridium_and_osmium_task_0_copy_cfe7274c",
       "type": "item_check"
     },
     {
@@ -59,7 +59,7 @@ You'll need at least an §9IV§r §3Large Chemical Reactor§r, but the average p
       "item_id": "gtceu:iridium_dust",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:iridium_and_osmium_task_1_copy_a3b949a1",
+      "task_id": "phoenix_chronicles:iridium_and_osmium_task_1_copy_ba737c4a",
       "type": "item_check"
     },
     {
@@ -70,7 +70,7 @@ You'll need at least an §9IV§r §3Large Chemical Reactor§r, but the average p
       "item_id": "gtceu:osmium_dust",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:iridium_and_osmium_task_2_copy_468dfa82",
+      "task_id": "phoenix_chronicles:iridium_and_osmium_task_2_copy_46c0f50e",
       "type": "item_check"
     }
   ],

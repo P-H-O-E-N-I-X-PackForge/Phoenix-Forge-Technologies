@@ -11,9 +11,10 @@ For example, §6bronze pipes§r can't move acids, but §e gold pipes§r can. The
 
 
 
-Use a wrench on pipes for two things: 1) Lock flow direction (shift-right click with wrench and empty offhand) – great for large systems. 2) Manually connect/disconnect – useful for troubleshooting.
-
-You can also use §bEnderIO fluid conduits§r to pull liquids without the fluid rules. Use an extraction upgrade for speed.",
+Use a wrench on pipes for two things: 
+1. Lock flow direction (shift-right click with wrench and empty offhand); great for large systems. 
+2. Manually connect/disconnect. Quite useful for troubleshooting.
+",
   "icon_item": "gtceu:steel_small_fluid_pipe",
   "id": "pipes",
   "parent": "none",

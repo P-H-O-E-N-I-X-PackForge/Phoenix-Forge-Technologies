@@ -54,7 +54,7 @@ It's important to keep in mind that the EBF is a beefy boy. The minimum power co
       "item_id": "gtceu:electric_blast_furnace",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_1e9be8d3f8a602dc_task_0_copy_32406c57",
+      "task_id": "phoenix_chronicles:q_1e9be8d3f8a602dc_task_0_copy_7a7c7a0a",
       "type": "item_check"
     }
   ],

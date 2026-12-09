@@ -30,7 +30,7 @@ Thanks to this innovation, you can automate all the §3Assembly Line§r recipes.
     {
       "description": '"Wahey!"',
       "optional": 0b,
-      "task_id": "phoenix_chronicles:packagedwho_task_0_copy_213f830e",
+      "task_id": "phoenix_chronicles:packagedwho_task_0_copy_e96d3fcb",
       "type": "checkmark"
     }
   ],

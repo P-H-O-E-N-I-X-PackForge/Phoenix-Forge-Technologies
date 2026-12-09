@@ -39,7 +39,7 @@ The §dEnder Pearls§r necessary to craft more Anchors won't be available yet - 
       "item_id": "travelanchors:travel_staff",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:travel_anchors_task_0_copy_08dce9af",
+      "task_id": "phoenix_chronicles:travel_anchors_task_0_copy_7067673c",
       "type": "item_check"
     }
   ],

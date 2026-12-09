@@ -41,7 +41,7 @@
       "required": 3,
       "sticky": 1b,
       "tag": "forge:dusts/uraninite",
-      "task_id": "phoenix_chronicles:uranium_refinement_task_0_copy_100828d0",
+      "task_id": "phoenix_chronicles:uranium_refinement_task_0_copy_3e6f7b9b",
       "type": "tag_item"
     },
     {
@@ -52,7 +52,7 @@
       "item_id": "gtceu:uranium_hexafluoride_bucket",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:uranium_refinement_task_1_copy_02d101d8",
+      "task_id": "phoenix_chronicles:uranium_refinement_task_1_copy_a37cfe89",
       "type": "item_check"
     },
     {
@@ -63,7 +63,7 @@
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:uranium_refinement_task_2_copy_0bf1d340",
+      "task_id": "phoenix_chronicles:uranium_refinement_task_2_copy_1b33390c",
       "type": "item_check"
     }
   ],

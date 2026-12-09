@@ -24,7 +24,7 @@ Despite not being required §oyet§r, it's still a good idea to upgrade your pri
       "required": 1b
     },
     {
-      "id": "nichrome_2",
+      "id": "nichrome",
       "required": 1b
     }
   ],
@@ -42,7 +42,7 @@ Despite not being required §oyet§r, it's still a good idea to upgrade your pri
       "item_id": "gtceu:nichrome_coil_block",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:nichrome_coils_task_0_copy_cb11fe47",
+      "task_id": "phoenix_chronicles:nichrome_coils_task_0_copy_c17bea98",
       "type": "item_check"
     }
   ],

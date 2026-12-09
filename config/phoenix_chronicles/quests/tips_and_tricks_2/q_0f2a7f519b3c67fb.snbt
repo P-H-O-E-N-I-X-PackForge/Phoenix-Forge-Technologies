@@ -35,12 +35,6 @@ GT6-style Cables are §denabled§r. It means that placing Cables will only conne
   "positionX": 338,
   "positionY": 233,
   "position_is_center": 1b,
-  "prerequisites": [
-    {
-      "id": "electricity_generation_2",
-      "required": 1b
-    }
-  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,

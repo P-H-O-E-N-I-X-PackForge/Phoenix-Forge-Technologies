@@ -39,7 +39,7 @@ The painful §dFlawless Gems§r have been replaced with slightly-more-painful §
       "item_id": "gtceu:hv_electric_motor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:we_call_this_fun_task_0_copy_7455fc37",
+      "task_id": "phoenix_chronicles:we_call_this_fun_task_0_copy_93d49531",
       "type": "item_check"
     },
     {
@@ -50,7 +50,7 @@ The painful §dFlawless Gems§r have been replaced with slightly-more-painful §
       "item_id": "gtceu:hv_electric_piston",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:we_call_this_fun_task_1_copy_a52373d3",
+      "task_id": "phoenix_chronicles:we_call_this_fun_task_1_copy_b3c6c0a7",
       "type": "item_check"
     },
     {
@@ -61,7 +61,7 @@ The painful §dFlawless Gems§r have been replaced with slightly-more-painful §
       "item_id": "gtceu:hv_conveyor_module",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:we_call_this_fun_task_2_copy_52655dd6",
+      "task_id": "phoenix_chronicles:we_call_this_fun_task_2_copy_e70d4116",
       "type": "item_check"
     },
     {
@@ -72,7 +72,7 @@ The painful §dFlawless Gems§r have been replaced with slightly-more-painful §
       "item_id": "gtceu:hv_electric_pump",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:we_call_this_fun_task_3_copy_9a118736",
+      "task_id": "phoenix_chronicles:we_call_this_fun_task_3_copy_04128d30",
       "type": "item_check"
     },
     {
@@ -83,7 +83,7 @@ The painful §dFlawless Gems§r have been replaced with slightly-more-painful §
       "item_id": "gtceu:hv_robot_arm",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:we_call_this_fun_task_4_copy_6305e30a",
+      "task_id": "phoenix_chronicles:we_call_this_fun_task_4_copy_79356aed",
       "type": "item_check"
     },
     {
@@ -94,7 +94,7 @@ The painful §dFlawless Gems§r have been replaced with slightly-more-painful §
       "item_id": "gtceu:hv_emitter",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:we_call_this_fun_task_5_copy_3628d251",
+      "task_id": "phoenix_chronicles:we_call_this_fun_task_5_copy_f39e7a42",
       "type": "item_check"
     },
     {
@@ -105,7 +105,7 @@ The painful §dFlawless Gems§r have been replaced with slightly-more-painful §
       "item_id": "gtceu:hv_sensor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:we_call_this_fun_task_6_copy_6627e01b",
+      "task_id": "phoenix_chronicles:we_call_this_fun_task_6_copy_cfece4a5",
       "type": "item_check"
     }
   ],

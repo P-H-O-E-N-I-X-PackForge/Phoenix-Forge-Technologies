@@ -1,6 +1,22 @@
 {
   "chapter": "GENESIS",
-  "description": "",
+  "description": "There are quite a few general phoenix made mods to learn and use while playing. 
+This quest hopes to teach you where more information on these mods is located as well as teaching you some names!
+
+
+
+| Mod Name                  | More Information                                                                                                                                                            | Small description                                                           |
+|---------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| Phoenix Chronicles        | [WIP Wiki](https://p-h-o-e-n-i-x-packforge.github.io/PhoenixSuite/wiki/Gameplay/Chronicles/) or [WIP Quest](quest:phoenix_chronicles/phoenix_chronicles:phoenix_chronicles) | PFT's Questbook mod. Trying to teach you all about the world.               |
+| Solaris                   | [WIP Wiki](https://p-h-o-e-n-i-x-packforge.github.io/PhoenixSuite/wiki/Gameplay/Solaris/) or [WIP Quest](quest:phoenix_chronicles:solaris)                                  | PFT's map mod. Tying into exploration and progression.                      |
+| Phantasia                 | [WIP Wiki](https://p-h-o-e-n-i-x-packforge.github.io/PhoenixSuite/wiki/Gameplay/Phantasia/) or [WIP Quest](quest:phoenix_chronicles:phantasia)                              | 3d/2d tutorial mod. Serving as an interactive way of learning.              |
+| Phoenix Essentials        | [WIP Wiki](https://p-h-o-e-n-i-x-packforge.github.io/PhoenixSuite/wiki/Gameplay/Essentials/) or [WIP Quest](quest:phoenix_chronicles:phoenix_essentials)                    | Essential commands mod. Helping with homes, teleporation, and leaderboards. |
+| Phoenix Excavate          | [WIP Wiki](https://p-h-o-e-n-i-x-packforge.github.io/PhoenixSuite/wiki/Gameplay/Excavate/) or [WIP Quest](quest:phoenix_chronicles:phoenix_excavate)                        | Veinmine/place mod. Helping you manage your land.                           |
+| Phoenix Contiuum          | [WIP Wiki](https://p-h-o-e-n-i-x-packforge.github.io/PhoenixSuite/wiki/Gameplay/Continuum/) or [WIP Quest](quest:phoenix_chronicles:phoenix_continuum)                      | PFT's Space mod. Made mainly for resource generation and cool visuals.      |
+| Phoenix Archives          | [WIP Wiki](https://p-h-o-e-n-i-x-packforge.github.io/PhoenixSuite/wiki/Gameplay/Archives/) or [WIP Quest](quest:phoenix_chronicles:phoenix_archives)                        | PFT's lore archive. Serves as a place to hold information.                  |
+| Phoenix's Chromatic Codes | [WIP Wiki](https://p-h-o-e-n-i-x-packforge.github.io/PhoenixSuite/wiki/Gameplay/ChromaticCodes/) or [WIP Quest](quest:phoenix_chronicles:phcc)                              | Custom effects/colors mod. Serves as a way to liven up gameplay.            |
+
+",
   "icon_item": "phoenix_chronicles:chronicle_book",
   "id": "useful_mods",
   "node_size_px": 64,
@@ -18,6 +34,7 @@
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "shape": "SHIELD",
+  "subtitle": "So many mods! Or not enough, idk.",
   "tasks": [
     {
       "body": "",

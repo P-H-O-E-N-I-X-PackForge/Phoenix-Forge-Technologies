@@ -1,0 +1,44 @@
+{
+  "chapter": "IV_INSANE_VOLTAGE_2_2",
+  "description": "Good news for any mainframe haters out there - §dLuV§r Circuits that aren't mainframes!",
+  "icon_item": "gtceu:quantum_processor_computer",
+  "id": "more_luv_circuits_2_2",
+  "parent": "none",
+  "positionX": 990,
+  "positionY": 563,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "even_more_iv_circuits_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 2,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Spread the LuV",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Quantum Processor Supercomputer"',
+      "item_id": "gtceu:quantum_processor_computer",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:more_luv_circuits_task_0_copy_665eea9b_copy_91772f19",
+      "type": "item_check"
+    }
+  ],
+  "title": "More LuV Circuits",
+  "visibility": "NORMAL"
+}

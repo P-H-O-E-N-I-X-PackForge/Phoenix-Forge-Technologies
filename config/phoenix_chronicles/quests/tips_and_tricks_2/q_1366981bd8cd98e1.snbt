@@ -86,12 +86,6 @@ Efficiency = 1.80 x 1.20 = 216%
   "positionX": 470,
   "positionY": 391,
   "position_is_center": 1b,
-  "prerequisites": [
-    {
-      "id": "large_turbine_mechanics_2",
-      "required": 1b
-    }
-  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,

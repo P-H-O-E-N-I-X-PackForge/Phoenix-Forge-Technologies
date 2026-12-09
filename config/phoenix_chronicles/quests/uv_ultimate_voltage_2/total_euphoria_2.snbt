@@ -48,7 +48,7 @@ Computation Needs for early §3UV§r:
       "item_id": "gtceu:uv_electric_motor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:total_euphoria_task_0_copy_7683338c",
+      "task_id": "phoenix_chronicles:total_euphoria_task_0_copy_a1d1cef8",
       "type": "item_check"
     },
     {
@@ -59,7 +59,7 @@ Computation Needs for early §3UV§r:
       "item_id": "gtceu:uv_electric_piston",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:total_euphoria_task_1_copy_a8e4c7e7",
+      "task_id": "phoenix_chronicles:total_euphoria_task_1_copy_da9c99be",
       "type": "item_check"
     },
     {
@@ -70,7 +70,7 @@ Computation Needs for early §3UV§r:
       "item_id": "gtceu:uv_electric_pump",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:total_euphoria_task_2_copy_d3ed09f9",
+      "task_id": "phoenix_chronicles:total_euphoria_task_2_copy_468a9f29",
       "type": "item_check"
     },
     {
@@ -81,7 +81,7 @@ Computation Needs for early §3UV§r:
       "item_id": "gtceu:uv_conveyor_module",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:total_euphoria_task_3_copy_bc98cf07",
+      "task_id": "phoenix_chronicles:total_euphoria_task_3_copy_f118056a",
       "type": "item_check"
     },
     {
@@ -92,7 +92,7 @@ Computation Needs for early §3UV§r:
       "item_id": "gtceu:uv_robot_arm",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:total_euphoria_task_4_copy_54dea921",
+      "task_id": "phoenix_chronicles:total_euphoria_task_4_copy_266f845b",
       "type": "item_check"
     }
   ],

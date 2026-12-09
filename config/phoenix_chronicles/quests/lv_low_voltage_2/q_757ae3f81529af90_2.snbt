@@ -26,7 +26,7 @@ Having made this §4flaming dust§r, you decide to put it to use to reinforce yo
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_757ae3f81529af90_task_0_copy_5cb4da81",
+      "task_id": "phoenix_chronicles:q_757ae3f81529af90_task_0_copy_34fede6e",
       "type": "item_check"
     }
   ],

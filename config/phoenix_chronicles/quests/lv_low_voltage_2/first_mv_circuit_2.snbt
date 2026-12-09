@@ -51,7 +51,7 @@ Always be on the lookout for a cheaper way to make your circuits - new sets of r
       "item_id": "gtceu:good_electronic_circuit",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:first_mv_circuit_task_0_copy_f5d91b17",
+      "task_id": "phoenix_chronicles:first_mv_circuit_task_0_copy_741f3a56",
       "type": "item_check"
     }
   ],

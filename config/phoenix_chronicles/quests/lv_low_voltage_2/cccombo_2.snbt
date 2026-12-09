@@ -44,7 +44,7 @@ You can also do the same for §6Gears§r and §6Small Gears§r, which will then 
       "item_id": "gtceu:rotor_casting_mold",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:cccombo_task_0_copy_5f790e4b",
+      "task_id": "phoenix_chronicles:cccombo_task_0_copy_7724f5ae",
       "type": "item_check"
     },
     {
@@ -55,7 +55,7 @@ You can also do the same for §6Gears§r and §6Small Gears§r, which will then 
       "item_id": "gtceu:tin_rotor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:cccombo_task_1_copy_0e05c145",
+      "task_id": "phoenix_chronicles:cccombo_task_1_copy_b93015a9",
       "type": "item_check"
     }
   ],

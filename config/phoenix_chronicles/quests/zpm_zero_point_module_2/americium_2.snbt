@@ -34,7 +34,7 @@ It requires 2 Fusion steps to obtain - Lanthanum and Silicon will make §bLuteti
       "item_id": "gtceu:americium_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:americium_task_0_copy_e8ecf52c",
+      "task_id": "phoenix_chronicles:americium_task_0_copy_8a4da741",
       "type": "item_check"
     }
   ],

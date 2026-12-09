@@ -44,7 +44,7 @@ Turbines §cvoid§r energy if they're unable to output. If you plan on using thi
       "item_id": "gtceu:gas_large_turbine",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:large_gas_turbine_task_0_copy_6bb6295c",
+      "task_id": "phoenix_chronicles:large_gas_turbine_task_0_copy_968ca239",
       "type": "item_check"
     }
   ],

@@ -1,0 +1,14 @@
+{
+  "chapter": "UNDERSTANDING_MODS",
+  "description": "",
+  "id": "new_quest_4",
+  "parent": "none",
+  "positionX": 232,
+  "positionY": 320,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "CIRCLE",
+  "title": "New Quest",
+  "visibility": "NORMAL"
+}

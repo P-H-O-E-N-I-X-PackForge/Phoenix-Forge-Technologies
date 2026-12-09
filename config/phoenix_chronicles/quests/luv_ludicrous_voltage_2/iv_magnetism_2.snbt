@@ -37,7 +37,7 @@ Even so, we hope you weren't running all the polarization off a single §6HV§r 
       "item_id": "gtceu:iv_polarizer",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:iv_magnetism_task_0_copy_aef188b8",
+      "task_id": "phoenix_chronicles:iv_magnetism_task_0_copy_efc4796f",
       "type": "item_check"
     }
   ],

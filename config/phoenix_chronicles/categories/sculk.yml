@@ -4,4 +4,3 @@ color: 2FB5A8
 icon: "minecraft:sculk"
 enable_if: "conflux:discipline:sculk | !(conflux:discipline:phoenix | conflux:discipline:sculk | conflux:discipline:sealed_a | conflux:discipline:sealed_b | conflux:discipline:void)"
 chapters:
-  - SCULK

@@ -54,7 +54,7 @@ This Quest requires §eboth§r Fluids to complete. You'll need both anyway...",
       "item_id": "gtceu:sodium_persulfate_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:sodium_persulfate_iron_iii_chloride_task_0_copy_d9747133",
+      "task_id": "phoenix_chronicles:sodium_persulfate_iron_iii_chloride_task_0_copy_14def813",
       "type": "item_check"
     },
     {
@@ -65,7 +65,7 @@ This Quest requires §eboth§r Fluids to complete. You'll need both anyway...",
       "item_id": "gtceu:iron_iii_chloride_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:sodium_persulfate_iron_iii_chloride_task_1_copy_3bc65eaf",
+      "task_id": "phoenix_chronicles:sodium_persulfate_iron_iii_chloride_task_1_copy_35d3abd2",
       "type": "item_check"
     }
   ],

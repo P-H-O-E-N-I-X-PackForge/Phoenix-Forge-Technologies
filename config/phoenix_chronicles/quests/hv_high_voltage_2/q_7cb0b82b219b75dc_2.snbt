@@ -33,7 +33,7 @@ To efficiently acquire blackstone, it's highly recommended you utilize your §eH
       "item_id": "phoenixcore:zircalloy_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7cb0b82b219b75dc_task_0_copy_2ad4dc35",
+      "task_id": "phoenix_chronicles:q_7cb0b82b219b75dc_task_0_copy_466acdaa",
       "type": "item_check"
     }
   ],

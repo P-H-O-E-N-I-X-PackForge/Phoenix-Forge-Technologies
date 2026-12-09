@@ -41,7 +41,7 @@ Get §eany§r §aBattery§r to complete this quest.",
       "required": 1,
       "sticky": 1b,
       "tag": "gtceu:batteries/lv",
-      "task_id": "phoenix_chronicles:batteries_task_0_copy_cf2e3754",
+      "task_id": "phoenix_chronicles:batteries_task_0_copy_b8d379a9",
       "type": "tag_item"
     }
   ],

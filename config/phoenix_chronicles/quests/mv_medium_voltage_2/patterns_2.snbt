@@ -39,7 +39,7 @@ A sub-note for autocrafting... whilst it's possible to perform chemical chains o
       "item_id": "ae2:blank_pattern",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:patterns_task_0_copy_c00c0b1e",
+      "task_id": "phoenix_chronicles:patterns_task_0_copy_c8f7bcbf",
       "type": "item_check"
     }
   ],

@@ -46,7 +46,7 @@ Don't forget that these hatches require a §9Data Orb§r for research.",
       "item_id": "gtceu:zpm_energy_input_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:upgrading_your_assembly_line_ii_task_0_copy_424e148b",
+      "task_id": "phoenix_chronicles:upgrading_your_assembly_line_ii_task_0_copy_99ee6fa6",
       "type": "item_check"
     },
     {
@@ -57,7 +57,7 @@ Don't forget that these hatches require a §9Data Orb§r for research.",
       "item_id": "gtceu:zpm_energy_output_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:upgrading_your_assembly_line_ii_task_1_copy_cb0ef306",
+      "task_id": "phoenix_chronicles:upgrading_your_assembly_line_ii_task_1_copy_32b034eb",
       "type": "item_check"
     }
   ],

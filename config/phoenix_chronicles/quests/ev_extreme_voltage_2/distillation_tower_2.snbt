@@ -57,7 +57,7 @@ However, the DT is §6very valuable§r when extracting Cracked Fuels and Pyrolys
       "item_id": "gtceu:distillation_tower",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:distillation_tower_task_0_copy_55501683",
+      "task_id": "phoenix_chronicles:distillation_tower_task_0_copy_5b2a2504",
       "type": "item_check"
     }
   ],

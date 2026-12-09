@@ -29,7 +29,7 @@
       "item_id": "gtceu:lv_gas_collector",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:basic_gas_collector_task_0_copy_7ea37530",
+      "task_id": "phoenix_chronicles:basic_gas_collector_task_0_copy_78f2b5b4",
       "type": "item_check"
     }
   ],

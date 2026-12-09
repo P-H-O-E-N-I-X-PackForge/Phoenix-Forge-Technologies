@@ -2,23 +2,12 @@
   "chapter": "STEAM_AGE",
   "description": "Your first task is to read this, then go mine all those tasty resources to start. §aAre you ready to begin?§r
 
-Now, you don't want to continue §cwhacking trees by hand§r do you? Your journey should start with the free §2greg mining hammers, axe, and shovel§r, and §2hv prospector§r you obtain from the starting quest page. §9However§r, if these decide to break you can make more in your crafting table.
+Now, you don't want to continue §cwhacking trees by hand§r do you?
 
-Just be sure to make the §8mining§r hammer and not the §1normal§r hammer okay?
+There are two major options for gathering resources as you explore your newfound §3Disipline§r.
+- §6GT tools§r (such as the free hammers you got)
+- §bExcavate§r (used by the ~ keybind and left alt)
 
-§oMade that mistake more than I would like to admit§r.
-
-(also here, have enough enderpearls for a magnet upgrade, shh)
-
-
-
----
-
-
-
-You might be wondering why I did not talk about §evanilla minecraft tools§r, aren't you? Well, §2greg tools§r might be more expensive in the initial investment but they are §afaster§r, have §amore durability§r, and have §bcool effects§r that vanilla minecraft tools simply, don't.
-
-For example, the §2greg axe§r has §aTreefeller§r which takes the durability from the tool to mine an entire tree, which is nice to get those logs that always float above your head.
 
 Eventually, you will make §3electric tools§r to make mining and resource gathering even §aeasier§r but that is a bit §olater§r.",
   "icon_item": "gtceu:diamond_mining_hammer",

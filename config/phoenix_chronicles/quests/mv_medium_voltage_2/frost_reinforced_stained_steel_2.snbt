@@ -48,7 +48,7 @@ Have one EBF run off §bMV§r for Aluminium and any other recipes requiring §bM
       "item_id": "phoenixcore:frost_reinforced_stained_steel_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:frost_reinforced_stained_steel_task_0_copy_0d26351e",
+      "task_id": "phoenix_chronicles:frost_reinforced_stained_steel_task_0_copy_90172fb2",
       "type": "item_check"
     }
   ],

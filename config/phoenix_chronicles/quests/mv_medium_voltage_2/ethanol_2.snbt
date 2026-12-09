@@ -37,7 +37,7 @@ Once you have a hefty starting stock of Ethanol, consider making and distilling 
       "item_id": "gtceu:ethanol_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ethanol_task_0_copy_79ed38ce",
+      "task_id": "phoenix_chronicles:ethanol_task_0_copy_e51d242b",
       "type": "item_check"
     }
   ],

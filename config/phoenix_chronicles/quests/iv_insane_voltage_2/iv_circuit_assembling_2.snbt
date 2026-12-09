@@ -50,7 +50,7 @@ This also unlocks the §6best recipe§r for §dMV Circuits§r.",
       "item_id": "gtceu:iv_circuit_assembler",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:iv_circuit_assembling_task_0_copy_67ade9c9",
+      "task_id": "phoenix_chronicles:iv_circuit_assembling_task_0_copy_7fb491c6",
       "type": "item_check"
     }
   ],

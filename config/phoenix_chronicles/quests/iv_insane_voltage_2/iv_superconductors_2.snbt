@@ -39,7 +39,7 @@
       "item_id": "gtceu:samarium_iron_arsenic_oxide_single_wire",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:iv_superconductors_task_0_copy_dc27f922",
+      "task_id": "phoenix_chronicles:iv_superconductors_task_0_copy_52180764",
       "type": "item_check"
     },
     {
@@ -50,7 +50,7 @@
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:iv_superconductors_task_1_copy_0a984c09",
+      "task_id": "phoenix_chronicles:iv_superconductors_task_1_copy_67eada7f",
       "type": "item_check"
     }
   ],

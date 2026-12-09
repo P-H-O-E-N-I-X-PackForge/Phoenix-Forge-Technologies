@@ -183,23 +183,23 @@ wirelessTerminal:
   mvEmitterBonus: 2.0
 
   # The range multiplier applied by the HV emitter
-  # Default: 2.5
+  # Default: 3.0
   hvEmitterBonus: 2.5
 
   # The range multiplier applied by the EV emitter
-  # Default: 3.0
+  # Default: 4.0
   evEmitterBonus: 3.0
 
   # The range multiplier applied by the IV emitter
-  # Default: 4.0
+  # Default: 5.0
   ivEmitterBonus: 4.0
 
   # The range multiplier applied by the LuV emitter
-  # Default: 5.0
+  # Default: 6.0
   luvEmitterBonus: 5.0
 
   # The range multiplier applied by the ZPM emitter
-  # Default: 6.0
+  # Default: 7.0
   zpmEmitterBonus: 6.0
 
   # The range multiplier applied by the UV emitter
@@ -239,6 +239,14 @@ OmniPackBaseValues:
     # Default: 6
     basicPackUpgradeSlots: 6
 
+    # EU/t each charging slot item receives on the Basic OmniPack, before the charging module multiplier
+    # Default: 128 (MV)
+    basicPackChargeRate: 128
+
+    # Charging slots on the Basic OmniPack (1-9)
+    # Default: 1
+    basicPackChargingSlots: 1
+
   # Advanced OmniPack Base Values
   advancedPack:
     # Base number of slots for the Advanced OmniPack
@@ -257,6 +265,14 @@ OmniPackBaseValues:
     # Default: 10
     advancedPackUpgradeSlots: 10
 
+    # EU/t each charging slot item receives on the Advanced OmniPack, before the charging module multiplier
+    # Default: 2048 (EV)
+    advancedPackChargeRate: 2048
+
+    # Charging slots on the Advanced OmniPack (1-9)
+    # Default: 2
+    advancedPackChargingSlots: 2
+
   # Elite OmniPack Base Values
   elitePack:
     # Base number of slots for the Elite OmniPack
@@ -274,6 +290,14 @@ OmniPackBaseValues:
     # Number of upgrade slots on the Elite OmniPack
     # Default: 16
     elitePackUpgradeSlots: 16
+
+    # EU/t each charging slot item receives on the Elite OmniPack, before the charging module multiplier
+    # Default: 131072 (ZPM)
+    elitePackChargeRate: 131072
+
+    # Charging slots on the Elite OmniPack (1-9)
+    # Default: 4
+    elitePackChargingSlots: 4
 
 # Config options for Upgrade Modules
 ModuleValues:
@@ -305,9 +329,12 @@ ModuleValues:
   energyModule3Bonus: 2.0
 
   # EU per tick cost of the Jetpack Module I
+  # Default: 6
   jetpackModule1EUCost: 90
 
-  # EU per tick cost of the Jetpack Module II
+  # Base EU per tick cost of the Jetpack Module II
+  # The real cost is this times the average of its speed and thrust settings
+  # Default: 18
   jetpackModule2EUCost: 30
 
   # Pickup radius in blocks of the Magnet Module I
@@ -315,4 +342,38 @@ ModuleValues:
 
   # Pickup radius in blocks of the Magnet Module II
   magnetModule2Radius: 10
+
+  # Number of regex pattern rule lines of the Magnet Module II (1-16)
+  # Default: 8
+  magnetModule2Rules: 8
+
+  # Charge rate multiplier of the Charging Module I
+  # Default: 2.00
+  chargingModule1Multiplier: 2.0
+
+  # Charge rate multiplier of the Charging Module II
+  # Default: 4.00
+  chargingModule2Multiplier: 4.0
+
+  # Charge rate multiplier of the Charging Module III
+  # Default: 16.00
+  chargingModule3Multiplier: 16.0
+
+  # Number of filter slots of the Void Module I (1-81)
+  # Default: 16
+  voidModule1Slots: 16
+
+  # Number of filter slots of the Void Module II (1-81)
+  # Default: 36
+  voidModule2Slots: 36
+
+  # Number of regex pattern rule lines of the Void Module II (1-16)
+  # Default: 8
+  voidModule2Rules: 8
+
+  # Comma-separated list of module IDs to disable, e.g. "crafting_module, jetpack_module_1, jetpack_module_2"
+  # Disabled modules can't be installed and installed copies stop working.
+  # Use the registry names (the part after the colon). Unknown IDs are logged as warnings.
+  # Default: none (nothing disabled)
+  disabledModules: none
 

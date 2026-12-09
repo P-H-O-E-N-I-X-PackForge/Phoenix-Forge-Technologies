@@ -41,7 +41,7 @@ Now is a good time to replace your §aTin Cables§r. Recycle them in the §3Pack
       "item_id": "phoenixcore:magmatic_manganese_lead_single_wire",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:lv_superconductor_task_0_copy_a303a5b4",
+      "task_id": "phoenix_chronicles:lv_superconductor_task_0_copy_27ae28af",
       "type": "item_check"
     }
   ],

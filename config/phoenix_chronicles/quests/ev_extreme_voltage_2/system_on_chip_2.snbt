@@ -39,7 +39,7 @@ Each SoC-based circuit recipe requires a different minimum tier of §aAssembling
       "item_id": "gtceu:soc",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:system_on_chip_task_0_copy_cf4aa8ef",
+      "task_id": "phoenix_chronicles:system_on_chip_task_0_copy_9f3b26f4",
       "type": "item_check"
     }
   ],

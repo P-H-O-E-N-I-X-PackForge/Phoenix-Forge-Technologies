@@ -50,7 +50,7 @@ This requires a lot of §dOxygen§r. Refer to its own Quest in §7LV§r for the 
       "item_id": "gtceu:nitric_acid_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:nitric_acid_task_0_copy_5d912496",
+      "task_id": "phoenix_chronicles:nitric_acid_task_0_copy_b67ed426",
       "type": "item_check"
     }
   ],

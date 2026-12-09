@@ -26,7 +26,7 @@ With the construction of a §3Kanthal EBF§r, you're now able to make §dSilicon
       "required": 1b
     },
     {
-      "id": "q_66805bb78a828c00_2",
+      "id": "q_66805bb78a828c00",
       "required": 1b
     }
   ],
@@ -52,7 +52,7 @@ With the construction of a §3Kanthal EBF§r, you're now able to make §dSilicon
       "item_id": "gtceu:kanthal_coil_block",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:kanthal_coils_task_0_copy_75b92ac6",
+      "task_id": "phoenix_chronicles:kanthal_coils_task_0_copy_60a4a596",
       "type": "item_check"
     }
   ],

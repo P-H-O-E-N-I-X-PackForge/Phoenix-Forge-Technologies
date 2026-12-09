@@ -1,6 +1,6 @@
 {
   "chapter": "GENESIS",
-  "description": "All work done on PFT will be uploaded to github. Below are the links to both pack side and coremod side.
+  "description": "All work done on PFT will be uploaded to §agithub§r. Below are the links to both §6pack-side§r and §6coremod-side§r.
 Happy flying!
 
 [Pack Repo](https://github.com/P-H-O-E-N-I-X-PackForge/Phoenix-Forge-Technologies)
@@ -8,7 +8,12 @@ Happy flying!
 
 If you want to collaborate just make a pull request or ping me over on discord to chat on things.
 
-Most things are done in PhoenixCore but kubejs is perfectly find to contribute with.
+
+:::Note Language Used
+Most things are done in PhoenixCore using Java but kubejs is perfectly fine to contribute with.
+:::
+
+
 Would love to hear any feedback/issues anyone has as well!",
   "icon_item": "minecraft:dragon_head",
   "id": "q_543731d1259c6f0a",

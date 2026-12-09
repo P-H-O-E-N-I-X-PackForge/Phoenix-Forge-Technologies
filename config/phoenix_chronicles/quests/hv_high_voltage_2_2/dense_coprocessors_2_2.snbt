@@ -1,0 +1,37 @@
+{
+  "chapter": "HV_HIGH_VOLTAGE_2_2",
+  "description": "With §5EV Circuits§r, you can compress your Coprocessors into §3Dense§r variants to get more value-for-money.
+
+The crafting ratio is in your favour, so you'll likely have more §eparallel autocrafting power§r than you'd need to finish the pack.",
+  "id": "dense_coprocessors_2_2",
+  "parent": "none",
+  "positionX": 990,
+  "positionY": 372,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_47bf_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Who are you calling Dense?",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Dense Coprocessors"',
+      "item_id": "minecraft:air",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:dense_coprocessors_task_0_copy_e3c43afe_copy_950dc39e",
+      "type": "item_check"
+    }
+  ],
+  "title": "Dense Coprocessors",
+  "visibility": "NORMAL"
+}

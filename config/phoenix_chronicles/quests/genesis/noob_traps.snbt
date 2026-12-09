@@ -1,10 +1,19 @@
 {
   "chapter": "GENESIS",
-  "description": '"§cNoob Traps§r" are early-game features or machines that appear helpful to new players but are inefficient or useless. Here are some examples:
+  "description": '*"Noob Traps"* are early-game features or machines that appear helpful to new players but are inefficient or useless.
+
+:::note Large Boilers
+Some later quests will label the Large Bronze/Steel Boilers are such a trap but that is no longer so. 
+:::
+
+
+
+Here are some examples:
 
 §bHP Steam Macerator§r and §bHP Steam Furnace§r: These are significantly §4slower§r (over 150%!) than the multiblock §aSteam Grinder§r and §aSteam Oven§r. The §bHP Steam Macerator§r also requires §fSteel§r to craft.
 
-§bLV Extruder§r: A classic noob trap as it has §4no functional recipes§r.
+§bLV Extruder§r: While it can do some recipes (such as making plastic pipes), any options it has are done better by something else. Same does not apply to mv+ extruders.
+
 
 
 ---

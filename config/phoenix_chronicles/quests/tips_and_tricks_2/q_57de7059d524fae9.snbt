@@ -16,12 +16,6 @@ By including Parallel Control Hatches in your Gregicality Multiblocks, you can g
   "positionX": 550,
   "positionY": 391,
   "position_is_center": 1b,
-  "prerequisites": [
-    {
-      "id": "gregicality_multiblocks_2",
-      "required": 1b
-    }
-  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,

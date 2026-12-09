@@ -2,11 +2,11 @@
 	#On-screen size, in pixels, of the corner minimap.
 	# Default: 96
 	# Range: 32 ~ 512
-	size = 96
+	size = 100
 	#How many chunks in each direction the minimap's backing texture covers — this is the real lever for how far "zoomed out" the minimap can go; minimapZoom only crops into a smaller portion of whatever this already sampled, it can't show more than this. Higher values cost more to rebuild each time you cross a chunk boundary (or surface/go underground), so this is capped well below what the texture format could technically support.
 	# Default: 4
 	# Range: 1 ~ 24
-	radiusChunks = 4
+	radiusChunks = 8
 	#Rotate the minimap so it always faces the direction you're looking (player arrow fixed pointing up), instead of the default fixed north-up orientation.
 	rotate = false
 	#Outline shape of the corner minimap. Square or circle. Cycled together with minimap size by the "cycle minimap style" keybind.
@@ -17,9 +17,9 @@
 	# Range: 1.0 ~ 8.0
 	zoom = 1.0
 	#Show the current in-world time of day on the minimap.
-	showTime = false
+	showTime = true
 	#Show your current X/Y/Z coordinates on the minimap.
-	showCoords = false
+	showCoords = true
 	#Draw the minimap's outline/frame (square panel border, circle ring, or polygon outline depending on minimapShape). On by default, matching prior behavior.
 	showBorder = true
 	#Show the current biome name under the minimap, below the time/coords lines if those are also enabled.
@@ -34,14 +34,14 @@
 	showWaypointDirections = true
 	#Automatically switch the minimap (and globe view) to cave/underground rendering when you can't see the sky from where you're standing (caves, mines, under a roof), same as it already does unconditionally in ceilinged dimensions like the Nether. Turn off to keep the minimap on the surface render even while underground.
 	autoUnderground = false
-	#Dimensions to map in cave (layer-by-layer) mode, like the Nether, even though they don't report a ceiling. Entries are dimension ids ("the_bumblezone:the_bumblezone") or a whole mod namespace ("the_bumblezone:*").
-	caveModeDimensions = []
-	#Dimensions to map as an open-sky surface map even if they report a ceiling. Takes priority over caveModeDimensions. Same entry format.
-	surfaceModeDimensions = []
 	#Prefix the minimap's time/coords lines with their labels ("Time: 20:13", "x: -219, y: 116, z: -488") instead of showing just the bare values ("20:13", "-219, 116, -488"). Independent of whether time/coords are shown at all (showTime/showCoords) — this only controls how they're formatted once visible.
 	showTextLabels = true
 	#Show land-claim boundary overlays (e.g. from Phoenix Domains) on the corner minimap. Independent of the fullscreen map's own claims toggle. On by default, matching prior behavior.
 	showClaims = true
+	#Dimensions to map in cave (layer-by-layer) mode, like the Nether, even though they don't report a ceiling. Entries are dimension ids ("the_bumblezone:the_bumblezone") or a whole mod namespace ("the_bumblezone:*").
+	caveModeDimensions = []
+	#Dimensions to map as an open-sky surface map even if they report a ceiling. Takes priority over caveModeDimensions. Same entry format.
+	surfaceModeDimensions = []
 
 [map]
 	#How many chunks in each direction the fullscreen map's backing texture covers.
@@ -68,19 +68,19 @@
 	#Saturation multiplier applied to sampled map colors. 1.0 = unchanged, 0.0 = grayscale, above 1.0 = more vivid. Default lowered from a flat 1.0 per community feedback comparing side-by-side against JourneyMap/Xaero. Full vanilla-biome saturation read as noticeably more vivid than either of those, and a value roughly halfway toward their look was the preferred middle ground.
 	# Default: 0.85
 	# Range: 0.0 ~ 2.0
-	saturation = 0.85
+	saturation = 0.55
 	#Contrast multiplier applied to sampled map colors, around a mid-gray pivot. 1.0 = unchanged, above 1.0 = more contrast (dark areas darker, light areas lighter). Added alongside lowering the saturation default. Per the same community comparison, Solaris's biggest gap next to JourneyMap/Xaero wasn't color intensity but flatness; a little extra contrast is what actually closes that gap.
 	# Default: 1.3
 	# Range: 0.0 ~ 3.0
-	contrast = 1.3
+	contrast = 1.15
 	#Flat brightness multiplier applied to every sampled map color, on top of saturation/contrast. 1.0 = unchanged, below 1.0 = darker. Contrast alone (a mid-gray pivot) makes bright areas brighter along with dark areas darker, so it can't uniformly darken the whole map on its own. This does that directly. Went 0.8 (too dark) -> 1.04 (still reported too dark outside of foliage) -> 1.2, a more decisive jump since two small increments in a row both landed short. See foliageBrightness below for why foliage specifically doesn't just inherit this same increase.
 	# Default: 1.2
 	# Range: 0.0 ~ 2.0
-	brightness = 1.2
+	brightness = 1.15
 	#Extra brightness multiplier applied only to foliage/tree-canopy pixels, on top of the flat brightness above. 1.0 = no extra adjustment beyond that. Exists because raising brightness reads fine on ordinary terrain but makes foliage specifically look washed out/unnaturally light, so this cancels the flat increase back out for foliage only. Was 0.67 (net brightness*foliageBrightness ~0.8), but foliage was reported as still reading too bright next to darkened terrain at night — dropped to 0.45 (net ~0.54) for a decisively darker canopy, since the ~0.8 target from the previous round apparently undershot what actually reads right in practice.
 	# Default: 0.45
 	# Range: 0.0 ~ 2.0
-	foliageBrightness = 0.45
+	foliageBrightness = 0.5
 	#Per-channel red multiplier applied to every sampled map color, on top of everything else above (saturation/contrast/brightness/foliageBrightness). 1.0 = unchanged. Unlike those, this and tintGreen/tintBlue let the whole map be pushed toward a custom hue (warm/cool/sepia/etc.), not just intensity. File-only for now (no slider), since per-channel tuning is fiddly and better suited to hand-editing this file directly.
 	# Default: 1.0
 	# Range: 0.0 ~ 2.0
@@ -104,8 +104,6 @@
 	#How never-explored chunks render on the fullscreen map (and the underground cave view). FOG = flat theme fog color (default). STARFIELD = a deterministic per-position star pattern colored from the active theme's accent/dim/faint colors. PHOENIX = a deterministic ember pattern in fixed warm fire colors. CLOUD = soft semi-transparent fog-of-war cloud blobs with real gaps between them. IMAGE = tile unexploredImagePath seamlessly instead (falls back to FOG if that's unset or fails to load). All patterns are stable across rebuilds and get pushed back by real terrain as you explore. Purely cosmetic.
 	#Allowed Values: FOG, STARFIELD, PHOENIX, CLOUD, IMAGE, BACKDROP
 	unexploredStyle = "FOG"
-	#Unexplored style chosen per dimension with the map's Unexplored Style button, as "namespace:dimension=STYLE" entries. Used instead of unexploredStyle for those dimensions, so a dimension whose own backdrop is its default can still be switched.
-	unexploredStyleByDimension = []
 	#Multiplier on how many stars/embers appear for the starfield/phoenix unexploredStyle. 1.0 = default, higher = denser, lower = sparser. No effect when unexploredStyle is FOG.
 	# Default: 1.0
 	# Range: 0.25 ~ 4.0
@@ -135,7 +133,7 @@
 	# Range: -64 ~ 320
 	waterDeepYThreshold = 50
 	#Size multiplier for waypoint icons on the fullscreen map and waypoint list (the corner minimap keeps its own small fixed dots regardless. Too little screen space there for a real icon to read).
-	# Default: 1.0
+	# Default: 0.8
 	# Range: 0.5 ~ 3.0
 	waypointIconScale = 1.0
 	#Show GTCEu ore veins you've already had revealed to you (prospecting, surface indicators, etc.) as markers on the fullscreen map. No effect if GTCEu isn't installed. Not a cheat/X-ray. Only shows veins GTCEu itself already revealed.
@@ -165,6 +163,10 @@
 	# Default: 256
 	# Range: 16 ~ 2048
 	railNetworkRange = 256
+	#Unexplored style chosen per dimension with the map's Unexplored Style button, as "namespace:dimension=STYLE" entries. Used instead of unexploredStyle for those dimensions, so a dimension whose own backdrop is its default can still be switched.
+	unexploredStyleByDimension = []
+	#Make the map screen fill the whole window, with the buttons drawn over the map. Off puts the map in a framed panel with a margin round it.
+	fullscreenMap = true
 
 [waypoints]
 	#Show a thin vertical beam in the 3D world at each visible waypoint's location, not just on the map. Makes a waypoint findable by looking around, not just by opening the map.
@@ -175,13 +177,13 @@
 	beamRange = 384
 	#Show a small HUD arrow + distance pointing toward the tracked waypoint (or the nearest one, if none is explicitly tracked). Lets you navigate toward it without opening the map.
 	compass = true
-	#Which waypoint the HUD compass points at. TRACKED = the one you marked "Track" in the waypoint list (nearest if none), NEAREST = always the closest, NEWEST = the waypoint you added most recently in this dimension.
-	#Allowed Values: TRACKED, NEAREST, NEWEST
-	compassTarget = "TRACKED"
 	#Automatically add a waypoint at your position whenever you die, so you can find your way back to lost items.
 	deathMarkers = true
 	#Automatically add a waypoint the first time you set foot in a generated structure (village, mineshaft, stronghold, etc.). One waypoint per structure instance — wandering back through the same one later won't add another.
-	autoStructureWaypoints = true
+	autoStructureWaypoints = false
+	#Which waypoint the HUD compass points at. TRACKED = the one you marked "Track" in the waypoint list (nearest if none), NEAREST = always the closest, NEWEST = the waypoint you added most recently in this dimension.
+	#Allowed Values: TRACKED, NEAREST, NEWEST
+	compassTarget = "TRACKED"
 
 [planning]
 	#Show planned build shapes (drawn on the map) as in-world wireframe outlinesSee a build's footprint/height before placing a single real block.

@@ -33,7 +33,7 @@ Ore Processing Page",
     {
       "description": '"Ore proc"',
       "optional": 0b,
-      "task_id": "phoenix_chronicles:ore_processing_task_0_copy_79fa14fa",
+      "task_id": "phoenix_chronicles:ore_processing_task_0_copy_daeef44b",
       "type": "checkmark"
     }
   ],

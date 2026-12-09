@@ -30,7 +30,7 @@ There is no speed difference between §8purified/crushed§r ores, with the only 
       "item_id": "gtceu:lv_thermal_centrifuge",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_6555c981edd818ca_task_0_copy_714662fd",
+      "task_id": "phoenix_chronicles:q_6555c981edd818ca_task_0_copy_d3de5710",
       "type": "item_check"
     }
   ],

@@ -33,7 +33,7 @@ You may know the drill, but do you know the screwdriver?",
       "item_id": "gtceu:uhpic_wafer",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ultra_high_power_integrated_circuit_task_0_copy_6882cdf9",
+      "task_id": "phoenix_chronicles:ultra_high_power_integrated_circuit_task_0_copy_4f8f055f",
       "type": "item_check"
     },
     {
@@ -44,7 +44,7 @@ You may know the drill, but do you know the screwdriver?",
       "item_id": "gtceu:uhpic_chip",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ultra_high_power_integrated_circuit_task_1_copy_cdab04f0",
+      "task_id": "phoenix_chronicles:ultra_high_power_integrated_circuit_task_1_copy_e9673c4f",
       "type": "item_check"
     }
   ],

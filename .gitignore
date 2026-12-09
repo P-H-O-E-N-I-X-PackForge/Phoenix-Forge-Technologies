@@ -72,3 +72,7 @@ config/phoenix_essentials/player_index.json
 config/phoenix_essentials/leaderboards.json
 config/**/*.bak
 config/**/*.tmp
+
+# --- Personal data the game writes into config ---
+config/phoenix_chronicles/seen_quests/
+config/phoenix_core/emi_favorites.json

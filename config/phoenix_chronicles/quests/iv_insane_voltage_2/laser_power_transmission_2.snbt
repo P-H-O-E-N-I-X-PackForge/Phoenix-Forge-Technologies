@@ -42,7 +42,7 @@ Like optical cables, they can only be connected to §eone input and output§r. B
       "item_id": "gtceu:normal_laser_pipe",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:laser_power_transmission_task_0_copy_ad0f862e",
+      "task_id": "phoenix_chronicles:laser_power_transmission_task_0_copy_ba346e04",
       "type": "item_check"
     }
   ],

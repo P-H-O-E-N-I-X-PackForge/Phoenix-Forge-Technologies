@@ -34,7 +34,7 @@ Each quest surrounding this one gives a different machine that has some involvem
     {
       "description": '"I agree to lose my sanity"',
       "optional": 0b,
-      "task_id": "phoenix_chronicles:ore_processing_part_two_task_0_copy_84f90d98",
+      "task_id": "phoenix_chronicles:ore_processing_part_two_task_0_copy_f0c0146b",
       "type": "checkmark"
     }
   ],

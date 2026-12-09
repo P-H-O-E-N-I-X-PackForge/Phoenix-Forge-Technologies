@@ -46,7 +46,7 @@ Keep in mind that GregTech machines are blacklisted from tick acceleration - thi
       "item_id": "gtceu:lv_world_accelerator",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:at_the_speed_of_light_task_0_copy_e2b83c5b",
+      "task_id": "phoenix_chronicles:at_the_speed_of_light_task_0_copy_d001d3c6",
       "type": "item_check"
     }
   ],

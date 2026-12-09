@@ -1,14 +1,22 @@
 {
   "chapter": "STEAM_AGE",
-  "description": "The strongest physical storage options are here! As of now, you can either make the §7wrought iron backpack§r, or the §6bronze chest/barrel§r to store many types of items as you go through the tiers to increase space further.
+  "description": "Right now you have acess to the §6bronze vault§r, the first tier of§6 backpacks§r, §bdrawers§r, and normal §7chests§r.
 
-They both have two upgrade slots with many cool upgrades being obtainable now, or very soon such as the §afeeding upgrade§r, the §amagnet upgrade§r, and the §astack upgrade§r.
+My advice is to use §6backpacks§r for mobile storage, §6vaults§r for mass storage, §bdrawers§r for single item mass storage, and normal §7chests§r for use next to your crafting station.
 
-You can upgrade your chests later in the crafting table, or with an item upgrade by shift right-clicking it on there. So feel free to make as many chests or backpacks and upgrades later.
+§6Backpacks§r have quite a few modules you can add onto them in order to change how they behave.
 
-They also fare really well when being used in tandem with the §3crafting station§r. Moreover, they can be easily and strongly filtered for all manner of automation needs!",
+Some of the most useful ones are auto-feed, crafting, and magnet modules! Be sure to check them out!
+
+:::note Bookwryms
+
+Bookwryms are a bit more complex, if you want to learn more you can watch [this video](https://www.youtube.com/watch?v=jxY91GtNyeU)!
+:::
+
+[img:phoenix_chronicles:textures/custom/image.png,128,128,0]",
+  "icon_item": "phoenixcore:basic_omnipack",
   "id": "early_physical_storage",
-  "parent": "none",
+  "parent": "resources",
   "positionX": 780,
   "positionY": 580,
   "position_is_center": 1b,
@@ -49,21 +57,34 @@ They also fare really well when being used in tandem with the §3crafting statio
       "consume": 0b,
       "count": 1,
       "description": '"Backpack"',
-      "item_id": "minecraft:air",
+      "filter": {
+        "filter_type": "any_of",
+        "filters": [
+          {
+            "filter_type": "exact",
+            "item": "phoenixcore:elite_omnipack"
+          },
+          {
+            "filter_type": "exact",
+            "item": "phoenixcore:advanced_omnipack"
+          },
+          {
+            "filter_type": "exact",
+            "item": "phoenixcore:basic_omnipack"
+          }
+        ]
+      },
       "optional": 0b,
       "sticky": 1b,
       "task_id": "phoenix_chronicles:early_physical_storage_task_0",
-      "type": "item_check"
+      "type": "filter_item"
     },
     {
       "check_ae2_storage": 1b,
       "consume": 0b,
       "count": 1,
-      "description": '"%s%sBronze Chest"',
-      "item_id": "minecraft:air",
-      "nbt_filter": {
-        "woodType": "oak"
-      },
+      "description": '"Bronze Vault"',
+      "item_id": "phoenixcore:large_bronze_vault",
       "optional": 0b,
       "sticky": 1b,
       "task_id": "phoenix_chronicles:early_physical_storage_task_1",

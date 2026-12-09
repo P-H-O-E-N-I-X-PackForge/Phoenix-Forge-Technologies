@@ -33,7 +33,7 @@ Now that you've finished the mod, there's a few things you should do:
     {
       "description": '"Thanks for playing!"',
       "optional": 0b,
-      "task_id": "phoenix_chronicles:the_finale_task_0_copy_61db94e7",
+      "task_id": "phoenix_chronicles:the_finale_task_0_copy_9537ec3d",
       "type": "checkmark"
     }
   ],

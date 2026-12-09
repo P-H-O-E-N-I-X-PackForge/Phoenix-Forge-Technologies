@@ -40,7 +40,7 @@ It can transfer fluids, but has two useful modes:
       "item_id": "gtceu:lv_fluid_regulator",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_47d4545452f05e37_task_0_copy_ef32c67a",
+      "task_id": "phoenix_chronicles:q_47d4545452f05e37_task_0_copy_f0b45dd6",
       "type": "item_check"
     }
   ],

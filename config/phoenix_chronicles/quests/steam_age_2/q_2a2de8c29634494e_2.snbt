@@ -33,7 +33,7 @@ Also, you can make the §aGreenhouse§r soon in MV. An absolute §damazing multi
       "item_id": "minecraft:charcoal",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_2a2de8c29634494e_task_0_copy_9396e89c",
+      "task_id": "phoenix_chronicles:q_2a2de8c29634494e_task_0_copy_74e08da4",
       "type": "item_check"
     }
   ],

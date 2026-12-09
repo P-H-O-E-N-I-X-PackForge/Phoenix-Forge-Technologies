@@ -1,0 +1,101 @@
+{
+  "chapter": "UV_ULTIMATE_VOLTAGE_2_2",
+  "description": "§3UV§r Components are a tad harder than §cZPM§r.
+
+They use lots of §9Tritanium§r and §9Naquadria§r, so make sure your have enough Fusion Reactors, and a fast enough Naquadah Plant.
+
+They also need a lot more §9Computation§r, which means §3Advanced HPCA Components§r are now required!
+
+Computation Needs for early §3UV§r:
+
+- §a32 CWU/t§r: Basic §3UV§r Components and the Network Switch
+- §a48 CWU/t§r: §3UV§r Sensor, Emitter, and Field Generator",
+  "icon_item": "gtceu:uv_electric_motor",
+  "id": "total_euphoria_2_2",
+  "parent": "none",
+  "positionX": 450,
+  "positionY": 450,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_194e_2_2",
+      "required": 1b
+    },
+    {
+      "id": "link_5232_2_2",
+      "required": 1b
+    },
+    {
+      "id": "tritanium_2_2",
+      "required": 1b
+    },
+    {
+      "id": "link_5bb6_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Prepare your Fusion Reactors!",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"UV Electric Motor"',
+      "item_id": "gtceu:uv_electric_motor",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:total_euphoria_task_0_copy_a1d1cef8_copy_00d4b5d5",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"UV Electric Piston"',
+      "item_id": "gtceu:uv_electric_piston",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:total_euphoria_task_1_copy_da9c99be_copy_02556e97",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"UV Electric Pump"',
+      "item_id": "gtceu:uv_electric_pump",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:total_euphoria_task_2_copy_468a9f29_copy_edea2e9b",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"UV Conveyor Module"',
+      "item_id": "gtceu:uv_conveyor_module",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:total_euphoria_task_3_copy_f118056a_copy_d5252614",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"UV Robot Arm"',
+      "item_id": "gtceu:uv_robot_arm",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:total_euphoria_task_4_copy_266f845b_copy_e87c4a40",
+      "type": "item_check"
+    }
+  ],
+  "title": "Total Euphoria",
+  "visibility": "NORMAL"
+}

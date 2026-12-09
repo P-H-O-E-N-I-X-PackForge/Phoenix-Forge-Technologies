@@ -40,7 +40,7 @@ Higher tier Engravers can etch more complex wafers for more efficient Circuits."
       "item_id": "gtceu:mv_laser_engraver",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:laser_engraving_task_0_copy_e156a277",
+      "task_id": "phoenix_chronicles:laser_engraving_task_0_copy_115ca4cc",
       "type": "item_check"
     }
   ],

@@ -31,7 +31,7 @@ HPCAs cannot connect to §3Network Switches§r by default, and each connected HP
       "item_id": "gtceu:network_switch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:network_switch_task_0_copy_4549bd0a",
+      "task_id": "phoenix_chronicles:network_switch_task_0_copy_bee2e676",
       "type": "item_check"
     }
   ],

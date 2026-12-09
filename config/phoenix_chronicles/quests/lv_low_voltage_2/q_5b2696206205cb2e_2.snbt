@@ -44,7 +44,7 @@ The §3Basic Extractor§r gains Fluid capabilities, which enables §aFluid Extra
       "item_id": "gtceu:lv_extractor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_5b2696206205cb2e_task_0_copy_3143ac40",
+      "task_id": "phoenix_chronicles:q_5b2696206205cb2e_task_0_copy_c800fbff",
       "type": "item_check"
     }
   ],

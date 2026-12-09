@@ -47,7 +47,7 @@ Don't go too crazy!
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:building_resources_task_0_copy_ceb6ffac",
+      "task_id": "phoenix_chronicles:building_resources_task_0_copy_f8546aae",
       "type": "item_check"
     }
   ],

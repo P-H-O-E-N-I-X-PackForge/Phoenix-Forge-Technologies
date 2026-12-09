@@ -1,18 +1,32 @@
 {
   "chapter": "GENESIS",
-  "description": "§bShift Right-Clicking§r a multiblock controller without anything in hand shows a §a3D preview§r of its structure. Doing the same while holding a §eTerminal§r will §2automatically build§r the multiblock.
+  "description": "§l§6Shift-Right-Clicking§r a multiblock controller without anything in hand shows a §a3D preview§r of its structure. 
+Doing the same while holding a §eTerminal§r will §2automatically build§r the multiblock.
+Checking the usages of a multiblock in **EMI** will open a multiblock preview for you as well!
 
-§cImportant Tip for Terminal Building§r: Keep your input/output buses and hatches in your AE2 system (or other storage). The terminal builds based on the JEI preview, which might place your I/O in unwanted locations. Attach them after the multiblock is formed.
+[img:phoenix_chronicles:textures/custom/in-world-mb-preview.png,128,128,0]
 
-Check the §dMultiblock Dilemmas§r quest page for a list of available multiblocks. Happy building!
+You can also §b§lRight-Click§r on controller with terminal then §b§lRight-Click§r in air to customize how the terminal will actually build the multiblock.
 
-§bShift Right-Click§r a machine to §aCOPY§r its settings (like program and outputs). Then, simply §aRight-Click§r another machine to §2PASTE§r those settings.
+[img:phoenix_chronicles:textures/custom/terminal_ui.png,128,128,0]
 
-This is incredibly useful for setting up complex systems quickly without manual configuration!",
+You can:
+- Change the block placement.
+- See how it looks formed adn unformed.
+- Change its substructure if it has one.
+- Turn on the grid to get an idea on footprint.
+- Mirror/rotate the structure.
+
+:::tip AE2 Integration
+You can connect your terminal to AE2 by §b§lRight-Clicking§r into a wireless access point.
+:::
+
+
+Check the §dMultiblock Dilemmas§r quest page for a list of available multiblocks. Happy building!",
   "icon_item": "gtceu:rotary_hearth_furnace",
   "id": "multiblocking.",
   "node_size_px": 48,
-  "parent": "none",
+  "parent": "phoenix_forge_technologies",
   "positionX": 448,
   "positionY": 96,
   "position_is_center": 1b,
@@ -26,6 +40,7 @@ This is incredibly useful for setting up complex systems quickly without manual 
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "shape": "SQUARE",
+  "subtitle": "Better than singleblocks.",
   "tasks": [
     {
       "body": "",

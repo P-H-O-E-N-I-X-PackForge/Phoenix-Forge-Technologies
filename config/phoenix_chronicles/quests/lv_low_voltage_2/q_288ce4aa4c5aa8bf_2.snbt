@@ -33,7 +33,7 @@ They can also accept various §9Item Filters§r.",
       "item_id": "gtceu:lv_conveyor_module",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_288ce4aa4c5aa8bf_task_0_copy_bdfa8992",
+      "task_id": "phoenix_chronicles:q_288ce4aa4c5aa8bf_task_0_copy_36db568d",
       "type": "item_check"
     }
   ],

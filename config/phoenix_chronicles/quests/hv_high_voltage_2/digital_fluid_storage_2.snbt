@@ -33,7 +33,7 @@ You may want to §4format§r Fluid Storage Cells to certain types to prevent the
       "item_id": "ae2:fluid_cell_housing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:digital_fluid_storage_task_0_copy_bb6d7ae2",
+      "task_id": "phoenix_chronicles:digital_fluid_storage_task_0_copy_ad51ac40",
       "type": "item_check"
     }
   ],

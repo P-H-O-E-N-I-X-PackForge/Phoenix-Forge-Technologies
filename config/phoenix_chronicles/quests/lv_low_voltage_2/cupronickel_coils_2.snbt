@@ -47,7 +47,7 @@ The Cupronickel Coils will allow the EBF to perform recipes up to §d1,800K§r (
       "item_id": "gtceu:cupronickel_coil_block",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:cupronickel_coils_task_0_copy_7d700a13",
+      "task_id": "phoenix_chronicles:cupronickel_coils_task_0_copy_7ad0d325",
       "type": "item_check"
     }
   ],

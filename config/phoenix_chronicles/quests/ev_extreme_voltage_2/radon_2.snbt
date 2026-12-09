@@ -43,7 +43,7 @@ Input some §aUranium§r, loop back the §dPlutonium§r using a §3Electric Furn
       "required": 8,
       "sticky": 1b,
       "tag": "forge:ingots/plutonium",
-      "task_id": "phoenix_chronicles:radon_task_0_copy_1b1d84a1",
+      "task_id": "phoenix_chronicles:radon_task_0_copy_47aae3df",
       "type": "tag_item"
     },
     {
@@ -54,7 +54,7 @@ Input some §aUranium§r, loop back the §dPlutonium§r using a §3Electric Furn
       "item_id": "gtceu:radon_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:radon_task_1_copy_be623e62",
+      "task_id": "phoenix_chronicles:radon_task_1_copy_4e1b233b",
       "type": "item_check"
     }
   ],

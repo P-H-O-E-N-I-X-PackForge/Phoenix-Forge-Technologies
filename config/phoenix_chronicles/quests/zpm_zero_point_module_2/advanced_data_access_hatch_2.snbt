@@ -29,7 +29,7 @@ Don't forget that this hatch requires a §9Data Orb§r for research.",
       "item_id": "gtceu:advanced_data_access_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:advanced_data_access_hatch_task_0_copy_bed8a29e",
+      "task_id": "phoenix_chronicles:advanced_data_access_hatch_task_0_copy_3702b609",
       "type": "item_check"
     }
   ],

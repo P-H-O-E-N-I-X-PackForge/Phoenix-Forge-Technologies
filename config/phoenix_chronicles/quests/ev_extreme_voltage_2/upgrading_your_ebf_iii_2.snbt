@@ -33,7 +33,7 @@ This is extremely useful for Multiblock generators, or boosting your GCYM machin
       "item_id": "gtceu:ev_energy_input_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:upgrading_your_ebf_iii_task_0_copy_afd977ba",
+      "task_id": "phoenix_chronicles:upgrading_your_ebf_iii_task_0_copy_55fa906f",
       "type": "item_check"
     }
   ],

@@ -31,7 +31,7 @@
       "item_id": "gtceu:uranium_triplatinum_double_wire",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ev_superconductors_task_0_copy_b89104a1",
+      "task_id": "phoenix_chronicles:ev_superconductors_task_0_copy_8929d98a",
       "type": "item_check"
     },
     {
@@ -42,7 +42,7 @@
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ev_superconductors_task_1_copy_af709200",
+      "task_id": "phoenix_chronicles:ev_superconductors_task_1_copy_3c7a1765",
       "type": "item_check"
     }
   ],

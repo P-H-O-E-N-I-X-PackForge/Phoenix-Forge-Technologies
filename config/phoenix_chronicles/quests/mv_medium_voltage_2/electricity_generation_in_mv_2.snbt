@@ -46,7 +46,7 @@ If you stick to §9Steam§r for your Power generation, you'll probably need a co
       "item_id": "gtceu:mv_steam_turbine",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:electricity_generation_in_mv_task_0_copy_c72d7243",
+      "task_id": "phoenix_chronicles:electricity_generation_in_mv_task_0_copy_8de60984",
       "type": "item_check"
     }
   ],

@@ -82,7 +82,7 @@ You will be granted either Calcium or Lithium as a byproduct - it's on the house
       "item_id": "gtceu:tungsten_dust",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:tungsten_chain_task_0_copy_140824c1",
+      "task_id": "phoenix_chronicles:tungsten_chain_task_0_copy_ba66aa4d",
       "type": "item_check"
     }
   ],

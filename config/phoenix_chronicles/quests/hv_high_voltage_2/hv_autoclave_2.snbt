@@ -41,7 +41,7 @@ This unlocks unique Batteries that are §6far superior§r to their standard coun
       "item_id": "gtceu:hv_autoclave",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:hv_autoclave_task_0_copy_92658a5d",
+      "task_id": "phoenix_chronicles:hv_autoclave_task_0_copy_0dc39aa7",
       "type": "item_check"
     }
   ],

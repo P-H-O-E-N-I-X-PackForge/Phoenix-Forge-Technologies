@@ -29,7 +29,7 @@ Place this on the side of a machine to give it §616 buckets§o§r§r of Water e
       "item_id": "gtceu:infinite_water_cover",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:infinite_water_task_0_copy_86caf11a",
+      "task_id": "phoenix_chronicles:infinite_water_task_0_copy_9bf6849a",
       "type": "item_check"
     }
   ],

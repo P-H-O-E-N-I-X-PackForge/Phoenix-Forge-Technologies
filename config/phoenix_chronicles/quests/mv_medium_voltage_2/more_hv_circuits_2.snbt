@@ -41,7 +41,7 @@ You should now be §aready to move on§r to the HV Chapter, unless you're yet to
       "item_id": "gtceu:micro_processor_assembly",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:more_hv_circuits_task_0_copy_9ec2f5c8",
+      "task_id": "phoenix_chronicles:more_hv_circuits_task_0_copy_4032eb03",
       "type": "item_check"
     }
   ],

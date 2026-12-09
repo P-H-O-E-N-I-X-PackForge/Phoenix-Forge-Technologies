@@ -1,11 +1,17 @@
 {
   "chapter": "GENESIS",
-  "description": "ae2
-drums/supertanks
-crates/supercrates
-functional storage
-ars neauvo bookwryms
-",
+  "description": 'There are a few storage options as you progress through the tiers!
+
+Below is a small table explaining when you first unlock them.
+
+| Mod                  | Tier Unlocked | Is it temporary?                                              |
+|----------------------|---------------|---------------------------------------------------------------|
+| GT Drums/Crates      | Pre-Steam     | No, they always have upgrades.                                |
+| Drawers              | Steam         | Eventual tps concern, can keep for a decently long while.     |
+| Greg Vaults          | LV            | Good solid earlygame option, but is beat by AE2 in every way. |
+| GregPacks            | LV            | Always useful for carrying stuff around.                      |
+| Ars Neauvo Bookwryms | Pre-Steam     | Decent super earlygame system if you absolutely must have "digital" storage |
+| Ofc, AE2             | MV            | No lol, It\'s freaking AE2 baby.                               |',
   "icon_item": "functionalstorage:oak_1",
   "id": "drawers",
   "parent": "none",

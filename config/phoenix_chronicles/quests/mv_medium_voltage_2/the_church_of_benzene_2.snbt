@@ -35,7 +35,7 @@ In general, it is better to prioritize placing down more machines (§dparallelis
     {
       "description": '"Benzene"',
       "optional": 0b,
-      "task_id": "phoenix_chronicles:the_church_of_benzene_task_0_copy_082a1a59",
+      "task_id": "phoenix_chronicles:the_church_of_benzene_task_0_copy_a4740afc",
       "type": "checkmark"
     }
   ],

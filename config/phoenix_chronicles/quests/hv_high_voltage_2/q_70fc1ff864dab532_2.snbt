@@ -61,7 +61,7 @@ Being a §anear-perfect choice§r, you decide to use it. This allows you to almo
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_70fc1ff864dab532_task_0_copy_1389604a",
+      "task_id": "phoenix_chronicles:q_70fc1ff864dab532_task_0_copy_381ac22d",
       "type": "item_check"
     },
     {
@@ -72,7 +72,7 @@ Being a §anear-perfect choice§r, you decide to use it. This allows you to almo
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_70fc1ff864dab532_task_1_copy_ea551e81",
+      "task_id": "phoenix_chronicles:q_70fc1ff864dab532_task_1_copy_192452cf",
       "type": "item_check"
     },
     {
@@ -83,7 +83,7 @@ Being a §anear-perfect choice§r, you decide to use it. This allows you to almo
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_70fc1ff864dab532_task_2_copy_8e1986c7",
+      "task_id": "phoenix_chronicles:q_70fc1ff864dab532_task_2_copy_39ec9976",
       "type": "item_check"
     },
     {
@@ -94,7 +94,7 @@ Being a §anear-perfect choice§r, you decide to use it. This allows you to almo
       "item_id": "phoenixcore:fissile_reaction_safe_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_70fc1ff864dab532_task_3_copy_e5a4e0af",
+      "task_id": "phoenix_chronicles:q_70fc1ff864dab532_task_3_copy_72333603",
       "type": "item_check"
     },
     {
@@ -105,7 +105,7 @@ Being a §anear-perfect choice§r, you decide to use it. This allows you to almo
       "item_id": "phoenixcore:fissile_heat_safe_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_70fc1ff864dab532_task_4_copy_ccff95b9",
+      "task_id": "phoenix_chronicles:q_70fc1ff864dab532_task_4_copy_fb2d84c9",
       "type": "item_check"
     },
     {
@@ -116,7 +116,7 @@ Being a §anear-perfect choice§r, you decide to use it. This allows you to almo
       "item_id": "minecraft:tinted_glass",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_70fc1ff864dab532_task_5_copy_99350513",
+      "task_id": "phoenix_chronicles:q_70fc1ff864dab532_task_5_copy_f6155d57",
       "type": "item_check"
     },
     {
@@ -127,7 +127,7 @@ Being a §anear-perfect choice§r, you decide to use it. This allows you to almo
       "item_id": "gtceu:kanthal_coil_block",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_70fc1ff864dab532_task_6_copy_40a494bb",
+      "task_id": "phoenix_chronicles:q_70fc1ff864dab532_task_6_copy_75378079",
       "type": "item_check"
     },
     {
@@ -138,7 +138,7 @@ Being a §anear-perfect choice§r, you decide to use it. This allows you to almo
       "item_id": "gtceu:auto_maintenance_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_70fc1ff864dab532_task_7_copy_36323adb",
+      "task_id": "phoenix_chronicles:q_70fc1ff864dab532_task_7_copy_053aa221",
       "type": "item_check"
     }
   ],

@@ -35,7 +35,7 @@ This will be used when you get to §5EV§r.
       "item_id": "gtceu:micro_processor_mainframe",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:mainframes_first_iv_circuits_task_0_copy_cd4eda68",
+      "task_id": "phoenix_chronicles:mainframes_first_iv_circuits_task_0_copy_c95f28a7",
       "type": "item_check"
     }
   ],

@@ -50,7 +50,7 @@ Make sure to scrutinise every step of the chain. Some recipes are much more effi
       "item_id": "gtceu:sterilized_growth_medium_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:sterilized_growth_medium_task_0_copy_309905fd",
+      "task_id": "phoenix_chronicles:sterilized_growth_medium_task_0_copy_d8735370",
       "type": "item_check"
     }
   ],

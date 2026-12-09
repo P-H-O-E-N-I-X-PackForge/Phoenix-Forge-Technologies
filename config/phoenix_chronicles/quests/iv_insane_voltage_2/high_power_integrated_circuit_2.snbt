@@ -50,7 +50,7 @@ If you wish to automate your LCR with patterns, circle back to the P2P Tunnel Qu
       "item_id": "gtceu:hpic_chip",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:high_power_integrated_circuit_task_0_copy_feb5fc32",
+      "task_id": "phoenix_chronicles:high_power_integrated_circuit_task_0_copy_2305904d",
       "type": "item_check"
     }
   ],

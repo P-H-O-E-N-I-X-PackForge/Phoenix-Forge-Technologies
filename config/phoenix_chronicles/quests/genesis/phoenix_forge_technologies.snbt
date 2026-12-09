@@ -1,13 +1,46 @@
 {
   "chapter": "GENESIS",
-  "description": "A §aGTCEU Modern§r pack focused on adding cool new machines and progression beyond base §bUHV§r. With a theme of §6reclamation of what once was lost§r, you'll journey through many tiers, starting by wading through §3LV§r and ultimately becoming a multiversal power in §5MAX§r voltage.
+  "description": "**Phoenix Forge Technologies** (or **PFT** for short) is a §6GT modpack§r focused on doing things in a different way.
+:::note More info
+(Make sure to scroll to read the rest!)
+:::
 
-Be sure to check out the other sections of this quest page to learn §ehow to get started!§r
 
-The early game is intended to be mostly §aeasy§r. To that end, rubber can be made like any other plate using hammers, and steam production has been §2significantly buffed§r.
+The §bworldgen§r, the §6puzzles§r, the §binfluences§r, and the §6friends§r we made: all of these come together to make PFT what it is. 
+
+If you didn't read the §6screens in the starting dimension§r; no worries!
+You can get that information in this *Questbook*.
 
 
----",
+We have spent over §b2 years§r on the pack so far and we aren't *stopping anytime soon*!
+A lot of the mods used in **PFT** are made by us so please do report any bugs you see!
+
+
+---
+
+
+### What makes PFT unique?
+**PFT**§r is an intermediate pack with a reconstruction of quite a few base gt lines and changes to progression and research.
+It also has its own custom system called {#7F00FF}Conflux of Research§r that is responsible for the §6worldgen§r and §bresearch§r changes.
+
+A lot of work has been put into it and it is at the core of what makes PFT unique so we hope you enjoy it as you progress. 
+
+
+---
+
+
+:::note New GT Player Packs
+While we would be quite happy with you playing PFT and being part of the community, the community pack and Monifactory are good packs to learn as a
+player new to GT.
+:::
+
+
+
+Hope you enjoy PFT!
+
+:::tip Grabbing More Info
+PS. Be sure to read the other quests in this chapter and play around with the buttons in the top left in your inventory.
+:::",
   "icon_texture": "phoenixcore:textures/item/pft_icon.png",
   "id": "phoenix_forge_technologies",
   "node_size_px": 150,
@@ -77,15 +110,6 @@ The early game is intended to be mostly §aeasy§r. To that end, rubber can be m
           "ToolSpeed": 6.4f
         },
         "HideFlags": 2
-      },
-      "push_to_ae2": 1b,
-      "type": "item"
-    },
-    {
-      "count": 1,
-      "item_id": "gtceu:prospector.hv",
-      "nbt": {
-        "Charge": 1600000L
       },
       "push_to_ae2": 1b,
       "type": "item"

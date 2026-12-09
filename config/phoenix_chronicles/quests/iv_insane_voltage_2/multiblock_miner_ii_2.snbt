@@ -36,7 +36,7 @@ It's an optional upgrade - one you might not even need!",
       "item_id": "gtceu:iv_large_miner",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:multiblock_miner_ii_task_0_copy_36480351",
+      "task_id": "phoenix_chronicles:multiblock_miner_ii_task_0_copy_97fd36a0",
       "type": "item_check"
     }
   ],

@@ -19,22 +19,22 @@ all our stuff needs tooltips, list here:
 
 
 
-genesis quests
-basic explain what pft is/it's big differences
+gensis quests
+
+
+---
+
+update mods quest (phantasia, solaris, continuum,excavate, guild, essentials)
+update main pft quest
+update gt mutiblock basics quest (multiblock preview, emi preview, terminal)
+update managing land quest
+update toolbelt quest (toolbelt gregpacks module)
 update tips and tricks quest
+update storage options quest (gregpacks, gregvaults, functional storage, crafting station)
 update external links quest (include our wiki)
-update terminal quest
-explain storage (gregpacks, gregvaults, functional storage, crafting station)
-explain gt basics (multiblock preview, reading gt emi recipes, amps, voltage, explosions)
-explain emi (how to read/use emi)
-update discord quest (update link, remove moni, give invite link to sog)
-Explain major mods and link to a page explaining all mods. (this includes phantasia, solaris, continuum, excavate, guild, essentials (home quest is excluded 
-but claiming/chunkloading does need explained here),
-chronicles, etc)
+update lore quest (it says nothing bout conflux)
 Explain the non unique to disipline aspects of conflux and explain why it even exists. (very basic explanation of the disiplines, 
 why conflux exists, how to view the research tree)
-update noob traps quest
-update lore quest
 
 early ages quests
 
@@ -45,8 +45,22 @@ explain how that specfic disipline of conflux behaves
 exploring tips and tricks (disipline depdent)
 write quests about using ars and getting to the leap glyph/research other forms of ars movement (tips quest)
 
+these quests need updated
+exploration quest
+buying resources quest
+wood quest
+early physical storage
+dormant ember
+resources
+no place like home
+fiery bronze
 
+conflux woods need to be burnable into charcoal (look for other uses smth like oak has to see if we are missing anything)
 temp tooltip line for feather that says shop is currently being worked on 
+
+note to self, eventually kill moni steel, even if just in phoenix
+
+these need rewritten either cause inaccurate or need to mentoin conflux
 
 
 

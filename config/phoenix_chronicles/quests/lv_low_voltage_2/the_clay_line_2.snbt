@@ -33,7 +33,7 @@ You should use the Sodium and/or Lithium to make some §6MV Batteries§r.",
       "item_id": "minecraft:clay_ball",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:the_clay_line_task_0_copy_5d15717f",
+      "task_id": "phoenix_chronicles:the_clay_line_task_0_copy_37100c72",
       "type": "item_check"
     }
   ],

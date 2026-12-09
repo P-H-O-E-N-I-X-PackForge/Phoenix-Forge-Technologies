@@ -55,13 +55,13 @@ This suggested drill is with a Diamond tip, which might be the best material for
       },
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:oh_yeah_we_drillin_task_0_copy_c27cbfc7",
+      "task_id": "phoenix_chronicles:oh_yeah_we_drillin_task_0_copy_5506e5c8",
       "type": "item_check"
     },
     {
       "description": '"Complete Checkmark"',
       "optional": 0b,
-      "task_id": "phoenix_chronicles:oh_yeah_we_drillin_task_1_copy_b3046052",
+      "task_id": "phoenix_chronicles:oh_yeah_we_drillin_task_1_copy_b819b9c8",
       "type": "checkmark"
     }
   ],

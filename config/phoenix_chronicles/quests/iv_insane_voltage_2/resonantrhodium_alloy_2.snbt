@@ -45,7 +45,7 @@ If your power generation relies on fission, you can soon make the first breeder 
       "item_id": "phoenixcore:resonant_rhodium_alloy_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:resonantrhodium_alloy_task_0_copy_63412268",
+      "task_id": "phoenix_chronicles:resonantrhodium_alloy_task_0_copy_ab0666ae",
       "type": "item_check"
     }
   ],

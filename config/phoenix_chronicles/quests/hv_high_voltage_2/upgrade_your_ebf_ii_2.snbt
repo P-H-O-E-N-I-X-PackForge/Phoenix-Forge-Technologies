@@ -39,7 +39,7 @@ You'll need to upgrade your EBF with §32 Energy Hatches§r to obtain §eNichrom
       "item_id": "gtceu:lpic_chip",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:upgrade_your_ebf_ii_task_0_copy_eda3346a",
+      "task_id": "phoenix_chronicles:upgrade_your_ebf_ii_task_0_copy_083122e4",
       "type": "item_check"
     },
     {
@@ -50,7 +50,7 @@ You'll need to upgrade your EBF with §32 Energy Hatches§r to obtain §eNichrom
       "item_id": "gtceu:sodium_potassium_bucket",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:upgrade_your_ebf_ii_task_1_copy_4d330299",
+      "task_id": "phoenix_chronicles:upgrade_your_ebf_ii_task_1_copy_ebd866cd",
       "type": "item_check"
     },
     {
@@ -61,7 +61,7 @@ You'll need to upgrade your EBF with §32 Energy Hatches§r to obtain §eNichrom
       "item_id": "gtceu:hv_energy_input_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:upgrade_your_ebf_ii_task_2_copy_e298e607",
+      "task_id": "phoenix_chronicles:upgrade_your_ebf_ii_task_2_copy_13fc6010",
       "type": "item_check"
     }
   ],

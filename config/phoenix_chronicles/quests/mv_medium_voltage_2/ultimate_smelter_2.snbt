@@ -45,7 +45,7 @@ And even better - higher tier §3Coils§r increase the amount of items it can sm
       "item_id": "gtceu:multi_smelter",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ultimate_smelter_task_0_copy_2582444a",
+      "task_id": "phoenix_chronicles:ultimate_smelter_task_0_copy_3c2a4dec",
       "type": "item_check"
     }
   ],

@@ -28,7 +28,7 @@ The crafting ratio is in your favour, so you'll likely have more §eparallel aut
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:dense_coprocessors_task_0_copy_bdb914f1",
+      "task_id": "phoenix_chronicles:dense_coprocessors_task_0_copy_e3c43afe",
       "type": "item_check"
     }
   ],

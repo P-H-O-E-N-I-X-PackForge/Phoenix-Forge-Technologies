@@ -45,7 +45,7 @@ The first thing you should make with these is a §3MV Circuit Assembler§r to un
       "item_id": "gtceu:advanced_integrated_circuit",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:first_hv_circuits_task_0_copy_83ba06c5",
+      "task_id": "phoenix_chronicles:first_hv_circuits_task_0_copy_4cc4d43e",
       "type": "item_check"
     }
   ],

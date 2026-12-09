@@ -52,7 +52,7 @@ Obtaining §eany§r Voiding Cover will complete this Quest.",
       "item_id": "gtceu:fluid_voiding_cover",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:voiding_covers_task_0_copy_683cfb2a",
+      "task_id": "phoenix_chronicles:voiding_covers_task_0_copy_820a49a7",
       "type": "item_check"
     }
   ],

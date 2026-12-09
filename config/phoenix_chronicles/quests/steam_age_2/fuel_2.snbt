@@ -39,7 +39,7 @@
       "required": 8,
       "sticky": 1b,
       "tag": "minecraft:coals",
-      "task_id": "phoenix_chronicles:fuel_task_0_copy_21a73299",
+      "task_id": "phoenix_chronicles:fuel_task_0_copy_75ccd10c",
       "type": "tag_item"
     },
     {
@@ -48,7 +48,7 @@
       "required": 8,
       "sticky": 1b,
       "tag": "minecraft:logs_that_burn",
-      "task_id": "phoenix_chronicles:fuel_task_1_copy_9e1e27eb",
+      "task_id": "phoenix_chronicles:fuel_task_1_copy_ef961490",
       "type": "tag_item"
     }
   ],

@@ -49,7 +49,7 @@
       "item_id": "gtceu:hydrofluoric_acid_bucket",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:polytetrafluoroethylene_task_0_copy_8e59e27a",
+      "task_id": "phoenix_chronicles:polytetrafluoroethylene_task_0_copy_ce8354a1",
       "type": "item_check"
     },
     {
@@ -60,7 +60,7 @@
       "item_id": "gtceu:chloroform_bucket",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:polytetrafluoroethylene_task_1_copy_db102307",
+      "task_id": "phoenix_chronicles:polytetrafluoroethylene_task_1_copy_2fa0e983",
       "type": "item_check"
     },
     {
@@ -71,7 +71,7 @@
       "item_id": "gtceu:polytetrafluoroethylene_plate",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:polytetrafluoroethylene_task_2_copy_5c66d18e",
+      "task_id": "phoenix_chronicles:polytetrafluoroethylene_task_2_copy_34f386f6",
       "type": "item_check"
     }
   ],

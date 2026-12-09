@@ -1,8 +1,14 @@
 {
   "chapter": "STEAM_AGE",
-  "description": 'So, you have a bit of a hard time finding §ararer ores, trees, or perhaps mobs§r?
-§lNot an issue!§r Just spend these §4feathers§r you find on your travels to "buy" §8ores§r, §1spawn eggs§r, and §2saplings§r! Just whack them in a crafting table and explore the possibilties!
-One word thou: §c§lDon\'t Hoard§r§r. They won\'t help you if you never use them.',
+  "description": "So, you have a bit of a hard time finding §aresources§r, {#895129}wood{reset} types, or §2mobs§r?
+Not to worry! Those cheeky little *§cfeathers*§r you've been getting from quests can help you out.
+
+However, I have one more thing to say. Don't **§4Hoard§r** them, they won't serve you well *just sitting* in your§a pocket§r.
+
+:::note Opening the Shop
+You can open the shop by either typing /phoenixshop or **§bShift-Right-Clicking§r** on a feather in hand.
+:::
+",
   "icon_item": "phoenixcore:phoenix_feather",
   "id": "buying_resources",
   "parent": "none",

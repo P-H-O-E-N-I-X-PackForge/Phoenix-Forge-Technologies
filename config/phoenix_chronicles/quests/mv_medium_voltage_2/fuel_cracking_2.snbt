@@ -38,7 +38,7 @@ Once in §6HV§r, you'll have the option to do this recipe in the §3Cracking Un
       "item_id": "gtceu:severely_steam_cracked_naphtha_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:fuel_cracking_task_0_copy_a3765610",
+      "task_id": "phoenix_chronicles:fuel_cracking_task_0_copy_ff544c17",
       "type": "item_check"
     }
   ],

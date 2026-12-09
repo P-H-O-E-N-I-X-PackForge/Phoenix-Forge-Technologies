@@ -31,7 +31,7 @@ It can accept a §9Fluid Filter§r.",
       "item_id": "gtceu:lv_electric_pump",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_2f7617c0c4b330de_task_0_copy_ee24f391",
+      "task_id": "phoenix_chronicles:q_2f7617c0c4b330de_task_0_copy_1a273c98",
       "type": "item_check"
     }
   ],

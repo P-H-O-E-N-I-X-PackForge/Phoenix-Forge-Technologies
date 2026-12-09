@@ -1,0 +1,60 @@
+{
+  "chapter": "IV_INSANE_VOLTAGE_2_2",
+  "description": "The §aLarge Tungstensteel Boiler§r is the final Steam Boiler. It's even more efficient than the previous ones, and produces more steam.
+
+This thing is §la colossal noob trap§r, and you should §4ABSOLUTELY§r use something else. §cDon't§r make this, it's not good, not even as a meme! Steam §4doesn't§r scale beyond this point, and this boiler will likely be §3removed§r in the future.
+
+§eNote§r: This quest can be skipped §7(for completion progress)§r by clicking the Checkmark. You do not have to actually craft one.
+
+§l§3Lore:§r§o No one makes these in GT5u either... y'know, almost makes you feel sorry for the poor boiler.",
+  "icon_item": "gtceu:tungstensteel_large_boiler",
+  "id": "worst_combustion_2_2",
+  "parent": "none",
+  "positionX": 270,
+  "positionY": 623,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_0502_2_2",
+      "required": 1b
+    },
+    {
+      "id": "mainframes_first_iv_circuits_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 3,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Good luck fueling this, lmao",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Large Tungstensteel Boiler"',
+      "item_id": "gtceu:tungstensteel_large_boiler",
+      "optional": 1b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:worst_combustion_task_0_copy_0a96cb5f_copy_07e47262",
+      "type": "item_check"
+    },
+    {
+      "description": '"Yup, totally crafted one."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:worst_combustion_task_1_copy_0e5f9cb8_copy_6cab2ec4",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Worst Combustion",
+  "visibility": "NORMAL"
+}

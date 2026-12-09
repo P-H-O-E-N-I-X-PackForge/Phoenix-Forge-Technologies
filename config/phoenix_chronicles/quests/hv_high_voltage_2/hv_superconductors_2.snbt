@@ -30,7 +30,7 @@ Superconductors are still required to craft §aField Generators§r.",
       "item_id": "gtceu:mercury_barium_calcium_cuprate_single_wire",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:hv_superconductors_task_0_copy_c5ecf24f",
+      "task_id": "phoenix_chronicles:hv_superconductors_task_0_copy_b9962697",
       "type": "item_check"
     },
     {
@@ -41,7 +41,7 @@ Superconductors are still required to craft §aField Generators§r.",
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:hv_superconductors_task_1_copy_f12f6056",
+      "task_id": "phoenix_chronicles:hv_superconductors_task_1_copy_484907e1",
       "type": "item_check"
     }
   ],

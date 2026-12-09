@@ -33,7 +33,7 @@ Last of all, if you haven't noticed, you can loop the §dSalt Water§r byproduct
       "item_id": "gtceu:epichlorohydrin_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:epichlorohydrin_task_0_copy_bf43dd50",
+      "task_id": "phoenix_chronicles:epichlorohydrin_task_0_copy_16c58031",
       "type": "item_check"
     }
   ],

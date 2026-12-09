@@ -33,7 +33,7 @@ They use lots of §9Osmiridium§r, so make sure your platinum refining process i
       "item_id": "gtceu:zpm_electric_motor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:absolute_elation_task_0_copy_d959bf71",
+      "task_id": "phoenix_chronicles:absolute_elation_task_0_copy_fb205638",
       "type": "item_check"
     },
     {
@@ -44,7 +44,7 @@ They use lots of §9Osmiridium§r, so make sure your platinum refining process i
       "item_id": "gtceu:zpm_electric_piston",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:absolute_elation_task_1_copy_d91167f5",
+      "task_id": "phoenix_chronicles:absolute_elation_task_1_copy_f8e3ca10",
       "type": "item_check"
     },
     {
@@ -55,7 +55,7 @@ They use lots of §9Osmiridium§r, so make sure your platinum refining process i
       "item_id": "gtceu:zpm_electric_pump",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:absolute_elation_task_2_copy_c565ff22",
+      "task_id": "phoenix_chronicles:absolute_elation_task_2_copy_3d527f32",
       "type": "item_check"
     },
     {
@@ -66,7 +66,7 @@ They use lots of §9Osmiridium§r, so make sure your platinum refining process i
       "item_id": "gtceu:zpm_conveyor_module",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:absolute_elation_task_3_copy_904f8fd6",
+      "task_id": "phoenix_chronicles:absolute_elation_task_3_copy_e80984b5",
       "type": "item_check"
     },
     {
@@ -77,7 +77,7 @@ They use lots of §9Osmiridium§r, so make sure your platinum refining process i
       "item_id": "gtceu:zpm_robot_arm",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:absolute_elation_task_4_copy_ed27aad0",
+      "task_id": "phoenix_chronicles:absolute_elation_task_4_copy_442d4a97",
       "type": "item_check"
     },
     {
@@ -88,7 +88,7 @@ They use lots of §9Osmiridium§r, so make sure your platinum refining process i
       "item_id": "gtceu:zpm_sensor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:absolute_elation_task_5_copy_5f74ab09",
+      "task_id": "phoenix_chronicles:absolute_elation_task_5_copy_79fd1bff",
       "type": "item_check"
     },
     {
@@ -99,7 +99,7 @@ They use lots of §9Osmiridium§r, so make sure your platinum refining process i
       "item_id": "gtceu:zpm_emitter",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:absolute_elation_task_6_copy_deab3434",
+      "task_id": "phoenix_chronicles:absolute_elation_task_6_copy_ef196d3f",
       "type": "item_check"
     }
   ],

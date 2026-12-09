@@ -43,7 +43,7 @@ To harness the cataclysmic power of the 6144 EU/t output, you'll need a §34A EV
       "item_id": "gtceu:large_combustion_engine",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:large_combustion_task_0_copy_c4eacf50",
+      "task_id": "phoenix_chronicles:large_combustion_task_0_copy_d14daef2",
       "type": "item_check"
     },
     {
@@ -54,7 +54,7 @@ To harness the cataclysmic power of the 6144 EU/t output, you'll need a §34A EV
       "item_id": "gtceu:ev_energy_output_hatch",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:large_combustion_task_1_copy_0e807335",
+      "task_id": "phoenix_chronicles:large_combustion_task_1_copy_32600ead",
       "type": "item_check"
     }
   ],

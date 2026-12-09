@@ -31,7 +31,7 @@ Using an bronze base you make the steam transfer into a chamber outputting heat 
       "item_id": "phoenixcore:steam_foundry",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3ac1e101ef831c8d_task_0_copy_ea449b14",
+      "task_id": "phoenix_chronicles:q_3ac1e101ef831c8d_task_0_copy_e938ceba",
       "type": "item_check"
     },
     {
@@ -42,7 +42,7 @@ Using an bronze base you make the steam transfer into a chamber outputting heat 
       "item_id": "gtceu:steam_machine_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3ac1e101ef831c8d_task_1_copy_677d35ac",
+      "task_id": "phoenix_chronicles:q_3ac1e101ef831c8d_task_1_copy_69de4fe5",
       "type": "item_check"
     },
     {
@@ -53,7 +53,7 @@ Using an bronze base you make the steam transfer into a chamber outputting heat 
       "item_id": "gtceu:bronze_firebox_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3ac1e101ef831c8d_task_2_copy_79c760c0",
+      "task_id": "phoenix_chronicles:q_3ac1e101ef831c8d_task_2_copy_f99ec48e",
       "type": "item_check"
     },
     {
@@ -64,7 +64,7 @@ Using an bronze base you make the steam transfer into a chamber outputting heat 
       "item_id": "gtceu:steam_input_bus",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3ac1e101ef831c8d_task_3_copy_2e8f740a",
+      "task_id": "phoenix_chronicles:q_3ac1e101ef831c8d_task_3_copy_75facdd6",
       "type": "item_check"
     },
     {
@@ -75,7 +75,7 @@ Using an bronze base you make the steam transfer into a chamber outputting heat 
       "item_id": "gtceu:steam_output_bus",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3ac1e101ef831c8d_task_4_copy_7d828964",
+      "task_id": "phoenix_chronicles:q_3ac1e101ef831c8d_task_4_copy_1d30cd8c",
       "type": "item_check"
     },
     {
@@ -86,7 +86,7 @@ Using an bronze base you make the steam transfer into a chamber outputting heat 
       "item_id": "gtceu:steam_input_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3ac1e101ef831c8d_task_5_copy_f43cd05d",
+      "task_id": "phoenix_chronicles:q_3ac1e101ef831c8d_task_5_copy_def6359c",
       "type": "item_check"
     }
   ],

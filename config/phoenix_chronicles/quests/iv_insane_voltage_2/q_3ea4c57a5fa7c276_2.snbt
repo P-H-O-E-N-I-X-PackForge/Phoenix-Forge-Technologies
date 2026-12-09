@@ -38,7 +38,7 @@ You will want to stockpile both §6honeytreats§r and §6honeycombs§r, as well 
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3ea4c57a5fa7c276_task_0_copy_fc121611",
+      "task_id": "phoenix_chronicles:q_3ea4c57a5fa7c276_task_0_copy_b01ef6e1",
       "type": "item_check"
     },
     {
@@ -49,7 +49,7 @@ You will want to stockpile both §6honeytreats§r and §6honeycombs§r, as well 
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3ea4c57a5fa7c276_task_1_copy_24d08ba4",
+      "task_id": "phoenix_chronicles:q_3ea4c57a5fa7c276_task_1_copy_57e126d6",
       "type": "item_check"
     }
   ],

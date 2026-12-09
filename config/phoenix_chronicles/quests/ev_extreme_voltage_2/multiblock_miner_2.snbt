@@ -49,7 +49,7 @@ You'll need to automate §aDrilling Fluid§r before you run this. You might also
       "item_id": "gtceu:ev_large_miner",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:multiblock_miner_task_0_copy_c5379ef5",
+      "task_id": "phoenix_chronicles:multiblock_miner_task_0_copy_f6cbd9be",
       "type": "item_check"
     }
   ],

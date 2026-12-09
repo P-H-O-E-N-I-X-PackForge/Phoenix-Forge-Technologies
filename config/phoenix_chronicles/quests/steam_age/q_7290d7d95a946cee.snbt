@@ -48,7 +48,7 @@ It shoots steam at §dhigh speeds§r around the machine in such a manner it sepa
       "consume": 0b,
       "count": 1,
       "description": '"steam separator"',
-      "item_id": "minecraft:air",
+      "item_id": "phoenixcore:steam_separator",
       "optional": 0b,
       "sticky": 1b,
       "task_id": "phoenix_chronicles:q_7290d7d95a946cee_task_0",

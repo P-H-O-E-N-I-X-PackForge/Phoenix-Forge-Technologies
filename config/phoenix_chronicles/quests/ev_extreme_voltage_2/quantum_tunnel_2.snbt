@@ -33,7 +33,7 @@ A full set of two §3Quantum Tunnels§r is no slouch to craft, so you'll need to
       "item_id": "ae2:quantum_link",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:quantum_tunnel_task_0_copy_6988575e",
+      "task_id": "phoenix_chronicles:quantum_tunnel_task_0_copy_e45593af",
       "type": "item_check"
     },
     {
@@ -44,7 +44,7 @@ A full set of two §3Quantum Tunnels§r is no slouch to craft, so you'll need to
       "item_id": "ae2:quantum_ring",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:quantum_tunnel_task_1_copy_3a394977",
+      "task_id": "phoenix_chronicles:quantum_tunnel_task_1_copy_23c5d85d",
       "type": "item_check"
     },
     {
@@ -55,7 +55,7 @@ A full set of two §3Quantum Tunnels§r is no slouch to craft, so you'll need to
       "item_id": "ae2:quantum_entangled_singularity",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:quantum_tunnel_task_2_copy_a83be32e",
+      "task_id": "phoenix_chronicles:quantum_tunnel_task_2_copy_b6833acd",
       "type": "item_check"
     }
   ],

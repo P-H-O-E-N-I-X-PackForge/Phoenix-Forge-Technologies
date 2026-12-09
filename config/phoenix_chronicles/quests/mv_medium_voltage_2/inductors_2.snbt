@@ -29,7 +29,7 @@ If you want the cheapest recipe, §aNickel-Zinc Ferrite§r is the way to go.",
       "item_id": "gtceu:inductor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:inductors_task_0_copy_be264314",
+      "task_id": "phoenix_chronicles:inductors_task_0_copy_c4e119cd",
       "type": "item_check"
     }
   ],

@@ -38,7 +38,7 @@ You can use a §5Soft Hammer§r to change the Amperage limit of the output.
       "item_id": "gtceu:hv_diode",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:diode_task_0_copy_a0c1e5e2",
+      "task_id": "phoenix_chronicles:diode_task_0_copy_c942bb6a",
       "type": "item_check"
     }
   ],

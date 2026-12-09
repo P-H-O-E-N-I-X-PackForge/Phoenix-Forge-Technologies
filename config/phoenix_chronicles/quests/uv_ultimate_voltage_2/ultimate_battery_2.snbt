@@ -40,7 +40,7 @@
       "item_id": "gtceu:energy_cluster",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ultimate_battery_task_0_copy_a24dae72",
+      "task_id": "phoenix_chronicles:ultimate_battery_task_0_copy_f0b6f614",
       "type": "item_check"
     },
     {
@@ -51,7 +51,7 @@
       "item_id": "gtceu:uv_lapotronic_battery",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ultimate_battery_task_1_copy_70212dee",
+      "task_id": "phoenix_chronicles:ultimate_battery_task_1_copy_f66c6566",
       "type": "item_check"
     }
   ],

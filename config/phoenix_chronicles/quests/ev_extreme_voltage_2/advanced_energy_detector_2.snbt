@@ -35,7 +35,7 @@ This is a must to automate inertia-based power generators such as Boilers, or mo
       "item_id": "gtceu:advanced_energy_detector_cover",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:advanced_energy_detector_task_0_copy_23ff3150",
+      "task_id": "phoenix_chronicles:advanced_energy_detector_task_0_copy_4d2af524",
       "type": "item_check"
     }
   ],

@@ -72,7 +72,7 @@ This can be challenging to automate. Good luck!
       "item_id": "gtceu:fluoroantimonic_acid_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:naquadah_chain_task_0_copy_f9ed8d4b",
+      "task_id": "phoenix_chronicles:naquadah_chain_task_0_copy_8fd3644f",
       "type": "item_check"
     }
   ],

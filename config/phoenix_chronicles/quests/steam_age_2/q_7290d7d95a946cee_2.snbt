@@ -48,10 +48,10 @@ It shoots steam at §dhigh speeds§r around the machine in such a manner it sepa
       "consume": 0b,
       "count": 1,
       "description": '"steam separator"',
-      "item_id": "minecraft:air",
+      "item_id": "phoenixcore:steam_separator",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7290d7d95a946cee_task_0_copy_2c9cb0f1",
+      "task_id": "phoenix_chronicles:q_7290d7d95a946cee_task_0_copy_fd8717e5",
       "type": "item_check"
     },
     {
@@ -62,7 +62,7 @@ It shoots steam at §dhigh speeds§r around the machine in such a manner it sepa
       "item_id": "gtceu:steam_machine_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7290d7d95a946cee_task_1_copy_9efd37f8",
+      "task_id": "phoenix_chronicles:q_7290d7d95a946cee_task_1_copy_31194884",
       "type": "item_check"
     },
     {
@@ -73,7 +73,7 @@ It shoots steam at §dhigh speeds§r around the machine in such a manner it sepa
       "item_id": "gtceu:steam_output_bus",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7290d7d95a946cee_task_2_copy_74b26553",
+      "task_id": "phoenix_chronicles:q_7290d7d95a946cee_task_2_copy_5594b823",
       "type": "item_check"
     },
     {
@@ -84,7 +84,7 @@ It shoots steam at §dhigh speeds§r around the machine in such a manner it sepa
       "item_id": "gtceu:steam_input_bus",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7290d7d95a946cee_task_3_copy_cf8f38d4",
+      "task_id": "phoenix_chronicles:q_7290d7d95a946cee_task_3_copy_24ef886d",
       "type": "item_check"
     },
     {
@@ -95,7 +95,7 @@ It shoots steam at §dhigh speeds§r around the machine in such a manner it sepa
       "item_id": "gtceu:steam_input_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7290d7d95a946cee_task_4_copy_ab70bdc9",
+      "task_id": "phoenix_chronicles:q_7290d7d95a946cee_task_4_copy_23fafd81",
       "type": "item_check"
     }
   ],

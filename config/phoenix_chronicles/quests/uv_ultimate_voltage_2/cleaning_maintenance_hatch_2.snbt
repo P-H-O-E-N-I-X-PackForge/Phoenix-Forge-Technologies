@@ -40,7 +40,7 @@ It allows your Multiblock to run regular §aCleanroom recipes§r when not contai
       "item_id": "gtceu:cleaning_maintenance_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:cleaning_maintenance_hatch_task_0_copy_9e365112",
+      "task_id": "phoenix_chronicles:cleaning_maintenance_hatch_task_0_copy_d84de6ae",
       "type": "item_check"
     }
   ],

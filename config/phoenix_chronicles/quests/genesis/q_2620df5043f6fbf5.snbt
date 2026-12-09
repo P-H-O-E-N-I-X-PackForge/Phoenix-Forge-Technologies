@@ -2,7 +2,7 @@
   "chapter": "GENESIS",
   "description": "Let's dive into the fascinating world of GregTech power, starting with §6EU (Energy Units)§r.
 
-Now, the EU system operates quite differently from other power systems you might be familiar with. A crucial distinction is the §bvoltage tier system§r. §4BE WARNED§r: connecting higher voltage tier generators or dynamo hatches to lower tier infrastructure will result in §4CATASTROPHIC FAILURE – THINK EXPLOSIONS!§r
+Now, the EU system operates quite differently from other power systems you might be familiar with. A crucial distinction is the §bvoltage tier system§r. §4BE WARNED§r: connecting higher voltage tier generators or dynamo hatches to lower tier infrastructure will result in §4CATASTROPHIC FAILURE. THINK EXPLOSIONS!§r
 
 Conversely, §cNEVER§r connect an §2LV cable§r to an §3MV generator or machine§r. Doing so will overload and destroy the cable, leading to a frustrating waste of valuable resources.
 

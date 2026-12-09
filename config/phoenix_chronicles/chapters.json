@@ -1,7 +1,15 @@
 {
+  "EV_EXTREME_VOLTAGE_2_2": {
+    "style": "DOT_GRID",
+    "display_name": "§5EV§r - Extreme Voltage"
+  },
   "MV_MEDIUM_VOLTAGE_2": {
     "style": "DOT_GRID",
     "display_name": "§bMV§r - Medium Voltage"
+  },
+  "HV_HIGH_VOLTAGE_2_2": {
+    "style": "DOT_GRID",
+    "display_name": "§6HV§r - High Voltage"
   },
   "LUV_LUDICROUS_VOLTAGE_2": {
     "style": "DOT_GRID",
@@ -11,25 +19,17 @@
     "style": "DOT_GRID",
     "display_name": "§9IV§r - Insane Voltage"
   },
-  "UHV_ULTRA_HIGH_VOLTAGE_2": {
-    "style": "DOT_GRID",
-    "display_name": "UHV - Ultra High Voltage"
-  },
   "ORE_PROCESSING_2": {
     "style": "DOT_GRID",
     "display_name": "Ore Processing"
   },
-  "BEES_2": {
+  "IV_INSANE_VOLTAGE_2_2": {
     "style": "DOT_GRID",
-    "display_name": "Conquering Bees"
+    "display_name": "§9IV§r - Insane Voltage"
   },
   "EV_EXTREME_VOLTAGE_2": {
     "style": "DOT_GRID",
     "display_name": "§5EV§r - Extreme Voltage"
-  },
-  "ORE_GENERATION_2": {
-    "style": "DOT_GRID",
-    "display_name": "Ore Generation"
   },
   "HV_HIGH_VOLTAGE_2": {
     "style": "DOT_GRID",
@@ -39,17 +39,9 @@
     "style": "DOT_GRID",
     "display_name": "Heating Coils"
   },
-  "HOSTILE_NEURAL_NETWORKS_2": {
-    "style": "DOT_GRID",
-    "display_name": "Hostile Neural Networks"
-  },
   "GENESIS": {
     "style": "SOLID",
     "color_alpha": 230
-  },
-  "STEAM_AGE_2": {
-    "style": "DOT_GRID",
-    "display_name": "Early Ages"
   },
   "ZPM_ZERO_POINT_MODULE_2": {
     "style": "DOT_GRID",
@@ -57,7 +49,7 @@
   },
   "LV_LOW_VOLTAGE_2": {
     "style": "DOT_GRID",
-    "display_name": "§7LV§r - Low Voltage"
+    "display_name": "LV: Low Voltage"
   },
   "RENEWABILITY_AND_YOU_2": {
     "style": "DOT_GRID",
@@ -67,9 +59,9 @@
     "style": "DOT_GRID",
     "display_name": "Multiblock Dilemma"
   },
-  "CRAZY_AE2_2": {
+  "UHV_ULTRA_HIGH_VOLTAGE_2_2": {
     "style": "DOT_GRID",
-    "display_name": "Crazy AE2"
+    "display_name": "UHV - Ultra High Voltage"
   },
   "UV_ULTIMATE_VOLTAGE_2": {
     "style": "DOT_GRID",
@@ -79,9 +71,9 @@
     "style": "DOT_GRID",
     "display_name": "Circuit Progression"
   },
-  "TIPS_AND_TRICKS_2_2": {
+  "ZPM_ZERO_POINT_MODULE_2_2": {
     "style": "DOT_GRID",
-    "display_name": "Tips and Tricks"
+    "display_name": "§cZPM§r - Zero Point Module"
   },
   "STARTING_OUT_WITH_LINES_2": {
     "style": "DOT_GRID",
@@ -90,5 +82,52 @@
   "LV_LOW_VOLTAGE": {
     "style": "DOT_GRID",
     "display_name": "LV: Low Voltage"
+  },
+  "MV_MEDIUM_VOLTAGE_2_2": {
+    "style": "DOT_GRID",
+    "display_name": "§bMV§r - Medium Voltage"
+  },
+  "BEES_2": {
+    "style": "DOT_GRID",
+    "display_name": "Conquering Bees"
+  },
+  "UHV_ULTRA_HIGH_VOLTAGE_2": {
+    "style": "DOT_GRID",
+    "display_name": "UHV - Ultra High Voltage"
+  },
+  "ORE_GENERATION_2": {
+    "style": "DOT_GRID",
+    "display_name": "Ore Generation"
+  },
+  "HOSTILE_NEURAL_NETWORKS_2": {
+    "style": "DOT_GRID",
+    "display_name": "Hostile Neural Networks"
+  },
+  "STEAM_AGE_2": {
+    "style": "DOT_GRID",
+    "display_name": "Early Ages"
+  },
+  "BEES": {
+    "style": "DOT_GRID"
+  },
+  "UV_ULTIMATE_VOLTAGE_2_2": {
+    "style": "DOT_GRID",
+    "display_name": "§3UV§r - Ultimate Voltage"
+  },
+  "LV_LOW_VOLTAGE_2_2": {
+    "style": "DOT_GRID",
+    "display_name": "LV: Low Voltage"
+  },
+  "CRAZY_AE2_2": {
+    "style": "DOT_GRID",
+    "display_name": "Crazy AE2"
+  },
+  "LUV_LUDICROUS_VOLTAGE_2_2": {
+    "style": "DOT_GRID",
+    "display_name": "§dLuV§r - Ludicrous Voltage"
+  },
+  "STEAM_AGE_2_2": {
+    "style": "DOT_GRID",
+    "display_name": "Early Ages"
   }
 }

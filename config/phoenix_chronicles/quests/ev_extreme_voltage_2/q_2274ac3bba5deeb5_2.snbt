@@ -40,7 +40,7 @@ For each new destination, a dedicated §claunch pad§r is essential. Furthermore
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_2274ac3bba5deeb5_task_0_copy_e5f3cd25",
+      "task_id": "phoenix_chronicles:q_2274ac3bba5deeb5_task_0_copy_c34d65b0",
       "type": "item_check"
     }
   ],

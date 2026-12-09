@@ -39,7 +39,7 @@ It's as easy as using some §aEpoxy§r in the §3Chemical Bath§r.
       "item_id": "gtceu:reinforced_epoxy_resin_plate",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:fiberreinforced_epoxy_task_0_copy_d0e0e1d7",
+      "task_id": "phoenix_chronicles:fiberreinforced_epoxy_task_0_copy_ce7a04e3",
       "type": "item_check"
     }
   ],

@@ -1,0 +1,56 @@
+{
+  "chapter": "MV_MEDIUM_VOLTAGE_2_2",
+  "description": "§6The best LV Circuits§r! You can start to churn these guys out, as you'll be making them for the rest of the game.
+
+Try to keep a stockpile of these crafted at all times - making these on-demand can take a while.
+
+Reaching §5EV§r will unlock methods to make them even cheaper.",
+  "icon_item": "gtceu:microchip_processor",
+  "id": "best_lv_circuits_2_2",
+  "parent": "none",
+  "positionX": 1080,
+  "positionY": 503,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "plastic_boards_2_2",
+      "required": 1b
+    },
+    {
+      "id": "capacitors_2_2",
+      "required": 1b
+    },
+    {
+      "id": "advanced_circuit_assembler_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 1,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "It Feels Good to be the Best",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Microchip Processor"',
+      "item_id": "gtceu:microchip_processor",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:best_lv_circuits_task_0_copy_78501f4a_copy_9b1796c9",
+      "type": "item_check"
+    }
+  ],
+  "title": "Best LV Circuits",
+  "visibility": "NORMAL"
+}

@@ -38,7 +38,7 @@
       "item_id": "gtceu:nano_fiber_helmet",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:nanomuscles_son_task_0_copy_5da3340f",
+      "task_id": "phoenix_chronicles:nanomuscles_son_task_0_copy_05c8d4e8",
       "type": "item_check"
     },
     {
@@ -49,7 +49,7 @@
       "item_id": "gtceu:nano_fiber_chestplate",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:nanomuscles_son_task_1_copy_55fd3c23",
+      "task_id": "phoenix_chronicles:nanomuscles_son_task_1_copy_845a6e46",
       "type": "item_check"
     },
     {
@@ -60,7 +60,7 @@
       "item_id": "gtceu:nano_fiber_leggings",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:nanomuscles_son_task_2_copy_752ee539",
+      "task_id": "phoenix_chronicles:nanomuscles_son_task_2_copy_010d1ef9",
       "type": "item_check"
     },
     {
@@ -71,7 +71,7 @@
       "item_id": "gtceu:nano_fiber_boots",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:nanomuscles_son_task_3_copy_4a729d58",
+      "task_id": "phoenix_chronicles:nanomuscles_son_task_3_copy_7af161b6",
       "type": "item_check"
     }
   ],

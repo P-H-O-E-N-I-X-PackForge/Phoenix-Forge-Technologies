@@ -31,7 +31,7 @@ Keep in mind, however, that these converters are still subject to §avoltage/amp
       "item_id": "gtceu:lv_16a_energy_converter",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_21db0d65009b1ccd_task_0_copy_efd934bc",
+      "task_id": "phoenix_chronicles:q_21db0d65009b1ccd_task_0_copy_1ed08d2a",
       "type": "item_check"
     }
   ],

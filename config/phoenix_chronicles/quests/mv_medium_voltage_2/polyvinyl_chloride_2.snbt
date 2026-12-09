@@ -39,7 +39,7 @@ PVC item pipes also have the §6highest throughput§r available for a while, but
       "item_id": "gtceu:polyvinyl_chloride_plate",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:polyvinyl_chloride_task_0_copy_c0641a91",
+      "task_id": "phoenix_chronicles:polyvinyl_chloride_task_0_copy_b34b7ae1",
       "type": "item_check"
     }
   ],

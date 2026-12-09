@@ -41,7 +41,7 @@ Finally, centrifuge the Honeyed Wax to extract valuable §aOres§r and §dImpure
       "item_id": "phoenixcore:comb_decanter",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_0835e56f6272785f_task_0_copy_52336375",
+      "task_id": "phoenix_chronicles:q_0835e56f6272785f_task_0_copy_f2e29303",
       "type": "item_check"
     },
     {
@@ -52,7 +52,7 @@ Finally, centrifuge the Honeyed Wax to extract valuable §aOres§r and §dImpure
       "item_id": "gtceu:tungsten_steel_frame",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_0835e56f6272785f_task_1_copy_15364e31",
+      "task_id": "phoenix_chronicles:q_0835e56f6272785f_task_1_copy_e68f6d1b",
       "type": "item_check"
     },
     {
@@ -63,7 +63,7 @@ Finally, centrifuge the Honeyed Wax to extract valuable §aOres§r and §dImpure
       "item_id": "gtceu:rtm_alloy_coil_block",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_0835e56f6272785f_task_2_copy_dfe8d036",
+      "task_id": "phoenix_chronicles:q_0835e56f6272785f_task_2_copy_78aa9f96",
       "type": "item_check"
     },
     {
@@ -74,7 +74,7 @@ Finally, centrifuge the Honeyed Wax to extract valuable §aOres§r and §dImpure
       "item_id": "gtceu:heat_vent",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_0835e56f6272785f_task_3_copy_6dfe3ea8",
+      "task_id": "phoenix_chronicles:q_0835e56f6272785f_task_3_copy_dedf02e6",
       "type": "item_check"
     },
     {
@@ -85,7 +85,7 @@ Finally, centrifuge the Honeyed Wax to extract valuable §aOres§r and §dImpure
       "item_id": "gtceu:high_temperature_smelting_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_0835e56f6272785f_task_4_copy_49251a30",
+      "task_id": "phoenix_chronicles:q_0835e56f6272785f_task_4_copy_8d839853",
       "type": "item_check"
     },
     {
@@ -96,7 +96,7 @@ Finally, centrifuge the Honeyed Wax to extract valuable §aOres§r and §dImpure
       "item_id": "minecraft:honey_block",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_0835e56f6272785f_task_5_copy_79a363ed",
+      "task_id": "phoenix_chronicles:q_0835e56f6272785f_task_5_copy_489c11d0",
       "type": "item_check"
     }
   ],

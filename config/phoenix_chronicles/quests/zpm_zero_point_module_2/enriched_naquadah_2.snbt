@@ -29,7 +29,7 @@ Currently, you just need it to make §9Trinium Coils§r.",
       "item_id": "gtceu:enriched_naquadah_sulfate_dust",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:enriched_naquadah_task_0_copy_be4267c3",
+      "task_id": "phoenix_chronicles:enriched_naquadah_task_0_copy_37f3bf9e",
       "type": "item_check"
     },
     {
@@ -40,7 +40,7 @@ Currently, you just need it to make §9Trinium Coils§r.",
       "item_id": "gtceu:enriched_naquadah_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:enriched_naquadah_task_1_copy_71fd7657",
+      "task_id": "phoenix_chronicles:enriched_naquadah_task_1_copy_b53b3109",
       "type": "item_check"
     }
   ],

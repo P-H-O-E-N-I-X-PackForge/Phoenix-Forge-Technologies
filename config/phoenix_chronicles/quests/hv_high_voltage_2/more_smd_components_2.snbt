@@ -36,7 +36,7 @@
       "item_id": "gtceu:smd_diode",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:more_smd_components_task_0_copy_c6b44418",
+      "task_id": "phoenix_chronicles:more_smd_components_task_0_copy_7ef289fe",
       "type": "item_check"
     },
     {
@@ -47,7 +47,7 @@
       "item_id": "gtceu:smd_inductor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:more_smd_components_task_1_copy_fe8eab74",
+      "task_id": "phoenix_chronicles:more_smd_components_task_1_copy_664133fe",
       "type": "item_check"
     }
   ],

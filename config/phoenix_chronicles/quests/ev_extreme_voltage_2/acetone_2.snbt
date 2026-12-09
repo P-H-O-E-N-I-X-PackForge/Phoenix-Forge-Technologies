@@ -37,7 +37,7 @@ We've been talking about Acetic Acid, but we're yet to tell you how to obtain it
       "item_id": "gtceu:acetone_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:acetone_task_0_copy_c2c96bce",
+      "task_id": "phoenix_chronicles:acetone_task_0_copy_2a5c9257",
       "type": "item_check"
     }
   ],

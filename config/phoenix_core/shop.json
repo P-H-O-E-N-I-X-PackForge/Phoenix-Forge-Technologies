@@ -1,0 +1,2113 @@
+{
+  "entries": [
+    {
+      "id": "4df9cc93-929a-4221-891b-5cec4abb5368",
+      "name": "Aluminium Ore x32",
+      "category": "Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:aluminium_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:aluminium_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "1bf4e8f1-c015-43f4-9473-5d66b129d780",
+      "name": "Bauxite Ore x32",
+      "category": "Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:bauxite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:bauxite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "fc11d587-f907-4ab9-812d-b7b0f1be912a",
+      "name": "Cassiterite Ore x32",
+      "category": "Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:cassiterite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:cassiterite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "41a7584e-c91a-4dd6-b3da-fb3da546f178",
+      "name": "Chalcopyrite Ore x32",
+      "category": "Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:chalcopyrite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:chalcopyrite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "339b20de-d6a8-4cd7-a23d-380ba1ad7d4b",
+      "name": "Copper Ore x32",
+      "category": "Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:copper_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:copper_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "82801a34-da66-461f-9edc-efadd86b6ac1",
+      "name": "Galena Ore x32",
+      "category": "Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:galena_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:galena_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "99e40dc9-5e4c-4a2d-b5b6-8ad31bced75c",
+      "name": "Garnierite Ore x32",
+      "category": "Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:garnierite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:garnierite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "fdc73029-aaae-4347-916c-6af96ee5fc09",
+      "name": "Gold Ore x32",
+      "category": "Metals",
+      "cost": 3,
+      "icon": {
+        "id": "gtceu:gold_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:gold_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "d7dd56e3-8ee7-4e16-ab0e-2b1de0221468",
+      "name": "Iron Ore x32",
+      "category": "Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:iron_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:iron_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "6fd4654c-edbf-4894-814d-e24ae1c80aa7",
+      "name": "Lead Ore x32",
+      "category": "Metals",
+      "cost": 3,
+      "icon": {
+        "id": "gtceu:lead_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:lead_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "b6caf69b-d7b1-4ba3-b9c1-4e2e370219a2",
+      "name": "Magnetite Ore x32",
+      "category": "Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:magnetite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:magnetite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "ca0765bf-3f9c-43f3-b589-044bbf36592c",
+      "name": "Malachite Ore x32",
+      "category": "Metals",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:malachite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:malachite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "d7f04268-eb8d-42e7-8b37-72ef43322d32",
+      "name": "Nickel Ore x32",
+      "category": "Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:nickel_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:nickel_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "93d0d3e4-9a26-4ecc-9d48-9a60052af324",
+      "name": "Pentlandite Ore x32",
+      "category": "Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:pentlandite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:pentlandite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "6d9492f4-4aab-405d-b09d-d44d68e80793",
+      "name": "Pyrite Ore x32",
+      "category": "Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:pyrite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:pyrite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "491a3cc6-e7bc-43b9-8c79-60de4757d441",
+      "name": "Silver Ore x32",
+      "category": "Metals",
+      "cost": 3,
+      "icon": {
+        "id": "gtceu:silver_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:silver_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "aec52321-8083-4cbd-b502-29e6396d111e",
+      "name": "Sphalerite Ore x32",
+      "category": "Metals",
+      "cost": 3,
+      "icon": {
+        "id": "gtceu:sphalerite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:sphalerite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "ac6ded37-8c74-4120-a223-5ba35a5d33f1",
+      "name": "Stibnite Ore x32",
+      "category": "Metals",
+      "cost": 4,
+      "icon": {
+        "id": "gtceu:stibnite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:stibnite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "13d61853-4d34-4afa-9a5e-3db7af50117f",
+      "name": "Tetrahedrite Ore x32",
+      "category": "Metals",
+      "cost": 4,
+      "icon": {
+        "id": "gtceu:tetrahedrite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:tetrahedrite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "40fdd2e5-d83f-4864-909f-6c9c10c274e6",
+      "name": "Tin Ore x32",
+      "category": "Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:tin_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:tin_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "5c2d9aaa-20eb-40db-83b5-de4050c77dd4",
+      "name": "Yellow Limonite Ore x32",
+      "category": "Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:yellow_limonite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:yellow_limonite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "a3f5d398-4f5b-4e81-bdc9-6a0c0ef3f15d",
+      "name": "Bastnasite Ore x32",
+      "category": "Rare Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:bastnasite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:bastnasite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "e2a63b35-a10d-4e26-b461-d31fbbd4c3e8",
+      "name": "Beryllium Ore x32",
+      "category": "Rare Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:beryllium_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:beryllium_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "7769b824-b80f-44de-a730-997c1a946bb0",
+      "name": "Cobaltite Ore x32",
+      "category": "Rare Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:cobaltite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:cobaltite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "b219359b-1f6c-4437-9ae5-1a1668bf3c95",
+      "name": "Cooperite Ore x32",
+      "category": "Rare Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:cooperite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:cooperite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "d8fff004-e0ad-4e03-81ab-4c5ab70919ac",
+      "name": "Ilmenite Ore x32",
+      "category": "Rare Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:ilmenite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:ilmenite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "c92c1f64-7966-4523-9bcd-f6707d62bb04",
+      "name": "Lepidolite Ore x32",
+      "category": "Rare Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:lepidolite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:lepidolite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "1529002c-6b3b-40f5-8939-4f721ec8ca08",
+      "name": "Lithium Ore x32",
+      "category": "Rare Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:lithium_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:lithium_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "d3bd84d9-573c-4a3f-bd7d-fe2170a639d9",
+      "name": "Molybdenite Ore x32",
+      "category": "Rare Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:molybdenite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:molybdenite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "f30b0afb-6659-48ef-ba58-14008f4fab3a",
+      "name": "Molybdenum Ore x32",
+      "category": "Rare Metals",
+      "cost": 3,
+      "icon": {
+        "id": "gtceu:molybdenum_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:molybdenum_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "34e17298-8cc8-485c-944a-c339e01faf3c",
+      "name": "Monazite Ore x32",
+      "category": "Rare Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:monazite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:monazite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "273d08b6-18a4-403d-a536-e655b9adaee0",
+      "name": "Neodymium Ore x32",
+      "category": "Rare Metals",
+      "cost": 3,
+      "icon": {
+        "id": "gtceu:neodymium_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:neodymium_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "5bea8d75-c07f-4f1c-92db-e081e16276e2",
+      "name": "Palladium Ore x32",
+      "category": "Rare Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:palladium_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:palladium_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "47857e0d-8e2e-496e-8059-ec226d7f4c33",
+      "name": "Platinum Ore x32",
+      "category": "Rare Metals",
+      "cost": 3,
+      "icon": {
+        "id": "gtceu:platinum_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:platinum_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "8cacf5c1-43f2-49cc-9343-2ceb9548b238",
+      "name": "Powellite Ore x32",
+      "category": "Rare Metals",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:powellite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:powellite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "69cb7e72-3f39-457c-8475-18f7d399fd2e",
+      "name": "Pyrolusite Ore x32",
+      "category": "Rare Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:pyrolusite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:pyrolusite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "1bb4c2ac-4c3f-442c-ab0b-9e68e7245c05",
+      "name": "Spodumene Ore x32",
+      "category": "Rare Metals",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:spodumene_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:spodumene_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "ecfdc094-cdf6-427c-b0f4-0c223d7f0419",
+      "name": "Tantalite Ore x17",
+      "category": "Rare Metals",
+      "cost": 3,
+      "icon": {
+        "id": "gtceu:tantalite_ore",
+        "count": 17
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:tantalite_ore",
+            "count": 17
+          }
+        }
+      ]
+    },
+    {
+      "id": "cd4b820d-e314-4457-a877-91eca9a36bab",
+      "name": "Vanadium Magnetite Ore x32",
+      "category": "Rare Metals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:vanadium_magnetite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:vanadium_magnetite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "055b38f0-8ebc-4e8e-a7d2-08130fdcdd78",
+      "name": "Almandine Ore x32",
+      "category": "Gems",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:almandine_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:almandine_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "b9b046e4-e598-410e-8863-73136c4e9483",
+      "name": "Certus Quartz Ore x32",
+      "category": "Gems",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:certus_quartz_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:certus_quartz_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "29648756-5986-4f4b-8419-718fda652094",
+      "name": "Diamond Ore x32",
+      "category": "Gems",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:diamond_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:diamond_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "c26ba582-4d89-489d-919d-4912c1f4fb6e",
+      "name": "Emerald Ore x32",
+      "category": "Gems",
+      "cost": 3,
+      "icon": {
+        "id": "gtceu:emerald_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:emerald_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "c5d9a8f8-3669-43cb-8f27-9eec528be70e",
+      "name": "Green Sapphire Ore x32",
+      "category": "Gems",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:green_sapphire_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:green_sapphire_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "633fd3c7-6641-4636-9674-b5cde727f72f",
+      "name": "Grossular Ore x32",
+      "category": "Gems",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:grossular_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:grossular_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "0d927e48-7484-4401-85ea-dbc0c642c494",
+      "name": "Lapis Ore x32",
+      "category": "Gems",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:lapis_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:lapis_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "1c92e908-2ed3-4fdd-947b-24ee95bc49f9",
+      "name": "Lazurite Ore x32",
+      "category": "Gems",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:lazurite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:lazurite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "a26d9ee2-245a-45b4-81f6-7f99982548f0",
+      "name": "Nether Quartz Ore x32",
+      "category": "Gems",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:nether_quartz_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:nether_quartz_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "aec4b1d1-3676-4454-8adf-f4f33e0ea683",
+      "name": "Olivine Ore x32",
+      "category": "Gems",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:olivine_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:olivine_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "89f1b3e8-34ff-459e-a4bb-c2fad8277379",
+      "name": "Pyrope Ore x32",
+      "category": "Gems",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:pyrope_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:pyrope_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "38422a4c-0517-4c22-8052-1a38fdeca7ea",
+      "name": "Quartzite Ore x32",
+      "category": "Gems",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:quartzite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:quartzite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "683805c1-e026-49e7-9905-a7c001655281",
+      "name": "Ruby Ore x32",
+      "category": "Gems",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:ruby_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:ruby_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "5066ecfb-43b1-4a52-a195-ddf8d6511e9e",
+      "name": "Sapphire Ore x32",
+      "category": "Gems",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:sapphire_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:sapphire_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "c001e8f6-e79d-48d8-a6d1-123ab73435f2",
+      "name": "Sodalite Ore x32",
+      "category": "Gems",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:sodalite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:sodalite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "77c088f8-672b-4465-b8ad-1c2971c152cc",
+      "name": "Spessartine Ore x32",
+      "category": "Gems",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:spessartine_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:spessartine_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "a81826e1-1809-4254-8d15-37af231b40cc",
+      "name": "Topaz Ore x32",
+      "category": "Gems",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:topaz_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:topaz_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "19c6a4b6-ee3c-4df3-aca6-2680fe43f6bd",
+      "name": "Apatite Ore x17",
+      "category": "Minerals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:apatite_ore",
+        "count": 17
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:apatite_ore",
+            "count": 17
+          }
+        }
+      ]
+    },
+    {
+      "id": "3c8b4c88-7ce8-4750-99c2-fd62ea9c218c",
+      "name": "Apatite Ore x32",
+      "category": "Minerals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:apatite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:apatite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "70a91cdd-c0a0-4302-91bd-b1d036441420",
+      "name": "Barite Ore x32",
+      "category": "Minerals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:barite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:barite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "88a5cfa2-98b5-4015-862a-d1b97615ec41",
+      "name": "Bentonite Ore x32",
+      "category": "Minerals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:bentonite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:bentonite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "83339abb-c945-4a9d-9e4e-28f32eb4da80",
+      "name": "Calcite Ore x32",
+      "category": "Minerals",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:calcite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:calcite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "06d823a4-c5dc-40eb-9c74-d3e144592448",
+      "name": "Cinnabar Ore x32",
+      "category": "Minerals",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:cinnabar_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:cinnabar_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "fe2b8417-b1db-4931-8d15-39807fe9b9bc",
+      "name": "Clay Ball x64",
+      "category": "Minerals",
+      "cost": 1,
+      "icon": {
+        "id": "minecraft:clay_ball",
+        "count": 64
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "minecraft:clay_ball",
+            "count": 64
+          }
+        }
+      ]
+    },
+    {
+      "id": "3b564d6d-c519-463c-b155-c106e6e8ac62",
+      "name": "Glauconite Sand Ore x32",
+      "category": "Minerals",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:glauconite_sand_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:glauconite_sand_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "997d07d5-d1ef-4944-be14-95cade37a0b6",
+      "name": "Gypsum Ore x32",
+      "category": "Minerals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:gypsum_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:gypsum_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "08e1bcb3-d0c7-4ed3-9dd6-cea0752a1b2b",
+      "name": "Magnesite Ore x32",
+      "category": "Minerals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:magnesite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:magnesite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "af316512-8803-463b-babd-882465c6b81b",
+      "name": "Realgar Ore x32",
+      "category": "Minerals",
+      "cost": 3,
+      "icon": {
+        "id": "gtceu:realgar_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:realgar_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "22207a6b-e968-4c0f-9e7f-09bcd51481ec",
+      "name": "Rock Salt Ore x32",
+      "category": "Minerals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:rock_salt_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:rock_salt_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "e42d82be-0560-4ec2-a1d0-37e752b52bd1",
+      "name": "Salt Ore x32",
+      "category": "Minerals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:salt_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:salt_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "6e7f7079-0136-4e30-9095-567fe8ff8ab5",
+      "name": "Saltpeter Ore x32",
+      "category": "Minerals",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:saltpeter_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:saltpeter_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "8b627b55-e6f2-41c7-ac06-1b31d20af6aa",
+      "name": "Soapstone Ore x32",
+      "category": "Minerals",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:soapstone_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:soapstone_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "cbca751b-e210-4835-92d1-002d0cfc0e90",
+      "name": "Sulfur Ore x32",
+      "category": "Minerals",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:sulfur_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:sulfur_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "6867d273-bf8a-4d71-87f7-9773f0579627",
+      "name": "Talc Ore x32",
+      "category": "Minerals",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:talc_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:talc_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "a9b77475-cae4-480d-94c4-2a6a017cd507",
+      "name": "Tricalcium Phosphate Ore x32",
+      "category": "Minerals",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:tricalcium_phosphate_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:tricalcium_phosphate_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "362653c2-8ad0-40e9-9211-af2b91260afe",
+      "name": "Coal Ore x32",
+      "category": "Energy",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:coal_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:coal_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "43381333-41fd-49dd-9d3e-0b6c7322f1e0",
+      "name": "Electrotine Ore x32",
+      "category": "Energy",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:electrotine_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:electrotine_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "028ddcd3-70a7-4f0b-b28a-d1a103a0776e",
+      "name": "Graphite Ore x32",
+      "category": "Energy",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:graphite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:graphite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "3039bee7-8eed-46c3-b058-7ccc8cbc920e",
+      "name": "Oilsands Ore x32",
+      "category": "Energy",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:oilsands_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:oilsands_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "57603e80-064c-4954-80ac-a0bfde4fdfdb",
+      "name": "Pitchblende Ore x32",
+      "category": "Energy",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:pitchblende_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:pitchblende_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "4f0d19ac-23bd-47e9-bd8a-0120e7feffe7",
+      "name": "Redstone Ore x32",
+      "category": "Energy",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:redstone_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:redstone_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "397c2c92-722e-4ac8-9cb8-de52631654d6",
+      "name": "Thorium Ore x32",
+      "category": "Energy",
+      "cost": 2,
+      "icon": {
+        "id": "gtceu:thorium_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:thorium_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "53ce921e-b540-4bda-8c8b-ddeb4ad30714",
+      "name": "Uraninite Ore x32",
+      "category": "Energy",
+      "cost": 3,
+      "icon": {
+        "id": "gtceu:uraninite_ore",
+        "count": 32
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:uraninite_ore",
+            "count": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "0be5e9c6-3917-49b1-96d4-1212c59d7415",
+      "name": "Getting Mossy",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "minecraft:moss_block",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "minecraft:moss_block",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "41444ea2-6ebd-4a17-bef3-032e725555f0",
+      "name": "Oaky",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "minecraft:oak_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "minecraft:oak_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "0b7f199c-1c66-4fb9-8323-cf786a8a0a18",
+      "name": "Spruced Up",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "minecraft:spruce_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "minecraft:spruce_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "a6583729-2691-4563-88b5-06b160807222",
+      "name": "Birch",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "minecraft:birch_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "minecraft:birch_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "13c7b8cf-5984-412d-a985-0a5c8b5f3648",
+      "name": "King of the Jungle",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "minecraft:jungle_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "minecraft:jungle_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "03ed7352-6673-4c7a-87b2-8fb84d3f3118",
+      "name": "Acacia",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "minecraft:acacia_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "minecraft:acacia_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "2e57cede-e98e-4d14-9c5e-062cef965cf1",
+      "name": "Evil Oak",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "minecraft:dark_oak_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "minecraft:dark_oak_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "08cdf6ee-4fc1-4f7f-820b-6e0155fbbc73",
+      "name": "Yummy Fruit",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "minecraft:cherry_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "minecraft:cherry_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "e05f42bf-4319-4183-8350-bb62db2b09c6",
+      "name": "Twisting vines",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "architects_palette:twisted_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "architects_palette:twisted_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "5543d616-d2f9-43b9-a714-52ee8d70d485",
+      "name": "Waterfall",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "ars_nouveau:blue_archwood_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "ars_nouveau:blue_archwood_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "854fba6d-391a-4d0f-ae6d-fda273789a24",
+      "name": "Zimmer down there",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "ars_nouveau:red_archwood_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "ars_nouveau:red_archwood_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "dd13e2c8-c36f-4366-8c37-50181128661e",
+      "name": "This Vexes me",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "ars_nouveau:purple_archwood_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "ars_nouveau:purple_archwood_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "bc00d034-df82-41ca-ad48-f349d8500243",
+      "name": "Don't stagnate",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "ars_nouveau:green_archwood_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "ars_nouveau:green_archwood_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "022eccc7-0172-4173-9ea2-e4d853813802",
+      "name": "Menril",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "integrateddynamics:menril_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "integrateddynamics:menril_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "66b48126-5fa5-41f3-ad1c-cf7d41314b7f",
+      "name": "Rubbery",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "gtceu:rubber_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "gtceu:rubber_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "36199c62-6938-4afc-87af-e2788d3c164a",
+      "name": "Ember wood?",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "phoenixconflux:phoenix_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "phoenixconflux:phoenix_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "cefbbf3b-aac4-4996-b8aa-a384c7a90561",
+      "name": "Echoy",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "phoenixconflux:sculk_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "phoenixconflux:sculk_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "e0e75e27-f238-436f-a693-7608bd5a3fd5",
+      "name": "Why is it... empty?",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "phoenixconflux:void_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "phoenixconflux:void_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "cd68e94b-b60a-4a59-a9d4-2f6469b155f1",
+      "name": "Iron wood.",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "phoenixconflux:sealed_a_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "phoenixconflux:sealed_a_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "54d4d108-203b-45c1-8d0b-be6a88794d18",
+      "name": "Look at yourself.",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "phoenixconflux:sealed_b_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "phoenixconflux:sealed_b_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "09ecb07e-1bda-49da-8b11-719f6bc385ec",
+      "name": "Something smells funny",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "phoenixconflux:brimwood_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "phoenixconflux:brimwood_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "d5996fa9-f0f7-41e7-bda1-47157c9ead4c",
+      "name": "How blue",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "phoenixconflux:cobalt_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "phoenixconflux:cobalt_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "8f630066-6d7e-4961-a571-16b495fa80be",
+      "name": "Willow",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "phoenixconflux:willow_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "phoenixconflux:willow_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "e9c3074d-5d17-4dbf-b389-897aa45452dd",
+      "name": "Blackwood",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "phoenixconflux:blackwood_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "phoenixconflux:blackwood_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "6eea9036-2252-45d6-a21b-cf8289a75e88",
+      "name": "Ah, whimsy",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "phoenixconflux:wisteria_sapling",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "phoenixconflux:wisteria_sapling",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "d7510b01-baad-4981-8d07-beb277dc03ee",
+      "name": "Mangrove",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "minecraft:mangrove_propagule",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "minecraft:mangrove_propagule",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "f46fc232-41f3-43b1-9473-a46249193149",
+      "name": "Azalea",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "minecraft:flowering_azalea",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "minecraft:flowering_azalea",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "937ed2ca-5bc8-4ee7-b837-30c12fe67a91",
+      "name": "Crimson",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "minecraft:crimson_fungus",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "minecraft:crimson_fungus",
+            "count": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "125e97bc-7b7e-410a-a842-a0adcc662ff4",
+      "name": "Warped",
+      "category": "Leafery",
+      "cost": 1,
+      "icon": {
+        "id": "minecraft:warped_fungus",
+        "count": 16
+      },
+      "rewards": [
+        {
+          "type": "item",
+          "stack": {
+            "id": "minecraft:warped_fungus",
+            "count": 16
+          }
+        }
+      ]
+    }
+  ]
+}

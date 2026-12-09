@@ -28,7 +28,7 @@ Also, if you find that your spawn wasn't quite what you were expecting you can d
     {
       "description": '"Home"',
       "optional": 0b,
-      "task_id": "phoenix_chronicles:no_place_like_home_task_0_copy_2f0598ca",
+      "task_id": "phoenix_chronicles:no_place_like_home_task_0_copy_92a2a88b",
       "type": "checkmark"
     }
   ],

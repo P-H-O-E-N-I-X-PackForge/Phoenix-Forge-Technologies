@@ -42,7 +42,7 @@ Don't try to win Minecraft - you can't.
       "item_id": "gtceu:max_battery",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ultimate_battery_6f15_task_0_copy_1a690dd7",
+      "task_id": "phoenix_chronicles:ultimate_battery_6f15_task_0_copy_50962576",
       "type": "item_check"
     }
   ],

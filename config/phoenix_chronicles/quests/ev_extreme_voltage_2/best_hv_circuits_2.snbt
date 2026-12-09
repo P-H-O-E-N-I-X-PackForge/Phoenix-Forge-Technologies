@@ -51,7 +51,7 @@ Each tier until §cZPM§r will show its own challenges when acquiring new and be
       "item_id": "gtceu:nano_processor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:best_hv_circuits_task_0_copy_a210a5a7",
+      "task_id": "phoenix_chronicles:best_hv_circuits_task_0_copy_05a5e343",
       "type": "item_check"
     }
   ],

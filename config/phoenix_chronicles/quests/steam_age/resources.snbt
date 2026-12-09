@@ -1,24 +1,15 @@
 {
   "chapter": "STEAM_AGE",
-  "description": "These ores are just a start. GregTech veins are huge, so §2resource scarcity isn't a worry§r. Use your starting §9hv prospector§r to §9find veins§r with a simple right-click and its §5search function§r.
+  "description": "There are quite a few useful resources you can find while exploring!
 
+It's been said that the §6Crystal Roses§r were the soul left behind when the §zConflux§r Split. Acting as some sort of §ahealing agent§r towards the world that *once was*.
 
----
+It has been said that if you dig below them you will find great blobs of ores, likened to some sort of §5cancer§r growing en masse in this *fragmented reality*.
 
+If you find them, just know you might very well be the §afirst§r.
 
-
-§6Gold§r: Common in surface magnetite veins. Crucial for progression (currency, electronics). You'll need a lot.
-
-§7Iron§r: Found in iron veins or basaltic/granitic mineral sand. Essential for early progression (plates, tools, etc.).
-
-
----
-
-
-
-§fTin§r: Best yield from surface cassiterite veins. Key for many necessary alloys, so you'll revisit these often.
-
-§4Redstone§r: Only in deep ruby veins in the otherworld (deepslate layer, more dangerous). Vital for automation; also yields rare earths and mercury.",
+[img:phoenix_chronicles:textures/custom/rose_garden.png,140,128,0]
+",
   "icon_item": "minecraft:iron_ingot",
   "id": "resources",
   "parent": "none",

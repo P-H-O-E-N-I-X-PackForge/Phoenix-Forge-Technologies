@@ -1,24 +1,15 @@
 {
   "chapter": "STEAM_AGE_2",
-  "description": "These ores are just a start. GregTech veins are huge, so §2resource scarcity isn't a worry§r. Use your starting §9hv prospector§r to §9find veins§r with a simple right-click and its §5search function§r.
+  "description": "There are quite a few useful resources you can find while exploring!
 
+It's been said that the §6Crystal Roses§r were the soul left behind when the §zConflux§r Split. Acting as some sort of §ahealing agent§r towards the world that *once was*.
 
----
+It has been said that if you dig below them you will find great blobs of ores, likened to some sort of §5cancer§r growing en masse in this *fragmented reality*.
 
+If you find them, just know you might very well be the §afirst§r.
 
-
-§6Gold§r: Common in surface magnetite veins. Crucial for progression (currency, electronics). You'll need a lot.
-
-§7Iron§r: Found in iron veins or basaltic/granitic mineral sand. Essential for early progression (plates, tools, etc.).
-
-
----
-
-
-
-§fTin§r: Best yield from surface cassiterite veins. Key for many necessary alloys, so you'll revisit these often.
-
-§4Redstone§r: Only in deep ruby veins in the otherworld (deepslate layer, more dangerous). Vital for automation; also yields rare earths and mercury.",
+[img:phoenix_chronicles:textures/custom/sculk_rose_garden.png,148,128,0]
+",
   "icon_item": "minecraft:iron_ingot",
   "id": "resources_2",
   "parent": "none",
@@ -89,7 +80,7 @@
       "item_id": "minecraft:iron_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:resources_task_0_copy_0b87b5d9",
+      "task_id": "phoenix_chronicles:resources_task_0_copy_0623fc1f",
       "type": "item_check"
     },
     {
@@ -100,7 +91,7 @@
       "item_id": "minecraft:redstone",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:resources_task_1_copy_1103354c",
+      "task_id": "phoenix_chronicles:resources_task_1_copy_2fab7569",
       "type": "item_check"
     },
     {
@@ -111,7 +102,7 @@
       "item_id": "gtceu:tin_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:resources_task_2_copy_cadaaedf",
+      "task_id": "phoenix_chronicles:resources_task_2_copy_a7308e6a",
       "type": "item_check"
     },
     {
@@ -122,7 +113,7 @@
       "item_id": "minecraft:gold_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:resources_task_3_copy_90ab5cdd",
+      "task_id": "phoenix_chronicles:resources_task_3_copy_816045ba",
       "type": "item_check"
     },
     {
@@ -133,7 +124,7 @@
       "item_id": "phoenixcore:raw_dormant_ember",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:resources_task_4_copy_ea000d9d",
+      "task_id": "phoenix_chronicles:resources_task_4_copy_a6a6e210",
       "type": "item_check"
     },
     {
@@ -144,7 +135,7 @@
       "item_id": "gtceu:red_alloy_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:resources_task_5_copy_7cbe254b",
+      "task_id": "phoenix_chronicles:resources_task_5_copy_ed544e40",
       "type": "item_check"
     },
     {
@@ -155,7 +146,7 @@
       "item_id": "minecraft:coal",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:resources_task_6_copy_2b688ce5",
+      "task_id": "phoenix_chronicles:resources_task_6_copy_c3c1fdf3",
       "type": "item_check"
     },
     {
@@ -166,7 +157,7 @@
       "item_id": "minecraft:copper_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:resources_task_7_copy_5196a511",
+      "task_id": "phoenix_chronicles:resources_task_7_copy_b127f3f2",
       "type": "item_check"
     }
   ],

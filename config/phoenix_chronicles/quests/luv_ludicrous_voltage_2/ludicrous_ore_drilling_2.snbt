@@ -38,7 +38,7 @@ It's an optional sidegrade - one you might not even want.
       "item_id": "gtceu:luv_large_miner",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ludicrous_ore_drilling_task_0_copy_48a00c7b",
+      "task_id": "phoenix_chronicles:ludicrous_ore_drilling_task_0_copy_0fda6cf6",
       "type": "item_check"
     }
   ],

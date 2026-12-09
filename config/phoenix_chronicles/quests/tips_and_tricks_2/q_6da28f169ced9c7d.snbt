@@ -21,12 +21,6 @@ Eventually, you'll want multiple Assembly Lines, but you won't want to re-scan f
   "positionX": 365,
   "positionY": 391,
   "position_is_center": 1b,
-  "prerequisites": [
-    {
-      "id": "assembly_line_2",
-      "required": 1b
-    }
-  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,

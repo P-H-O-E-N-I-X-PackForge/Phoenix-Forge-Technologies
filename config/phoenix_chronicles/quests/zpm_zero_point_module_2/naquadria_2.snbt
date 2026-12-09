@@ -31,7 +31,7 @@
       "item_id": "gtceu:naquadria_sulfate_dust",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:naquadria_task_0_copy_1001c3fe",
+      "task_id": "phoenix_chronicles:naquadria_task_0_copy_46dae96f",
       "type": "item_check"
     },
     {
@@ -42,7 +42,7 @@
       "item_id": "gtceu:naquadria_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:naquadria_task_1_copy_e25fb89e",
+      "task_id": "phoenix_chronicles:naquadria_task_1_copy_f17c4813",
       "type": "item_check"
     }
   ],

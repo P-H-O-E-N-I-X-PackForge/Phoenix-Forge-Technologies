@@ -36,7 +36,7 @@ If you overclock a Gregicality Multiblock to UEV (by using a 4A §4UHV§r hatch)
       "item_id": "gtceu:nan_certificate",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:certificate_of_not_being_a_noob_anymore_task_0_copy_1611bd48",
+      "task_id": "phoenix_chronicles:certificate_of_not_being_a_noob_anymore_task_0_copy_3bd4cee7",
       "type": "item_check"
     }
   ],

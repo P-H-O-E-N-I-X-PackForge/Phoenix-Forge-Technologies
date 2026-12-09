@@ -1,0 +1,61 @@
+{
+  "chapter": "MV_MEDIUM_VOLTAGE_2_2",
+  "description": "At this point, you have all the tools available to start making Plastic Boards. Higher-tier polymers in future will increase your PCB yields substantially.
+
+The recipe chains are starting to get pretty long, so we recommend processing large batches in two dedicated §3Chemical Reactors§r.",
+  "icon_item": "gtceu:plastic_printed_circuit_board",
+  "id": "plastic_boards_2_2",
+  "parent": "none",
+  "positionX": 1080,
+  "positionY": 323,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "sodium_persulfate_iron_iii_chloride_2_2",
+      "required": 1b
+    },
+    {
+      "id": "polyethylene_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 1,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "It's a Casio on a Plastic Board",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Ceramic Circuit Board"',
+      "item_id": "gtceu:plastic_circuit_board",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:plastic_boards_task_0_copy_dd9477a2_copy_838d5900",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Ceramic Printed Circuit Board"',
+      "item_id": "gtceu:plastic_printed_circuit_board",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:plastic_boards_task_1_copy_d1d533c4_copy_f553f620",
+      "type": "item_check"
+    }
+  ],
+  "title": "Plastic Boards",
+  "visibility": "NORMAL"
+}

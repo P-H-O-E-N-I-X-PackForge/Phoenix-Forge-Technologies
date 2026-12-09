@@ -1,0 +1,40 @@
+{
+  "chapter": "UV_ULTIMATE_VOLTAGE_2_2",
+  "description": "The §3Data Module§r is required for Endgame Research. §aAssembly Lines§r cannot read from it using §aData Access Hatches§r directly, and instead require the §9Data Bank§r.",
+  "icon_item": "gtceu:data_module",
+  "id": "data_module_2_2",
+  "parent": "none",
+  "positionX": 270,
+  "positionY": 360,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "network_switch_2_2",
+      "required": 1b
+    },
+    {
+      "id": "link_395b_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Data storage sure is expensive...",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Data Module"',
+      "item_id": "gtceu:data_module",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:data_module_task_0_copy_19fd8139_copy_329c75df",
+      "type": "item_check"
+    }
+  ],
+  "title": "Data Module",
+  "visibility": "NORMAL"
+}

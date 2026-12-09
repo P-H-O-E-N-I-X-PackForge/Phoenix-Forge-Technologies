@@ -39,7 +39,7 @@ Because of this, its not §9exactly§r used for ore processing but the products 
       "item_id": "gtceu:lv_electrolyzer",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:basic_electrolyzer_task_0_copy_b25a9198",
+      "task_id": "phoenix_chronicles:basic_electrolyzer_task_0_copy_170fbd2e",
       "type": "item_check"
     }
   ],

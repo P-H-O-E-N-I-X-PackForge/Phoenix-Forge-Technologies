@@ -29,7 +29,7 @@ It also unlocks the recipe for the §aHighly Advanced SoC§r, which is used to m
       "item_id": "gtceu:neutronium_boule",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:neutroniumdoped_silicon_boule_task_0_copy_05061a3a",
+      "task_id": "phoenix_chronicles:neutroniumdoped_silicon_boule_task_0_copy_c0aca207",
       "type": "item_check"
     }
   ],

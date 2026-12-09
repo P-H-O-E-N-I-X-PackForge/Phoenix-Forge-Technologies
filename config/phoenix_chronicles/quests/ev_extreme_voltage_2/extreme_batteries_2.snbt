@@ -36,7 +36,7 @@ Making a §aLapotron Crystal§r will require quite a bit of nested crafting, so 
       "item_id": "gtceu:lapotron_crystal",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:extreme_batteries_task_0_copy_866e15f7",
+      "task_id": "phoenix_chronicles:extreme_batteries_task_0_copy_b1f78de9",
       "type": "item_check"
     },
     {
@@ -47,7 +47,7 @@ Making a §aLapotron Crystal§r will require quite a bit of nested crafting, so 
       "item_id": "gtceu:ev_lapotronic_battery",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:extreme_batteries_task_1_copy_0f7a476a",
+      "task_id": "phoenix_chronicles:extreme_batteries_task_1_copy_025699d2",
       "type": "item_check"
     }
   ],

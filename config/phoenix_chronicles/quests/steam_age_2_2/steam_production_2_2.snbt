@@ -1,0 +1,70 @@
+{
+  "chapter": "STEAM_AGE_2_2",
+  "description": "Ah yes, §3steam§r. A wonderful source of §bpower§r that uses the pressure and heat of steam to move machinery to further increase the power of §6technology§r. With the buff to **§9GregTech§r** steam, it is now even easier to use your steam to power all those delightful §6steam multiblocks§r.
+
+There are three types of steam boiler singleblocks to pick from. 
+- Solid Boilers: They burn solid fuels to produce steam. Easy to manage.
+- Liquid Boilers: They produce more but can be harder to fuel. Generally best to not use these.
+- Solar Boilers: An easy option, but you need a big buffer to not run out at night.
+
+:::tip Multiblock Boilers
+The large bronze/steel boilers are multiblock variants of boilers which are quite a lot better than singleblocks. While you can continue to use steam for a few more tiers we highly recommend moving on to a more dense fuel.
+:::
+
+",
+  "icon_item": "gtceu:hp_steam_solar_boiler",
+  "id": "steam_production_2_2",
+  "parent": "none",
+  "positionX": 940,
+  "positionY": 580,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "early_physical_storage_2_2",
+      "required": 1b
+    },
+    {
+      "id": "fiery_bronze_2_2",
+      "required": 1b
+    },
+    {
+      "id": "fuel_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 8,
+      "item_id": "gtceu:tin_ingot",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 2,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 1,
+      "item_id": "gtceu:hp_steam_solid_boiler",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Steamy",
+  "tasks": [
+    {
+      "description": '"Steam"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:steam_production_task_0_copy_ba1e35df_copy_ca62a791",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Steam Production",
+  "visibility": "NORMAL"
+}

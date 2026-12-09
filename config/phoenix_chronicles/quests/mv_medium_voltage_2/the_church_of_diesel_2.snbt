@@ -61,7 +61,7 @@ In general, it is better to prioritize placing down more machines (§dparallelis
       "item_id": "gtceu:diesel_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:the_church_of_diesel_task_0_copy_257337b2",
+      "task_id": "phoenix_chronicles:the_church_of_diesel_task_0_copy_d558943c",
       "type": "item_check"
     }
   ],

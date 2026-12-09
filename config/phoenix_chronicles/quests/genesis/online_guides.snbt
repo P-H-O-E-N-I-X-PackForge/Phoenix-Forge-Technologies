@@ -1,8 +1,16 @@
 {
   "chapter": "GENESIS",
-  "description": "https://wiki.gtnewhorizons.com/wiki/Electricity
+  "description": "### These are a few helpful links to learn more about how GT/PFT works. 
 
-This website is for GregTech: New Horizons, but everything except the voltage names pertains to modern as well.",
+| Resource | Link | Usecase |
+|---|---|
+| PhoenixSuite Wiki | [Wiki](https://p-h-o-e-n-i-x-packforge.github.io/PhoenixSuite/wiki/) | Learning about Phoenix made mods |
+| GT:M Wiki | [GTM](https://gregtechceu.github.io/GregTech-Modern/1.21/) | Learning how base GT:M Works |
+
+For the two wikis, the *gameplay* sections of each will help you the most.
+
+Ofc feel free to check out the discords listed in this [quest](quest:phoenix_chronicles:discords) if you have any further questions!
+",
   "icon_item": "minecraft:written_book",
   "id": "online_guides",
   "parent": "none",

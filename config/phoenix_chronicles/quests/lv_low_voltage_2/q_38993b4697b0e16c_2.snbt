@@ -31,7 +31,7 @@ One of the more intricate crafting components, as it's made using a motor.",
       "item_id": "gtceu:lv_electric_piston",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_38993b4697b0e16c_task_0_copy_ef30b388",
+      "task_id": "phoenix_chronicles:q_38993b4697b0e16c_task_0_copy_75bec956",
       "type": "item_check"
     }
   ],

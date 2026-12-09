@@ -37,7 +37,7 @@ Moreover, crates can accept covers so this makes them really powerful for automa
       "item_id": "gtceu:steel_crate",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:gregtech_storage_task_0_copy_470a9734",
+      "task_id": "phoenix_chronicles:gregtech_storage_task_0_copy_a44f71c8",
       "type": "item_check"
     }
   ],

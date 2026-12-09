@@ -54,7 +54,7 @@ Whilst Multiblock generators are much more expensive, you'll find them to be muc
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:source_imbued_titanium_task_0_copy_bec85766",
+      "task_id": "phoenix_chronicles:source_imbued_titanium_task_0_copy_1df6d494",
       "type": "item_check"
     }
   ],

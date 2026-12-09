@@ -25,7 +25,7 @@
       "item_id": "phoenixcore:hv_source_input_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:source_logistics_task_0_copy_7a54e2c1",
+      "task_id": "phoenix_chronicles:source_logistics_task_0_copy_c985a0ac",
       "type": "item_check"
     }
   ],

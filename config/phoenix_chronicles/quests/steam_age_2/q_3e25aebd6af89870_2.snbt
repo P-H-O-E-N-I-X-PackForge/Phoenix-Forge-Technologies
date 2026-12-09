@@ -37,7 +37,7 @@ However, you can also make these in the crafting table.",
       "item_id": "gtceu:wood_plate",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3e25aebd6af89870_task_0_copy_e7b362c5",
+      "task_id": "phoenix_chronicles:q_3e25aebd6af89870_task_0_copy_745a0152",
       "type": "item_check"
     }
   ],

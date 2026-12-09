@@ -49,7 +49,7 @@ Furthermore, §aElectrotine§r can be separated for §dElectrum§r and §dRedsto
       "item_id": "gtceu:blue_alloy_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:blue_alloy_task_0_copy_0620dd3f",
+      "task_id": "phoenix_chronicles:blue_alloy_task_0_copy_e57d7af4",
       "type": "item_check"
     }
   ],

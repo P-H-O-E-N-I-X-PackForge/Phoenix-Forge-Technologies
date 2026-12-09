@@ -4,4 +4,3 @@ color: 8C6CFF
 icon: "minecraft:spyglass"
 enable_if: "conflux:discipline:void | !(conflux:discipline:phoenix | conflux:discipline:sculk | conflux:discipline:sealed_a | conflux:discipline:sealed_b | conflux:discipline:void)"
 chapters:
-  - VOID

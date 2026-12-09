@@ -35,7 +35,7 @@ Don't ignore our warning here - you're gonna need §ea lot§r§r of them. Luckil
       "item_id": "gtceu:indium_tin_barium_titanium_cuprate_single_wire",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:luv_superconductors_task_0_copy_0d2f9876",
+      "task_id": "phoenix_chronicles:luv_superconductors_task_0_copy_a9952927",
       "type": "item_check"
     },
     {
@@ -46,7 +46,7 @@ Don't ignore our warning here - you're gonna need §ea lot§r§r of them. Luckil
       "item_id": "phoenixcore:extremely_modified_space_grade_steel_single_wire",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:luv_superconductors_task_1_copy_23194f24",
+      "task_id": "phoenix_chronicles:luv_superconductors_task_1_copy_c74c6da4",
       "type": "item_check"
     }
   ],

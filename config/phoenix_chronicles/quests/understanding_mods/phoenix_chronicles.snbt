@@ -1,0 +1,25 @@
+{
+  "chapter": "UNDERSTANDING_MODS",
+  "description": "",
+  "icon_item": "phoenix_chronicles:chronicle_book",
+  "id": "phoenix_chronicles",
+  "parent": "none",
+  "positionX": 248,
+  "positionY": 80,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "CIRCLE",
+  "subtitle": "READ. I promise it will not kill you.",
+  "tasks": [
+    {
+      "body": "",
+      "description": '"Read it please. It will only harm you if you don\'t."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_info_69cd2482e3644c44ba5c08d89d335e7f",
+      "type": "info"
+    }
+  ],
+  "title": "Phoenix Chronicles",
+  "visibility": "NORMAL"
+}

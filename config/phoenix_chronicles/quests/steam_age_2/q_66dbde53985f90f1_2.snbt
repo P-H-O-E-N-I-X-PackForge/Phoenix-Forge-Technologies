@@ -56,7 +56,7 @@ Using the §3steam§r you design a machine to rotate gears attached to thick har
       "item_id": "gtceu:steam_grinder",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_66dbde53985f90f1_task_0_copy_bb9181b8",
+      "task_id": "phoenix_chronicles:q_66dbde53985f90f1_task_0_copy_843fe13c",
       "type": "item_check"
     },
     {
@@ -67,7 +67,7 @@ Using the §3steam§r you design a machine to rotate gears attached to thick har
       "item_id": "gtceu:steam_input_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_66dbde53985f90f1_task_1_copy_b10db035",
+      "task_id": "phoenix_chronicles:q_66dbde53985f90f1_task_1_copy_291c7191",
       "type": "item_check"
     },
     {
@@ -78,7 +78,7 @@ Using the §3steam§r you design a machine to rotate gears attached to thick har
       "item_id": "gtceu:steam_output_bus",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_66dbde53985f90f1_task_2_copy_6047f61e",
+      "task_id": "phoenix_chronicles:q_66dbde53985f90f1_task_2_copy_7963385b",
       "type": "item_check"
     },
     {
@@ -89,7 +89,7 @@ Using the §3steam§r you design a machine to rotate gears attached to thick har
       "item_id": "gtceu:steam_input_bus",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_66dbde53985f90f1_task_3_copy_bd1bdfca",
+      "task_id": "phoenix_chronicles:q_66dbde53985f90f1_task_3_copy_5432b9d5",
       "type": "item_check"
     },
     {
@@ -100,7 +100,7 @@ Using the §3steam§r you design a machine to rotate gears attached to thick har
       "item_id": "gtceu:steam_machine_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_66dbde53985f90f1_task_4_copy_2977c3f8",
+      "task_id": "phoenix_chronicles:q_66dbde53985f90f1_task_4_copy_71a10e74",
       "type": "item_check"
     }
   ],

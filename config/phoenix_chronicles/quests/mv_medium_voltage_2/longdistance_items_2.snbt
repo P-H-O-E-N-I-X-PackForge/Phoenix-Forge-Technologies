@@ -31,7 +31,7 @@ They also have a minimum distance between pipe endpoints, so you can't use these
       "item_id": "gtceu:long_distance_item_pipeline_endpoint",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:longdistance_items_task_0_copy_e269dfea",
+      "task_id": "phoenix_chronicles:longdistance_items_task_0_copy_cf0c017a",
       "type": "item_check"
     },
     {
@@ -42,7 +42,7 @@ They also have a minimum distance between pipe endpoints, so you can't use these
       "item_id": "gtceu:long_distance_item_pipeline",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:longdistance_items_task_1_copy_02299628",
+      "task_id": "phoenix_chronicles:longdistance_items_task_1_copy_62232a26",
       "type": "item_check"
     }
   ],

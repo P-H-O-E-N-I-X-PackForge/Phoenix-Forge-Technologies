@@ -47,7 +47,7 @@ Upgrade your Electric Blast Furnace with a §3MV Energy Hatch§r. Now, you can r
       "item_id": "gtceu:mv_energy_input_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:upgrade_your_ebf_task_0_copy_c4c6b7ba",
+      "task_id": "phoenix_chronicles:upgrade_your_ebf_task_0_copy_e9581c75",
       "type": "item_check"
     }
   ],

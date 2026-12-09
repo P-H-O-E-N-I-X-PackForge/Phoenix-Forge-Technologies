@@ -39,7 +39,7 @@ Invest in automation for these - you won't stop needing them.",
       "item_id": "gtceu:smd_transistor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:smd_components_task_0_copy_f2126370",
+      "task_id": "phoenix_chronicles:smd_components_task_0_copy_62f6ddc0",
       "type": "item_check"
     },
     {
@@ -50,7 +50,7 @@ Invest in automation for these - you won't stop needing them.",
       "item_id": "gtceu:smd_resistor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:smd_components_task_1_copy_df105516",
+      "task_id": "phoenix_chronicles:smd_components_task_1_copy_69084880",
       "type": "item_check"
     },
     {
@@ -61,7 +61,7 @@ Invest in automation for these - you won't stop needing them.",
       "item_id": "gtceu:smd_capacitor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:smd_components_task_2_copy_1fa7b709",
+      "task_id": "phoenix_chronicles:smd_components_task_2_copy_0bc44a9b",
       "type": "item_check"
     }
   ],

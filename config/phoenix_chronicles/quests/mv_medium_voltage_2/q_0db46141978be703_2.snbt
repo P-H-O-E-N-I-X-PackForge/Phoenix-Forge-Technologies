@@ -34,7 +34,7 @@
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_0db46141978be703_task_0_copy_a46af244",
+      "task_id": "phoenix_chronicles:q_0db46141978be703_task_0_copy_84497ac5",
       "type": "item_check"
     }
   ],

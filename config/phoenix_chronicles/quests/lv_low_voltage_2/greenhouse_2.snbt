@@ -46,7 +46,7 @@ You can also use this for automated §aResin§r. The yields are kept low to ince
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:greenhouse_task_0_copy_4c9c1e95",
+      "task_id": "phoenix_chronicles:greenhouse_task_0_copy_34f14306",
       "type": "item_check"
     }
   ],

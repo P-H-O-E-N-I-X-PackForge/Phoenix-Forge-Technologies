@@ -45,13 +45,13 @@ This thing is §la colossal noob trap§r, and you should §4ABSOLUTELY§r use so
       "item_id": "gtceu:tungstensteel_large_boiler",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:worst_combustion_task_0_copy_952f4b2c",
+      "task_id": "phoenix_chronicles:worst_combustion_task_0_copy_0a96cb5f",
       "type": "item_check"
     },
     {
       "description": '"Yup, totally crafted one."',
       "optional": 0b,
-      "task_id": "phoenix_chronicles:worst_combustion_task_1_copy_729119b6",
+      "task_id": "phoenix_chronicles:worst_combustion_task_1_copy_0e5f9cb8",
       "type": "checkmark"
     }
   ],

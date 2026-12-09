@@ -35,7 +35,7 @@ If you only have one §3Cleanroom§r, you'll need another for §aSterilized§r r
       "item_id": "gtceu:sterilizing_filter_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:sterilized_cleanroom_task_0_copy_91fa8e78",
+      "task_id": "phoenix_chronicles:sterilized_cleanroom_task_0_copy_4738eb4f",
       "type": "item_check"
     }
   ],

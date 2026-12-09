@@ -53,7 +53,7 @@ The process of smelting this valuable material can be cut down by about a third 
       "item_id": "phoenixcore:aluminfrost_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7567e885b7166603_task_0_copy_b610f074",
+      "task_id": "phoenix_chronicles:q_7567e885b7166603_task_0_copy_5ab84a89",
       "type": "item_check"
     }
   ],

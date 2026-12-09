@@ -34,7 +34,7 @@ Additionally, remember that these hatches require a §9Data Module§r for resear
       "item_id": "gtceu:uv_energy_input_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:upgrading_your_assembly_line_iii_task_0_copy_bee02218",
+      "task_id": "phoenix_chronicles:upgrading_your_assembly_line_iii_task_0_copy_d9de6625",
       "type": "item_check"
     },
     {
@@ -45,7 +45,7 @@ Additionally, remember that these hatches require a §9Data Module§r for resear
       "item_id": "gtceu:uv_energy_output_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:upgrading_your_assembly_line_iii_task_1_copy_6a6fa84b",
+      "task_id": "phoenix_chronicles:upgrading_your_assembly_line_iii_task_1_copy_ccee755d",
       "type": "item_check"
     }
   ],

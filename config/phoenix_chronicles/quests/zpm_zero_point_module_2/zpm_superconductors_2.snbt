@@ -29,7 +29,7 @@ You can also use them to make §9Superconducting Coils§r for cheaper.",
       "item_id": "gtceu:uranium_rhodium_dinaquadide_single_wire",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:zpm_superconductors_task_0_copy_d5a01dd9",
+      "task_id": "phoenix_chronicles:zpm_superconductors_task_0_copy_d9154062",
       "type": "item_check"
     }
   ],

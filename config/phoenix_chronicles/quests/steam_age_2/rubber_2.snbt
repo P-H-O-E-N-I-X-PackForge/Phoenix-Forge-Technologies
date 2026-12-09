@@ -37,7 +37,7 @@ You'll need a lot of rubber for later recipes, so plant many §2rubber trees§r 
       "item_id": "gtceu:rubber_plate",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:rubber_task_0_copy_e349f804",
+      "task_id": "phoenix_chronicles:rubber_task_0_copy_57c3a26a",
       "type": "item_check"
     }
   ],

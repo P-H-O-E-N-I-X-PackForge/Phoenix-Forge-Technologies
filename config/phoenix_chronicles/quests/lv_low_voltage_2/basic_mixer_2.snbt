@@ -37,7 +37,7 @@ Some alloys previously made by hand can also be made in the mixer, except at §a
       "item_id": "gtceu:lv_mixer",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:basic_mixer_task_0_copy_620e7e25",
+      "task_id": "phoenix_chronicles:basic_mixer_task_0_copy_8721fa88",
       "type": "item_check"
     }
   ],

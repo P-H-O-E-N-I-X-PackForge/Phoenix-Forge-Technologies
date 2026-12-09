@@ -53,12 +53,6 @@ The more you know!",
   "positionX": 206,
   "positionY": 391,
   "position_is_center": 1b,
-  "prerequisites": [
-    {
-      "id": "the_cleanroom_2",
-      "required": 1b
-    }
-  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,

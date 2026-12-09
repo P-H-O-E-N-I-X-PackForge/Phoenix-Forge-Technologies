@@ -42,7 +42,7 @@ To scan items, the process is relatively similar. In the §3Object Holder§r, pl
       "item_id": "gtceu:research_station",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:research_station_task_0_copy_f9c4b6b5",
+      "task_id": "phoenix_chronicles:research_station_task_0_copy_a66d5180",
       "type": "item_check"
     }
   ],

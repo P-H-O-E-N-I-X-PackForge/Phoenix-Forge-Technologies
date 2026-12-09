@@ -35,7 +35,7 @@ I do hope you have some decent §7steel production§r up as well as having your 
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3f44787140e21367_task_0_copy_e289b867",
+      "task_id": "phoenix_chronicles:q_3f44787140e21367_task_0_copy_50c8aeef",
       "type": "item_check"
     },
     {
@@ -46,7 +46,7 @@ I do hope you have some decent §7steel production§r up as well as having your 
       "item_id": "gtceu:steam_input_bus",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3f44787140e21367_task_1_copy_cf51156e",
+      "task_id": "phoenix_chronicles:q_3f44787140e21367_task_1_copy_a39f0b2a",
       "type": "item_check"
     },
     {
@@ -57,7 +57,7 @@ I do hope you have some decent §7steel production§r up as well as having your 
       "item_id": "gtceu:steam_input_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3f44787140e21367_task_2_copy_a26ba469",
+      "task_id": "phoenix_chronicles:q_3f44787140e21367_task_2_copy_9e9d2e3d",
       "type": "item_check"
     },
     {
@@ -68,7 +68,7 @@ I do hope you have some decent §7steel production§r up as well as having your 
       "item_id": "gtceu:steam_output_bus",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3f44787140e21367_task_3_copy_ba8957dd",
+      "task_id": "phoenix_chronicles:q_3f44787140e21367_task_3_copy_8292d89d",
       "type": "item_check"
     },
     {
@@ -79,7 +79,7 @@ I do hope you have some decent §7steel production§r up as well as having your 
       "item_id": "gtceu:steel_frame",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3f44787140e21367_task_4_copy_c8906c63",
+      "task_id": "phoenix_chronicles:q_3f44787140e21367_task_4_copy_aec87ef7",
       "type": "item_check"
     },
     {
@@ -90,7 +90,7 @@ I do hope you have some decent §7steel production§r up as well as having your 
       "item_id": "gtceu:bronze_firebox_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3f44787140e21367_task_5_copy_f9c052ef",
+      "task_id": "phoenix_chronicles:q_3f44787140e21367_task_5_copy_a8a02fec",
       "type": "item_check"
     },
     {
@@ -101,7 +101,7 @@ I do hope you have some decent §7steel production§r up as well as having your 
       "item_id": "gtceu:steam_machine_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3f44787140e21367_task_6_copy_f00b137c",
+      "task_id": "phoenix_chronicles:q_3f44787140e21367_task_6_copy_43609e51",
       "type": "item_check"
     }
   ],

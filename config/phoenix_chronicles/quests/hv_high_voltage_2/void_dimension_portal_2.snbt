@@ -31,7 +31,7 @@ It wouldn't be unwise to procure some manner of §aflight§r before venturing he
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:void_dimension_portal_task_0_copy_64b7f6cf",
+      "task_id": "phoenix_chronicles:void_dimension_portal_task_0_copy_fd65ca49",
       "type": "item_check"
     }
   ],

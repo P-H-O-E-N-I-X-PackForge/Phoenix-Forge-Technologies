@@ -37,7 +37,7 @@ Beyond that, you needed to craft the Diamond Ring. This calls for a significant 
       "item_id": "angelring:angel_ring",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_3c7d927ba16e2e19_task_0_copy_0d2791eb",
+      "task_id": "phoenix_chronicles:q_3c7d927ba16e2e19_task_0_copy_4d43f4df",
       "type": "item_check"
     }
   ],

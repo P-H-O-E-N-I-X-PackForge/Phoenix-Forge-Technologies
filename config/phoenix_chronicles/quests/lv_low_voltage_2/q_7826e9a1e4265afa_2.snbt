@@ -52,7 +52,7 @@ Memory: The §bLoot Fabricator§r remembers your preferred mob drop, even if the
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_7826e9a1e4265afa_task_0_copy_5b411aa3",
+      "task_id": "phoenix_chronicles:q_7826e9a1e4265afa_task_0_copy_65a863aa",
       "type": "item_check"
     }
   ],

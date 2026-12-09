@@ -39,7 +39,7 @@ Next, you'll need to acquire §bpermafrost§r ore and extract its dust. Creating
       "item_id": "phoenixcore:unrefined_aluminfrost_dust",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:aluminfrost_dust_task_0_copy_8d5baa82",
+      "task_id": "phoenix_chronicles:aluminfrost_dust_task_0_copy_39f3d4d7",
       "type": "item_check"
     }
   ],

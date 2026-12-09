@@ -54,7 +54,7 @@ We'll start you off with a 5x5x5 Cleanroom, but you should upgrade its size when
       "item_id": "gtceu:cleanroom",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:the_cleanroom_task_0_copy_861d2a3a",
+      "task_id": "phoenix_chronicles:the_cleanroom_task_0_copy_7c2e1ec2",
       "type": "item_check"
     },
     {
@@ -65,7 +65,7 @@ We'll start you off with a 5x5x5 Cleanroom, but you should upgrade its size when
       "item_id": "gtceu:filter_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:the_cleanroom_task_1_copy_ad499f53",
+      "task_id": "phoenix_chronicles:the_cleanroom_task_1_copy_bf938f1f",
       "type": "item_check"
     },
     {
@@ -76,7 +76,7 @@ We'll start you off with a 5x5x5 Cleanroom, but you should upgrade its size when
       "item_id": "gtceu:cleanroom_glass",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:the_cleanroom_task_2_copy_4ea87b9e",
+      "task_id": "phoenix_chronicles:the_cleanroom_task_2_copy_09f2e143",
       "type": "item_check"
     }
   ],

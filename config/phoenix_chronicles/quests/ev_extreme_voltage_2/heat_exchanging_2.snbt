@@ -32,7 +32,7 @@
       "item_id": "phoenixcore:fissile_safe_gearbox_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:heat_exchanging_task_0_copy_6ebe2ca3",
+      "task_id": "phoenix_chronicles:heat_exchanging_task_0_copy_811f75ec",
       "type": "item_check"
     },
     {
@@ -43,7 +43,7 @@
       "item_id": "phoenixcore:fissile_reaction_safe_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:heat_exchanging_task_1_copy_02cb9558",
+      "task_id": "phoenix_chronicles:heat_exchanging_task_1_copy_ffe54d84",
       "type": "item_check"
     },
     {
@@ -54,7 +54,7 @@
       "item_id": "phoenixcore:fissile_heat_safe_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:heat_exchanging_task_2_copy_9a2f7dc2",
+      "task_id": "phoenix_chronicles:heat_exchanging_task_2_copy_450336b3",
       "type": "item_check"
     },
     {
@@ -65,7 +65,7 @@
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:heat_exchanging_task_3_copy_47c02542",
+      "task_id": "phoenix_chronicles:heat_exchanging_task_3_copy_48b4d425",
       "type": "item_check"
     }
   ],

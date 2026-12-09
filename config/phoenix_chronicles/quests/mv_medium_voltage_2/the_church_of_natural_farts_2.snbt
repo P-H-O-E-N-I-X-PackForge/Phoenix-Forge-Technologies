@@ -38,7 +38,7 @@ Use of a §3Centrifuge§r to separate into §aLPG§r and §aMethane§r should al
       "item_id": "gtceu:refinery_gas_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:the_church_of_natural_farts_task_0_copy_fe651f95",
+      "task_id": "phoenix_chronicles:the_church_of_natural_farts_task_0_copy_42522a61",
       "type": "item_check"
     },
     {
@@ -49,7 +49,7 @@ Use of a §3Centrifuge§r to separate into §aLPG§r and §aMethane§r should al
       "item_id": "gtceu:methane_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:the_church_of_natural_farts_task_1_copy_9b030814",
+      "task_id": "phoenix_chronicles:the_church_of_natural_farts_task_1_copy_5123000c",
       "type": "item_check"
     },
     {
@@ -60,7 +60,7 @@ Use of a §3Centrifuge§r to separate into §aLPG§r and §aMethane§r should al
       "item_id": "gtceu:lpg_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:the_church_of_natural_farts_task_2_copy_939ddd49",
+      "task_id": "phoenix_chronicles:the_church_of_natural_farts_task_2_copy_577c8c6e",
       "type": "item_check"
     }
   ],

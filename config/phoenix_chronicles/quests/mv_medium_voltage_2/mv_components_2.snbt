@@ -41,7 +41,7 @@ Conveyors, Pumps and Robot Arms are objective upgrades to §7LV§r versions if y
       "item_id": "gtceu:mv_electric_motor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:mv_components_task_0_copy_c7981f06",
+      "task_id": "phoenix_chronicles:mv_components_task_0_copy_5bfff140",
       "type": "item_check"
     },
     {
@@ -52,7 +52,7 @@ Conveyors, Pumps and Robot Arms are objective upgrades to §7LV§r versions if y
       "item_id": "gtceu:mv_electric_piston",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:mv_components_task_1_copy_b16e7ced",
+      "task_id": "phoenix_chronicles:mv_components_task_1_copy_0f93dc29",
       "type": "item_check"
     },
     {
@@ -63,7 +63,7 @@ Conveyors, Pumps and Robot Arms are objective upgrades to §7LV§r versions if y
       "item_id": "gtceu:mv_electric_pump",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:mv_components_task_2_copy_f4c028b8",
+      "task_id": "phoenix_chronicles:mv_components_task_2_copy_59254265",
       "type": "item_check"
     },
     {
@@ -74,7 +74,7 @@ Conveyors, Pumps and Robot Arms are objective upgrades to §7LV§r versions if y
       "item_id": "gtceu:mv_conveyor_module",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:mv_components_task_3_copy_1a5e8bec",
+      "task_id": "phoenix_chronicles:mv_components_task_3_copy_3a3df0d4",
       "type": "item_check"
     },
     {
@@ -85,7 +85,7 @@ Conveyors, Pumps and Robot Arms are objective upgrades to §7LV§r versions if y
       "item_id": "gtceu:mv_robot_arm",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:mv_components_task_4_copy_7ed5ab3c",
+      "task_id": "phoenix_chronicles:mv_components_task_4_copy_41e89d7f",
       "type": "item_check"
     },
     {
@@ -96,7 +96,7 @@ Conveyors, Pumps and Robot Arms are objective upgrades to §7LV§r versions if y
       "item_id": "gtceu:mv_emitter",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:mv_components_task_5_copy_a56ae42d",
+      "task_id": "phoenix_chronicles:mv_components_task_5_copy_2b904156",
       "type": "item_check"
     }
   ],

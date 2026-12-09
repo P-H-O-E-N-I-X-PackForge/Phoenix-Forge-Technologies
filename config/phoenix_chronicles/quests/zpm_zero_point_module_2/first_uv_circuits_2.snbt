@@ -35,7 +35,7 @@ Passing over the ingredients we've already seen before, watch out for the §6HSS
       "item_id": "gtceu:crystal_processor_mainframe",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:first_uv_circuits_task_0_copy_7103fd93",
+      "task_id": "phoenix_chronicles:first_uv_circuits_task_0_copy_ce0acf09",
       "type": "item_check"
     }
   ],

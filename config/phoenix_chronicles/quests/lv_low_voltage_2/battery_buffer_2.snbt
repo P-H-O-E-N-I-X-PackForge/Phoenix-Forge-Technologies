@@ -39,7 +39,7 @@ This is a must have if you don't have unlimited power at hand. Get §eany§r §7
       "item_id": "gtceu:lv_battery_buffer_4x",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:battery_buffer_task_0_copy_a09cc902",
+      "task_id": "phoenix_chronicles:battery_buffer_task_0_copy_8b92e91c",
       "type": "item_check"
     }
   ],

@@ -61,7 +61,7 @@ The other PGM salts have their own special mini-chain associated to them - more 
       "item_id": "gtceu:platinum_group_sludge_dust",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:platinum_group_processing_task_0_copy_5c03de62",
+      "task_id": "phoenix_chronicles:platinum_group_processing_task_0_copy_cef7695f",
       "type": "item_check"
     }
   ],

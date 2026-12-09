@@ -51,6 +51,12 @@
 	# Range: 0 ~ 300
 	drygmyQuantityCap = 5
 
+[alakarkinos]
+	#How much mana alakarkinos consume per generation
+	# Default: 1000
+	# Range: 0 ~ 10000
+	alakarkinosSourceCost = 1000
+
 #Items
 [item]
 	#Spawn Caster Tomes in Dungeon Loot?
@@ -89,9 +95,3 @@
 	# Default: 100
 	# Range: > 0
 	maxLogEvents = 100
-
-[alakarkinos]
-	#How much mana alakarkinos consume per generation
-	# Default: 1000
-	# Range: 0 ~ 10000
-	alakarkinosSourceCost = 1000

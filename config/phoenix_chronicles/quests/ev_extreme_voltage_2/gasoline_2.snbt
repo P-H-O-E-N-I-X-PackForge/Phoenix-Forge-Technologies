@@ -34,7 +34,7 @@ It's completely §doptional§r, so we'll let you figure out how to obtain it, wi
       "item_id": "gtceu:gasoline_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:gasoline_task_0_copy_c15af134",
+      "task_id": "phoenix_chronicles:gasoline_task_0_copy_7e0fa9cb",
       "type": "item_check"
     }
   ],

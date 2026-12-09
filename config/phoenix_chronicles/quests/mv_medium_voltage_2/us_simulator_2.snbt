@@ -56,7 +56,7 @@ Oil spouts are a §6great starting point§r - they will tide you over until you 
       "item_id": "gtceu:oil_bucket",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:us_simulator_task_0_copy_8ad620df",
+      "task_id": "phoenix_chronicles:us_simulator_task_0_copy_5b88d502",
       "type": "item_check"
     }
   ],

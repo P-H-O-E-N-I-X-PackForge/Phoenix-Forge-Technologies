@@ -75,7 +75,7 @@ Keep in mind Maintenance hatches cannot wallshare.",
       "item_id": "gtceu:large_chemical_reactor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:large_chemical_reactor_task_0_copy_bd1df0e4",
+      "task_id": "phoenix_chronicles:large_chemical_reactor_task_0_copy_8ce05ee6",
       "type": "item_check"
     },
     {
@@ -86,7 +86,7 @@ Keep in mind Maintenance hatches cannot wallshare.",
       "item_id": "gtceu:inert_machine_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:large_chemical_reactor_task_1_copy_32b760ca",
+      "task_id": "phoenix_chronicles:large_chemical_reactor_task_1_copy_41326e34",
       "type": "item_check"
     },
     {
@@ -97,7 +97,7 @@ Keep in mind Maintenance hatches cannot wallshare.",
       "item_id": "gtceu:ptfe_pipe_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:large_chemical_reactor_task_2_copy_8c0b3fb4",
+      "task_id": "phoenix_chronicles:large_chemical_reactor_task_2_copy_cf34d1e3",
       "type": "item_check"
     }
   ],

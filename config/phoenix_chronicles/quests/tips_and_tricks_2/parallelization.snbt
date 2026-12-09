@@ -13,12 +13,6 @@ Power cost is based on the current recipe being run, times the number of §4para
   "positionX": 629,
   "positionY": 391,
   "position_is_center": 1b,
-  "prerequisites": [
-    {
-      "id": "gregicality_multiblocks_2",
-      "required": 1b
-    }
-  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,

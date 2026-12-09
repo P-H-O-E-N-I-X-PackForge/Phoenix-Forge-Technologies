@@ -30,7 +30,7 @@
       "item_id": "gtceu:hv_assembler",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:hv_assembling_machine_task_0_copy_fdc84cd0",
+      "task_id": "phoenix_chronicles:hv_assembling_machine_task_0_copy_da3fa7cc",
       "type": "item_check"
     }
   ],

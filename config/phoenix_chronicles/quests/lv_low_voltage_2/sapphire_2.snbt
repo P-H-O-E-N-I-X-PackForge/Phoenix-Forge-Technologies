@@ -39,13 +39,13 @@ It would be wise to obtain enough Sapphire to electrolyze into a full stack of Â
       "item_id": "gtceu:sapphire_dust",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:sapphire_task_0_copy_0a373633",
+      "task_id": "phoenix_chronicles:sapphire_task_0_copy_41105447",
       "type": "item_check"
     },
     {
       "description": '"I\'m not finding any Sapphire, thank you."',
       "optional": 0b,
-      "task_id": "phoenix_chronicles:sapphire_task_1_copy_3df47ae8",
+      "task_id": "phoenix_chronicles:sapphire_task_1_copy_31ef77b3",
       "type": "checkmark"
     }
   ],

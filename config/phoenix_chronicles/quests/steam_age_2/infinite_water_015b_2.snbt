@@ -26,10 +26,10 @@
       "consume": 0b,
       "count": 1,
       "description": '"watercollector"',
-      "item_id": "minecraft:air",
+      "item_id": "phoenixcore:ulv_water_source",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:infinite_water_015b_task_0_copy_0a1c58f6",
+      "task_id": "phoenix_chronicles:infinite_water_015b_task_0_copy_4d98d458",
       "type": "item_check"
     }
   ],

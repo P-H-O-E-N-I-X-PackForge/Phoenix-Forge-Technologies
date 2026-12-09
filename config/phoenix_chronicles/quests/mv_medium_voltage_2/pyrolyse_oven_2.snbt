@@ -78,7 +78,7 @@ The Pyrolyse Oven remains §doptional§r. However, it is very rewarding to const
       "item_id": "gtceu:pyrolyse_oven",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:pyrolyse_oven_task_0_copy_5a991b2f",
+      "task_id": "phoenix_chronicles:pyrolyse_oven_task_0_copy_cb4d4f7e",
       "type": "item_check"
     }
   ],

@@ -47,7 +47,7 @@ On the topic of the §aNether Air§r which is required in the recipe: take a loo
       "item_id": "gtceu:nether_star_dust",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:nether_stars_task_0_copy_18cd5ad6",
+      "task_id": "phoenix_chronicles:nether_stars_task_0_copy_40f09d21",
       "type": "item_check"
     },
     {
@@ -56,7 +56,7 @@ On the topic of the §aNether Air§r which is required in the recipe: take a loo
       "required": 1,
       "sticky": 1b,
       "tag": "forge:gems/nether_star",
-      "task_id": "phoenix_chronicles:nether_stars_task_1_copy_ea346448",
+      "task_id": "phoenix_chronicles:nether_stars_task_1_copy_6cae9d04",
       "type": "tag_item"
     }
   ],

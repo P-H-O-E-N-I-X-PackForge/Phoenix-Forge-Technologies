@@ -47,7 +47,7 @@ Upgrading this to its §2GCYM§r variant isn't a bad idea.
       "item_id": "gtceu:iv_assembler",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:iv_assembler_task_0_copy_92a1b3c2",
+      "task_id": "phoenix_chronicles:iv_assembler_task_0_copy_e7743166",
       "type": "item_check"
     },
     {
@@ -58,7 +58,7 @@ Upgrading this to its §2GCYM§r variant isn't a bad idea.
       "item_id": "gtceu:large_assembler",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:iv_assembler_task_1_copy_770217c3",
+      "task_id": "phoenix_chronicles:iv_assembler_task_1_copy_09ee5ce9",
       "type": "item_check"
     }
   ],

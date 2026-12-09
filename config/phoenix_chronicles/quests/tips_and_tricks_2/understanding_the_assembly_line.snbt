@@ -20,12 +20,6 @@ This quest won't explain how to do this entirely §7(due to it being off by defa
   "positionX": 286,
   "positionY": 391,
   "position_is_center": 1b,
-  "prerequisites": [
-    {
-      "id": "assembly_line_2",
-      "required": 1b
-    }
-  ],
   "repeat_cooldown_hours": 24,
   "repeat_mode": "NONE",
   "require_all_prereqs": 1b,

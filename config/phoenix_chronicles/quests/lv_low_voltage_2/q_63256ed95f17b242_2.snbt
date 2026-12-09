@@ -46,7 +46,7 @@ It can also recycle various components and machines back to their original mater
       "item_id": "gtceu:lv_arc_furnace",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_63256ed95f17b242_task_0_copy_b813c669",
+      "task_id": "phoenix_chronicles:q_63256ed95f17b242_task_0_copy_0d6128ee",
       "type": "item_check"
     }
   ],

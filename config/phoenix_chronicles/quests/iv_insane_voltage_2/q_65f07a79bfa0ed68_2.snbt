@@ -39,7 +39,7 @@ Can your production lines handle the §e§lblistering speed required,§r or will
       "item_id": "phoenixcore:u235_fuel_pellet",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_65f07a79bfa0ed68_task_0_copy_97074474",
+      "task_id": "phoenix_chronicles:q_65f07a79bfa0ed68_task_0_copy_3d9458ee",
       "type": "item_check"
     }
   ],

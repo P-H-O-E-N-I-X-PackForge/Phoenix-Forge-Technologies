@@ -1,19 +1,17 @@
 {
   "chapter": "STEAM_AGE",
-  "description": "Ah yes, §3steam§r. A wonderful source of power that uses the pressure and heat of steam to move machinery to further increase the power of technology. With the buff to GregTech steam, it is now even easier to use your steam to power all those delightful §6steam multiblocks§r.
+  "description": "Ah yes, §3steam§r. A wonderful source of §bpower§r that uses the pressure and heat of steam to move machinery to further increase the power of §6technology§r. With the buff to **§9GregTech§r** steam, it is now even easier to use your steam to power all those delightful §6steam multiblocks§r.
 
-§aGreg Solid Boilers§r: Use solid burnable fuels to produce steam. These are the easiest to fuel; just grab some logs or coal, and you can get quite a decent amount of steam from coal.
+There are three types of steam boiler singleblocks to pick from. 
+- Solid Boilers: They burn solid fuels to produce steam. Easy to manage.
+- Liquid Boilers: They produce more but can be harder to fuel. Generally best to not use these.
+- Solar Boilers: An easy option, but you need a big buffer to not run out at night.
 
-§aGreg Liquid Boilers§r: Use lava or creosote to make steam. Creosote can be obtained nicely from the §8coke oven§r. Below are the best fuels to sustain your creosote production:
+:::tip Multiblock Boilers
+The large bronze/steel boilers are multiblock variants of boilers which are quite a lot better than singleblocks. While you can continue to use steam for a few more tiers we highly recommend moving on to a more dense fuel.
+:::
 
-coal => can sustain 8 HPLB
-logs => can sustain 4 HPLB However, I do not suggest running liquid boilers because of the fast production of sugarcane from sand.
-
----
-
-
-
-§aGreg Solar Boilers§r: Use the power of the sun to provide heat for your steam production. These are quite nice as they are passive steam during the day but have a higher initial investment than solid or liquid boilers.",
+",
   "icon_item": "gtceu:hp_steam_solar_boiler",
   "id": "steam_production",
   "parent": "none",

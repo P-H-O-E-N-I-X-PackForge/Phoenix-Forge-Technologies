@@ -30,7 +30,7 @@ Don't forget about the §d16 amp§r versions!",
       "item_id": "gtceu:uhv_energy_input_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:upgrading_your_assembly_line_for_the_last_time_task_0_copy_79550d7b",
+      "task_id": "phoenix_chronicles:upgrading_your_assembly_line_for_the_last_time_task_0_copy_994bdbeb",
       "type": "item_check"
     },
     {
@@ -41,7 +41,7 @@ Don't forget about the §d16 amp§r versions!",
       "item_id": "gtceu:uhv_energy_output_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:upgrading_your_assembly_line_for_the_last_time_task_1_copy_3334a9fe",
+      "task_id": "phoenix_chronicles:upgrading_your_assembly_line_for_the_last_time_task_1_copy_b046d341",
       "type": "item_check"
     }
   ],

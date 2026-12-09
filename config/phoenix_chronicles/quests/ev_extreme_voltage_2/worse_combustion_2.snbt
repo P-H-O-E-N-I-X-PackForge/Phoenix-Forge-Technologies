@@ -48,13 +48,13 @@ This thing absolutely isn't worth it, and there are so many better options for p
       "item_id": "gtceu:titanium_large_boiler",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:worse_combustion_task_0_copy_73056ae1",
+      "task_id": "phoenix_chronicles:worse_combustion_task_0_copy_a910656c",
       "type": "item_check"
     },
     {
       "description": '"I wasn\'t going to craft one anyway"',
       "optional": 0b,
-      "task_id": "phoenix_chronicles:worse_combustion_task_1_copy_71257273",
+      "task_id": "phoenix_chronicles:worse_combustion_task_1_copy_676067c2",
       "type": "checkmark"
     }
   ],

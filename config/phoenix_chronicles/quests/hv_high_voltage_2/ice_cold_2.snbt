@@ -31,7 +31,7 @@ Since §eHot Ingots§r §churt you§r when held, item routing will be very usefu
       "item_id": "gtceu:vacuum_freezer",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:ice_cold_task_0_copy_b18c6766",
+      "task_id": "phoenix_chronicles:ice_cold_task_0_copy_71686140",
       "type": "item_check"
     }
   ],

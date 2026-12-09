@@ -48,7 +48,7 @@ To construct this vital multiblock, you'll need unique materials from §aArs Nou
       "item_id": "phoenixcore:alchemical_imbuer",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_0_copy_a8e00f4c",
+      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_0_copy_1c79e78d",
       "type": "item_check"
     },
     {
@@ -59,7 +59,7 @@ To construct this vital multiblock, you'll need unique materials from §aArs Nou
       "item_id": "ars_nouveau:arcane_core",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_1_copy_0f65c21b",
+      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_1_copy_0c157568",
       "type": "item_check"
     },
     {
@@ -70,7 +70,7 @@ To construct this vital multiblock, you'll need unique materials from §aArs Nou
       "item_id": "ars_nouveau:agronomic_sourcelink",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_2_copy_4a457fb7",
+      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_2_copy_3eda27f3",
       "type": "item_check"
     },
     {
@@ -81,7 +81,7 @@ To construct this vital multiblock, you'll need unique materials from §aArs Nou
       "item_id": "gtceu:tempered_glass",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_3_copy_51cd2709",
+      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_3_copy_11be4770",
       "type": "item_check"
     },
     {
@@ -92,7 +92,7 @@ To construct this vital multiblock, you'll need unique materials from §aArs Nou
       "item_id": "gtceu:clean_machine_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_4_copy_5f4edbe0",
+      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_4_copy_73fe1619",
       "type": "item_check"
     },
     {
@@ -103,7 +103,7 @@ To construct this vital multiblock, you'll need unique materials from §aArs Nou
       "item_id": "ars_nouveau:magebloom_block",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_5_copy_c9a8e67a",
+      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_5_copy_18f46d21",
       "type": "item_check"
     },
     {
@@ -114,7 +114,7 @@ To construct this vital multiblock, you'll need unique materials from §aArs Nou
       "item_id": "ars_nouveau:void_prism",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_6_copy_05aff9aa",
+      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_6_copy_01ab19e3",
       "type": "item_check"
     },
     {
@@ -125,7 +125,7 @@ To construct this vital multiblock, you'll need unique materials from §aArs Nou
       "item_id": "ars_nouveau:source_gem_block",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_7_copy_5cddfce4",
+      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_7_copy_8c70889f",
       "type": "item_check"
     },
     {
@@ -136,7 +136,7 @@ To construct this vital multiblock, you'll need unique materials from §aArs Nou
       "item_id": "ars_nouveau:sourcestone",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_8_copy_c2e162d0",
+      "task_id": "phoenix_chronicles:q_2d6f0875cc953c16_task_8_copy_9a3737ec",
       "type": "item_check"
     }
   ],

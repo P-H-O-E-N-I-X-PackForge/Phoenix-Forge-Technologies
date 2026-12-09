@@ -33,7 +33,7 @@ Here, this slightly §6impure Nevvonian Steel§r is used to make the §3assemble
       "item_id": "phoenixcore:eighty_five_percent_pure_nevonian_steel_ingot",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:true_beauty_begins_with_many_impurities_task_0_copy_2ae7fa93",
+      "task_id": "phoenix_chronicles:true_beauty_begins_with_many_impurities_task_0_copy_aae3b991",
       "type": "item_check"
     }
   ],

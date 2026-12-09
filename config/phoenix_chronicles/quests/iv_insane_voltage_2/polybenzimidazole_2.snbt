@@ -53,7 +53,7 @@
       "item_id": "gtceu:polybenzimidazole_ingot",
       "optional": 1b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:polybenzimidazole_task_0_copy_dc872257",
+      "task_id": "phoenix_chronicles:polybenzimidazole_task_0_copy_d827c4fd",
       "type": "item_check"
     },
     {
@@ -64,7 +64,7 @@
       "item_id": "gtceu:polybenzimidazole_plate",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:polybenzimidazole_task_1_copy_10e884fe",
+      "task_id": "phoenix_chronicles:polybenzimidazole_task_1_copy_6c7534f8",
       "type": "item_check"
     }
   ],

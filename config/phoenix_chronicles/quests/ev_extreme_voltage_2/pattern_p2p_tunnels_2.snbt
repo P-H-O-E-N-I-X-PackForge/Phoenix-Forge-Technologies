@@ -32,7 +32,7 @@ The Pattern P2P Tunnel also respects §eBlocking Mode§r, which is set in the in
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:pattern_p2p_tunnels_task_0_copy_b4a6aecd",
+      "task_id": "phoenix_chronicles:pattern_p2p_tunnels_task_0_copy_19d6f244",
       "type": "item_check"
     }
   ],

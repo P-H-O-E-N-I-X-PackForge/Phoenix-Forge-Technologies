@@ -33,7 +33,7 @@ Capacitors are commonly used in computers to store information during power fail
       "item_id": "gtceu:capacitor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:capacitors_task_0_copy_8cfb5d5d",
+      "task_id": "phoenix_chronicles:capacitors_task_0_copy_f6bf3b09",
       "type": "item_check"
     }
   ],

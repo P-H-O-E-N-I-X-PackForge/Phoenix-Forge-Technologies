@@ -35,7 +35,7 @@ Get §eeither§r to finish this quest.",
       "item_id": "gtceu:potin_quadruple_fluid_pipe",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:multiple_channel_pipes_task_0_copy_314ac0ab",
+      "task_id": "phoenix_chronicles:multiple_channel_pipes_task_0_copy_1aaa3e5f",
       "type": "item_check"
     }
   ],

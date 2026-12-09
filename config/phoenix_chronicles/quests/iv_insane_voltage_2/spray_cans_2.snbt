@@ -29,7 +29,7 @@ One final thing, if you fill up a spray can with §6Acetone§r, you can use it t
       "item_id": "gtceu:empty_spray_can",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:spray_cans_task_0_copy_4f261ba5",
+      "task_id": "phoenix_chronicles:spray_cans_task_0_copy_9240ce60",
       "type": "item_check"
     }
   ],

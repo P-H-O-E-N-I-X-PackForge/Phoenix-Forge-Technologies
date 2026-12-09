@@ -37,7 +37,7 @@ They can contain both §6Fluids and Items simultaneously§r, meaning you can sim
       "item_id": "gtceu:luv_dual_input_hatch",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:two_hatches_for_the_price_of_one_task_0_copy_e5672095",
+      "task_id": "phoenix_chronicles:two_hatches_for_the_price_of_one_task_0_copy_06bd102b",
       "type": "item_check"
     }
   ],

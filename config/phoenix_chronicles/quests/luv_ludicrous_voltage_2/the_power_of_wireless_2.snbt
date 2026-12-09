@@ -30,7 +30,7 @@
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:the_power_of_wireless_task_0_copy_70ca6711",
+      "task_id": "phoenix_chronicles:the_power_of_wireless_task_0_copy_5f1bde4e",
       "type": "item_check"
     }
   ],

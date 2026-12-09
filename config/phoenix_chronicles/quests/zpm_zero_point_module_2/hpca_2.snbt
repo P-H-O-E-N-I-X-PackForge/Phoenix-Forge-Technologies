@@ -69,7 +69,7 @@ Don't feel forced to go for 16 CWU/t immediately. There's lots to do in between 
       "item_id": "gtceu:high_performance_computation_array",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:hpca_task_0_copy_5d12a255",
+      "task_id": "phoenix_chronicles:hpca_task_0_copy_722b0f92",
       "type": "item_check"
     }
   ],

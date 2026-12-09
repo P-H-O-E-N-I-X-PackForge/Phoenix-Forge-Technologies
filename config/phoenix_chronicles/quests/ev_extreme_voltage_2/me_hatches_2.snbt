@@ -29,7 +29,7 @@
       "item_id": "gtceu:me_input_bus",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:me_hatches_task_0_copy_030d01d5",
+      "task_id": "phoenix_chronicles:me_hatches_task_0_copy_c1468acd",
       "type": "item_check"
     }
   ],

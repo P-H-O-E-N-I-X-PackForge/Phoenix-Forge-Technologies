@@ -35,7 +35,7 @@ The §bMV §3Assembler§r unlocks §eTransistors§r, §eCapacitors§r and §eInd
       "item_id": "gtceu:mv_assembler",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:advanced_assembler_task_0_copy_090d718e",
+      "task_id": "phoenix_chronicles:advanced_assembler_task_0_copy_f79d33f9",
       "type": "item_check"
     }
   ],

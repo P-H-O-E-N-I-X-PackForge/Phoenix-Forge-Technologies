@@ -41,7 +41,7 @@ It can also overclock lower voltage recipes, such as those in the Mk1 reactor. S
       "item_id": "gtceu:zpm_fusion_reactor",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:fusion_reactor_ii_task_0_copy_25de14a6",
+      "task_id": "phoenix_chronicles:fusion_reactor_ii_task_0_copy_b607dd2e",
       "type": "item_check"
     }
   ],

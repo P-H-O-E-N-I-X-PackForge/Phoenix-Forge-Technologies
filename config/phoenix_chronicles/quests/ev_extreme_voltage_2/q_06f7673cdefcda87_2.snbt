@@ -45,7 +45,7 @@ Learning of §cPhoenixForge Technologies§r has taught you many things, but one 
       "item_id": "minecraft:air",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_06f7673cdefcda87_task_0_copy_49cb092e",
+      "task_id": "phoenix_chronicles:q_06f7673cdefcda87_task_0_copy_0d6be9ce",
       "type": "item_check"
     },
     {
@@ -56,7 +56,7 @@ Learning of §cPhoenixForge Technologies§r has taught you many things, but one 
       "item_id": "gtceu:titanium_frame",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_06f7673cdefcda87_task_1_copy_0722827b",
+      "task_id": "phoenix_chronicles:q_06f7673cdefcda87_task_1_copy_9119f091",
       "type": "item_check"
     },
     {
@@ -67,7 +67,7 @@ Learning of §cPhoenixForge Technologies§r has taught you many things, but one 
       "item_id": "gtceu:titanium_firebox_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_06f7673cdefcda87_task_2_copy_9f91791c",
+      "task_id": "phoenix_chronicles:q_06f7673cdefcda87_task_2_copy_ff541578",
       "type": "item_check"
     },
     {
@@ -78,7 +78,7 @@ Learning of §cPhoenixForge Technologies§r has taught you many things, but one 
       "item_id": "gtceu:nichrome_coil_block",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_06f7673cdefcda87_task_3_copy_21e49373",
+      "task_id": "phoenix_chronicles:q_06f7673cdefcda87_task_3_copy_8ed28750",
       "type": "item_check"
     },
     {
@@ -89,7 +89,7 @@ Learning of §cPhoenixForge Technologies§r has taught you many things, but one 
       "item_id": "gtceu:titanium_gearbox",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_06f7673cdefcda87_task_4_copy_b650ace2",
+      "task_id": "phoenix_chronicles:q_06f7673cdefcda87_task_4_copy_38f66c4f",
       "type": "item_check"
     },
     {
@@ -100,7 +100,7 @@ Learning of §cPhoenixForge Technologies§r has taught you many things, but one 
       "item_id": "gtceu:high_temperature_smelting_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_06f7673cdefcda87_task_5_copy_6947b70e",
+      "task_id": "phoenix_chronicles:q_06f7673cdefcda87_task_5_copy_32420be7",
       "type": "item_check"
     },
     {
@@ -111,7 +111,7 @@ Learning of §cPhoenixForge Technologies§r has taught you many things, but one 
       "item_id": "gtceu:stable_machine_casing",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_06f7673cdefcda87_task_6_copy_4dd5125e",
+      "task_id": "phoenix_chronicles:q_06f7673cdefcda87_task_6_copy_e0f9fa3e",
       "type": "item_check"
     }
   ],

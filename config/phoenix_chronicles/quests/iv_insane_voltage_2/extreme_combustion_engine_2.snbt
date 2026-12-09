@@ -54,7 +54,7 @@ The §3ECE§r is also void-free, unlike Large Turbines. Any energy that cannot b
       "item_id": "gtceu:extreme_combustion_engine",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:extreme_combustion_engine_task_0_copy_e45cc13d",
+      "task_id": "phoenix_chronicles:extreme_combustion_engine_task_0_copy_b877b32e",
       "type": "item_check"
     }
   ],

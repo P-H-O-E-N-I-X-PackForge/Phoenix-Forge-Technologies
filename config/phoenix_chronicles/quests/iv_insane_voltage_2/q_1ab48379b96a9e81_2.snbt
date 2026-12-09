@@ -39,7 +39,7 @@ Can you harness the waste and unleash the power of thorium?",
       "item_id": "phoenixcore:thorium_fuel_pellet",
       "optional": 0b,
       "sticky": 1b,
-      "task_id": "phoenix_chronicles:q_1ab48379b96a9e81_task_0_copy_c85e82bb",
+      "task_id": "phoenix_chronicles:q_1ab48379b96a9e81_task_0_copy_42bc98f8",
       "type": "item_check"
     }
   ],
