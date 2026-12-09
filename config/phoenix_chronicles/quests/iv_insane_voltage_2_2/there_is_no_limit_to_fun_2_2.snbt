@@ -1,0 +1,114 @@
+{
+  "chapter": "IV_INSANE_VOLTAGE_2_2",
+  "description": "§9IV§r Components - fortunately for you - aren't a massive step up in terms of complexity.
+
+However, the amount of §dTungsten§r required in crafting these is huge.
+
+§aEmitters§r and §aSensors§r are in their own league, as they require §dNether Stars§r and §dIridium§r, both of which have their own dedicated Quests.",
+  "icon_item": "gtceu:iv_electric_motor",
+  "id": "there_is_no_limit_to_fun_2_2",
+  "parent": "none",
+  "positionX": 360,
+  "positionY": 713,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "link_0502_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 3,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "...and if you disagree, you'll see the light soon enough",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"IV Electric Motor"',
+      "item_id": "gtceu:iv_electric_motor",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_0_copy_b2adea9c_copy_5884a9f5",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"IV Electric Pump"',
+      "item_id": "gtceu:iv_electric_pump",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_1_copy_12b34f44_copy_d68a1161",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"IV Conveyor Module"',
+      "item_id": "gtceu:iv_conveyor_module",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_2_copy_646d1741_copy_48b2dfcb",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"IV Electric Piston"',
+      "item_id": "gtceu:iv_electric_piston",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_3_copy_c7ef3258_copy_8f9f0a9e",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"IV Robot Arm"',
+      "item_id": "gtceu:iv_robot_arm",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_4_copy_35dc7c2f_copy_eb9f601c",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"IV Emitter"',
+      "item_id": "gtceu:iv_emitter",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_5_copy_37349f22_copy_d0ebdd44",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"IV Sensor"',
+      "item_id": "gtceu:iv_sensor",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:there_is_no_limit_to_fun_task_6_copy_cbaef14d_copy_3c4508ff",
+      "type": "item_check"
+    }
+  ],
+  "title": 'There is no limit to "Fun"',
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,96 @@
+{
+  "chapter": "STEAM_AGE_2_2",
+  "description": "Right now you have acess to the §6bronze vault§r, the first tier of§6 backpacks§r, §bdrawers§r, and normal §7chests§r.
+
+My advice is to use §6backpacks§r for mobile storage, §6vaults§r for mass storage, §bdrawers§r for single item mass storage, and normal §7chests§r for use next to your crafting station.
+
+§6Backpacks§r have quite a few modules you can add onto them in order to change how they behave.
+
+Some of the most useful ones are auto-feed, crafting, and magnet modules! Be sure to check them out!
+
+:::note Bookwryms
+
+Bookwryms are a bit more complex, if you want to learn more you can watch [this video](https://www.youtube.com/watch?v=jxY91GtNyeU)!
+:::
+
+[img:phoenix_chronicles:textures/custom/image.png,128,128,0]",
+  "icon_item": "phoenixcore:basic_omnipack",
+  "id": "early_physical_storage_2_2",
+  "parent": "resources_2_2",
+  "positionX": 780,
+  "positionY": 580,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "resources_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 4,
+      "item_id": "phoenixcore:fiery_bronze_ingot",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 4,
+      "item_id": "minecraft:leather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 1,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Storing All Your Items",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Backpack"',
+      "filter": {
+        "filter_type": "any_of",
+        "filters": [
+          {
+            "filter_type": "exact",
+            "item": "phoenixcore:elite_omnipack"
+          },
+          {
+            "filter_type": "exact",
+            "item": "phoenixcore:advanced_omnipack"
+          },
+          {
+            "filter_type": "exact",
+            "item": "phoenixcore:basic_omnipack"
+          }
+        ]
+      },
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:early_physical_storage_task_0_copy_035a1539_copy_a81fb656",
+      "type": "filter_item"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Bronze Vault"',
+      "item_id": "phoenixcore:large_bronze_vault",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:early_physical_storage_task_1_copy_520fbe7c_copy_40bdba17",
+      "type": "item_check"
+    }
+  ],
+  "title": "Early Physical Storage",
+  "visibility": "NORMAL"
+}

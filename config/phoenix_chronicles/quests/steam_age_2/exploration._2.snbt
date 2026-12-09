@@ -1,0 +1,58 @@
+{
+  "chapter": "STEAM_AGE_2",
+  "description": "There are a few ways to traverse around Sculk's vast and connected terrain.
+- Walking.
+- Running.
+- Ars neauvo dash and jump spells.
+- Water for some reason works.
+
+
+
+Alright ik I'm §[plasma]stretching§r it a bit hard here. But it's either §zmagic§r or a **lot of walking**. And I haven't explained ars *yet....*
+Maybe just pretend you're a LOTR character? 
+
+:::note I'm just poking fun.
+In all seriousness, there are quite a few helpful structures around to gather some resources or just to look at. 
+:::
+
+
+
+
+Happy exploring!",
+  "icon_texture": "solaris:textures/gui/suite_bar_icon.png",
+  "id": "exploration._2",
+  "parent": "none",
+  "positionX": 380,
+  "positionY": 492,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "tools_for_resource_gathering_2",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "rewards": [
+    {
+      "count": 1,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Got something better to do?",
+  "tasks": [
+    {
+      "body": "",
+      "description": '"Explore!"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_info_6cc38cf7fecd4f9f93f08e16a63a824d_copy_ceb8b452",
+      "type": "info"
+    }
+  ],
+  "title": "Exploration.",
+  "visibility": "NORMAL"
+}

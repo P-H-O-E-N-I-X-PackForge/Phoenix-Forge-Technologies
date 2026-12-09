@@ -1,0 +1,4 @@
+{
+  "_help": "Screens the suite HUD buttons stay off: a mod id, a screen class name, or a package ending in .*",
+  "screens": []
+}

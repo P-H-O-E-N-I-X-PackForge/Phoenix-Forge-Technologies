@@ -1,0 +1,63 @@
+{
+  "chapter": "EV_EXTREME_VOLTAGE_2_2",
+  "description": "The §aLarge Titanium Boiler§r is yet another steam boiler. It's even more efficient than the previous ones, and produces more steam too. However, Steam §cbarely scales§r at this voltage.
+
+This thing absolutely isn't worth it, and there are so many better options for power by this point, so you should avoid making this. The better options require §9EV energy hatches§r, which are later in the chapter.
+
+§eNote§r: The LTB is so awful that we'll let you skip this quest (for completion progress) by clicking the Checkmark. You don't actually have to craft one.
+
+---
+
+
+§l§3Lore:§r§o In GT5u, players can construct another multiblock - the Large Heat Exchanger. It's also constructed with titanium, but produced Superheated Steam from hot IC2 coolant, or lava. This was a much better than regular steam, and was actually viable! This might make its way to CEu in the future.",
+  "icon_item": "gtceu:titanium_large_boiler",
+  "id": "worse_combustion_2_2",
+  "parent": "none",
+  "positionX": 365,
+  "positionY": 719,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "first_ev_circuits_2_2",
+      "required": 1b
+    },
+    {
+      "id": "link_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 1,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "We're gonna need more charcoal",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Large Titanium Boiler"',
+      "item_id": "gtceu:titanium_large_boiler",
+      "optional": 1b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:worse_combustion_task_0_copy_a910656c_copy_6b456aec",
+      "type": "item_check"
+    },
+    {
+      "description": '"I wasn\'t going to craft one anyway"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:worse_combustion_task_1_copy_676067c2_copy_82f9b7df",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Worse Combustion",
+  "visibility": "NORMAL"
+}

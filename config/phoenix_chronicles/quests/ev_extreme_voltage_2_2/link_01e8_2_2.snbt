@@ -1,0 +1,22 @@
+{
+  "chapter": "EV_EXTREME_VOLTAGE_2_2",
+  "description": "",
+  "id": "link_01e8_2_2",
+  "link_target": "phoenix_chronicles:polyvinyl_chloride_2_2",
+  "parent": "none",
+  "positionX": 540,
+  "positionY": 810,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "polyethylene_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "title": "",
+  "visibility": "NORMAL"
+}

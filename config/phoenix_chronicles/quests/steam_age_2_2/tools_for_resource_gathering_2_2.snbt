@@ -1,0 +1,60 @@
+{
+  "chapter": "STEAM_AGE_2_2",
+  "description": "Your first task is to read this, then go mine all those tasty resources to start. §aAre you ready to begin?§r
+
+Now, you don't want to continue §cwhacking trees by hand§r do you?
+
+There are two major options for gathering resources as you explore your newfound §3Disipline§r.
+- §6GT tools§r (such as the free hammers you got)
+- §bExcavate§r (used by the ~ keybind and left alt)
+
+
+Eventually, you will make §3electric tools§r to make mining and resource gathering even §aeasier§r but that is a bit §olater§r.",
+  "icon_item": "gtceu:diamond_mining_hammer",
+  "id": "tools_for_resource_gathering_2_2",
+  "parent": "none",
+  "positionX": 260,
+  "positionY": 580,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 8,
+      "item_id": "minecraft:cooked_beef",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 4,
+      "item_id": "minecraft:iron_ingot",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 3,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 2,
+      "item_id": "minecraft:ender_pearl",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Being Effceint",
+  "tasks": [
+    {
+      "description": '"start"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:tools_for_resource_gathering_task_0_copy_d974cc4b_copy_ab921faa",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Tools For Resource Gathering",
+  "visibility": "NORMAL"
+}

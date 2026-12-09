@@ -1,0 +1,119 @@
+{
+  "chapter": "IV_INSANE_VOLTAGE_2_2",
+  "description": "Forget traditional breeding; you §6transform§r bees using matching materials and ores!
+
+§c(A word of advice, the name on the bee cages have to be §9§l§o§nEXACTLY§r §cwhat they say for the recipes/the name of the bee in emi, so if you want to make a bee check the bee name in emi and anvil rename to match)§r§r
+
+You ready to take them on? If so, click here!
+
+
+This is the most complex phase of the Bee Line, requiring you to find §aSpecial Nests§r in specific biomes. Lure the bees with §bHoney Treats§r (or specialized catalysts for rare nests) to initiate the moving-in process.
+
+Once caged, transform them to begin the §dBee Line§r proper! Remember to check §6EMI§r for catalyst items and required biomes.",
+  "icon_item": "phoenixcore:apis_progenitor",
+  "id": "q_12226c8c236371ce_2_2",
+  "parent": "none",
+  "positionX": 884,
+  "positionY": 233,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_3ea4c57a5fa7c276_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 6,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "PENTAGON",
+  "subtitle": "Time to breed.",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Apis Progenitor"',
+      "item_id": "phoenixcore:apis_progenitor",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_0_copy_48491150_copy_aeaae65f",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 12,
+      "description": '"tungsten steel frame"',
+      "item_id": "gtceu:tungsten_steel_frame",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_1_copy_89e14c73_copy_ff602594",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 12,
+      "description": '"treated wood frame"',
+      "item_id": "gtceu:treated_wood_frame",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_2_copy_9bc949f0_copy_ecdbaf41",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 36,
+      "description": '"Tempered Glass"',
+      "item_id": "gtceu:tempered_glass",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_3_copy_0b1dba08_copy_88e76efe",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 20,
+      "description": '"Robust Tungstensteel Machine Casing"',
+      "item_id": "gtceu:robust_machine_casing",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_4_copy_b6be5f24_copy_f5295ee7",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 4,
+      "description": '"dirt"',
+      "item_id": "minecraft:dirt",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_5_copy_0f4e0b16_copy_a3b21a01",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 9,
+      "description": '"poppy"',
+      "item_id": "minecraft:poppy",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_12226c8c236371ce_task_6_copy_5147f924_copy_555411db",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain Apis Progenitor",
+  "visibility": "NORMAL"
+}

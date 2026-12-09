@@ -1,0 +1,52 @@
+{
+  "chapter": "STEAM_AGE_2_2",
+  "description": "The base for your first circuit. It has been inlayed with §6copper§r to allow basic conduction, and the §2sticky resin§r acts as a solid adhesive. Of course, you'll want an upgrade soon, but this works fine for now.
+
+A good upgrade when you reach LV is using 4 §6copper foil§r per board instead of 8 §6copper wires§r. Using a §3bender§r to get you the 4 §6copper foil§r saves you an entire 4 §6copper ingots§r per board.",
+  "icon_item": "gtceu:resin_printed_circuit_board",
+  "id": "q_5aad01b2636e58ee_2_2",
+  "parent": "none",
+  "positionX": 1220,
+  "positionY": 700,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "q_3e25aebd6af89870_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 4,
+      "item_id": "minecraft:copper_ingot",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 3,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "The Base of the Start",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Resin Printed Circuit Board"',
+      "item_id": "gtceu:resin_printed_circuit_board",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_5aad01b2636e58ee_task_0_copy_06cb6152_copy_24ca0feb",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain Resin Printed Circuit Board",
+  "visibility": "NORMAL"
+}

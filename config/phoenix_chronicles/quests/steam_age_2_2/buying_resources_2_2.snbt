@@ -1,0 +1,47 @@
+{
+  "chapter": "STEAM_AGE_2_2",
+  "description": "So, you have a bit of a hard time finding §aresources§r, {#895129}wood{reset} types, or §2mobs§r?
+Not to worry! Those cheeky little *§cfeathers*§r you've been getting from quests can help you out.
+
+However, I have one more thing to say. Don't **§4Hoard§r** them, they won't serve you well *just sitting* in your§a pocket§r.
+
+:::note Opening the Shop
+You can open the shop by either typing /phoenixshop or **§bShift-Right-Clicking§r** on a feather in hand.
+:::
+",
+  "icon_item": "phoenixcore:phoenix_feather",
+  "id": "buying_resources_2_2",
+  "parent": "none",
+  "positionX": 700,
+  "positionY": 460,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "getting_wood_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 3,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Don't be a hoarder",
+  "tasks": [
+    {
+      "description": '"Don\'t Hoard"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:buying_resources_task_0_copy_14c216c0_copy_d9af5af4",
+      "type": "checkmark"
+    }
+  ],
+  "title": '"Buying" Resources',
+  "visibility": "NORMAL"
+}

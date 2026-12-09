@@ -1,0 +1,165 @@
+{
+  "chapter": "STEAM_AGE_2_2",
+  "description": "There are quite a few useful resources you can find while exploring!
+
+It's been said that the §6Crystal Roses§r were the soul left behind when the §zConflux§r Split. Acting as some sort of §ahealing agent§r towards the world that *once was*.
+
+It has been said that if you dig below them you will find great blobs of ores, likened to some sort of §5cancer§r growing en masse in this *fragmented reality*.
+
+If you find them, just know you might very well be the §afirst§r.
+
+[img:phoenix_chronicles:textures/custom/void_rose_garden.png,140,128,0]",
+  "icon_item": "minecraft:iron_ingot",
+  "id": "resources_2_2",
+  "parent": "none",
+  "positionX": 380,
+  "positionY": 580,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "tools_for_resource_gathering_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 4,
+      "item_id": "minecraft:iron_ingot",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 32,
+      "item_id": "minecraft:redstone",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 4,
+      "item_id": "minecraft:gold_ingot",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 4,
+      "item_id": "phoenixcore:raw_dormant_ember",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 12,
+      "item_id": "minecraft:coal",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 8,
+      "item_id": "minecraft:copper_ingot",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 3,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Resources To Get Started",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 8,
+      "description": '"Cast Iron Ingot"',
+      "item_id": "minecraft:iron_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:resources_task_0_copy_0623fc1f_copy_afaf574b",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 32,
+      "description": '"redstone"',
+      "item_id": "minecraft:redstone",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:resources_task_1_copy_2fab7569_copy_1331a086",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 32,
+      "description": '"tin ingot"',
+      "item_id": "gtceu:tin_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:resources_task_2_copy_a7308e6a_copy_29e17db1",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 4,
+      "description": '"gold ingot"',
+      "item_id": "minecraft:gold_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:resources_task_3_copy_816045ba_copy_7a815063",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 16,
+      "description": '"raw dormant ember"',
+      "item_id": "phoenixcore:raw_dormant_ember",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:resources_task_4_copy_a6a6e210_copy_3db31adf",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 16,
+      "description": '"red alloy ingot"',
+      "item_id": "gtceu:red_alloy_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:resources_task_5_copy_ed544e40_copy_6e7e81d4",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 16,
+      "description": '"coal"',
+      "item_id": "minecraft:coal",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:resources_task_6_copy_c3c1fdf3_copy_e5e52f04",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 16,
+      "description": '"copper ingot"',
+      "item_id": "minecraft:copper_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:resources_task_7_copy_b127f3f2_copy_709e266b",
+      "type": "item_check"
+    }
+  ],
+  "title": "Resources",
+  "visibility": "NORMAL"
+}

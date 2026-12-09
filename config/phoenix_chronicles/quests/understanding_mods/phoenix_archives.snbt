@@ -1,0 +1,25 @@
+{
+  "chapter": "UNDERSTANDING_MODS",
+  "description": "",
+  "icon_item": "phoenix_archive:lore_tablet",
+  "id": "phoenix_archives",
+  "parent": "none",
+  "positionX": 264,
+  "positionY": 216,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "CIRCLE",
+  "subtitle": "We love Lore. We love Lore.",
+  "tasks": [
+    {
+      "body": "",
+      "description": '"Absorb the World\'s Knowledge."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_info_b7c39e2c524f4e648e1748bd2bfe80a4",
+      "type": "info"
+    }
+  ],
+  "title": "Phoenix Archives",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "UNDERSTANDING_MODS",
+  "description": "",
+  "icon_texture": "solaris:textures/gui/suite_bar_icon.png",
+  "id": "solaris",
+  "node_size_px": 43,
+  "parent": "none",
+  "positionX": 160,
+  "positionY": 120,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "CIRCLE",
+  "subtitle": "Mapping out your world.",
+  "tasks": [
+    {
+      "body": "",
+      "description": '"Survey it ALL."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_info_42673f9f3a8347139f9f37fa52804b31",
+      "type": "info"
+    }
+  ],
+  "title": "Solaris (Map Mod)",
+  "visibility": "NORMAL"
+}

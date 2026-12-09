@@ -1,0 +1,5 @@
+[starting_items]
+	#Give a player the Chronicle book the first time they join the world. It is given once per
+	#player and is not given again after death or when they rejoin. A full inventory drops it at
+	#their feet.
+	giveBookOnFirstJoin = false

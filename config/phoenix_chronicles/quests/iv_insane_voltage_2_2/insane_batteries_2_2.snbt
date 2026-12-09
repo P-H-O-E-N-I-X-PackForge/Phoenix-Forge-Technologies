@@ -1,0 +1,69 @@
+{
+  "chapter": "IV_INSANE_VOLTAGE_2_2",
+  "description": '§o§7"250,000,000 EU in a Battery? That\'s 25 minutes of Power when drained constantly."
+
+The §aLapotronic Energy Orb§r should be the beginning of the end of your energy storage struggles.
+
+This form of Energy Storage is perfect if your Power Generation is inconsistent, or if you need to buffer large amounts due to the nature of §3Large Turbines§r.
+
+Such a boost in power does not come cheap. Each §dLapotronic Energy Orb§r is worth §a8 Lapotron Crystals§r.',
+  "icon_item": "gtceu:lapotronic_energy_orb",
+  "id": "insane_batteries_2_2",
+  "parent": "none",
+  "positionX": 900,
+  "positionY": 623,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "extreme_circuit_boards_2_2",
+      "required": 1b
+    },
+    {
+      "id": "ev_circuit_assembling_2_2",
+      "required": 1b
+    },
+    {
+      "id": "extreme_batteries_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 3,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "It's amazing!",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Lapotronic Energy Orb"',
+      "item_id": "gtceu:lapotronic_energy_orb",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:insane_batteries_task_0_copy_6a75c57c_copy_5816d3f5",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"IV Lapotronic Capacitor"',
+      "item_id": "gtceu:iv_lapotronic_battery",
+      "optional": 1b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:insane_batteries_task_1_copy_0b0c29b6_copy_8ef53e82",
+      "type": "item_check"
+    }
+  ],
+  "title": "Insane Batteries",
+  "visibility": "NORMAL"
+}

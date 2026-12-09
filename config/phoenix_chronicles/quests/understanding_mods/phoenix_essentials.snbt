@@ -1,0 +1,25 @@
+{
+  "chapter": "UNDERSTANDING_MODS",
+  "description": "",
+  "icon_texture": "phoenix_essentials:textures/gui/time_icon.png",
+  "id": "phoenix_essentials",
+  "parent": "none",
+  "positionX": 360,
+  "positionY": 216,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "CIRCLE",
+  "subtitle": "There is no place like home.",
+  "tasks": [
+    {
+      "body": "",
+      "description": '"Teleporting all over the place."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_info_c2eb945146004303b0d2aa7ee86578d7",
+      "type": "info"
+    }
+  ],
+  "title": "Phoenix Essentials",
+  "visibility": "NORMAL"
+}

@@ -1,0 +1,50 @@
+{
+  "chapter": "STEAM_AGE_2_2",
+  "description": "The crafting station can let you use adjacent chests §6as if they were your own inventory to craft§r. This wonderful block can make early game microcrafting a lot easier, §9paired with sophisticated storage chests or drawers§r.
+
+It is also pretty §6cheap to obtain§r, by sawing a normal crafting table. Moreover, it has a slab version too!
+
+There is also the crafting upgrade for your §aGregPack§r, which allows you to craft as if you had a crafting table in your §6backpack§r!
+
+You can also put your §6backpack§r next to your crafting station and it will behave like a chest!",
+  "icon_item": "craftingstation:crafting_station",
+  "id": "crafting_2_2",
+  "parent": "none",
+  "positionX": 620,
+  "positionY": 580,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "getting_wood_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 4,
+      "item_id": "minecraft:oak_log",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Get To Crafting",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Crafting Station"',
+      "item_id": "craftingstation:crafting_station",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:crafting_task_0_copy_43820f9d_copy_7d370a05",
+      "type": "item_check"
+    }
+  ],
+  "title": "Crafting",
+  "visibility": "NORMAL"
+}

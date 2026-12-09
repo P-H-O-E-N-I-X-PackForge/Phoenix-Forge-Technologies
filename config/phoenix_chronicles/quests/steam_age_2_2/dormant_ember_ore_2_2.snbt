@@ -1,0 +1,56 @@
+{
+  "chapter": "STEAM_AGE_2_2",
+  "description": "A mostly common ore, claimed to be the §cembers of a fire that once ravaged the world.§r
+
+To find this resource, go around looking for some {#895129}brown roses{reset} and the ore will be underneath them (maybe a bit deeper). 
+No it's not {#895129}chocolate{reset} silly, it's dormant ember! 
+
+§4Dormant ember§r is used to make §6fiery bronze§r to fuel your progression!",
+  "icon_item": "phoenixcore:raw_dormant_ember",
+  "id": "dormant_ember_ore_2_2",
+  "parent": "none",
+  "positionX": 500,
+  "positionY": 420,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "exploration._2_2",
+      "link": 1b,
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 10,
+      "item_id": "phoenixcore:raw_dormant_ember",
+      "push_to_ae2": 1b,
+      "type": "item"
+    },
+    {
+      "count": 8,
+      "item_id": "phoenixcore:raw_permafrost",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Vestiges Of Flame",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 16,
+      "description": '"raw dormant ember"',
+      "item_id": "phoenixcore:raw_dormant_ember",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:dormant_ember_ore_task_0_copy_d7882abd_copy_18d1da56",
+      "type": "item_check"
+    }
+  ],
+  "title": "Dormant ember Ore",
+  "visibility": "NORMAL"
+}

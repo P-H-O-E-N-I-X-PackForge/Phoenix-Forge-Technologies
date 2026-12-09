@@ -1,0 +1,52 @@
+{
+  "chapter": "EV_EXTREME_VOLTAGE_2_2",
+  "description": "Note that in theory, the §3EV Chemical Reactor§r is skippable by using the §3Large Chemical Reactor§r instead, but we're evil enough to force you to make this.
+
+§7It's still useful due to its compact size!
+
+§8Honestly, if making one of these is a huge problem material-wise, take a look at your infrastructure.",
+  "icon_item": "gtceu:ev_chemical_reactor",
+  "id": "extreme_chemical_reactions_2_2",
+  "parent": "none",
+  "positionX": 630,
+  "positionY": 720,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "first_ev_circuits_2_2",
+      "required": 1b
+    },
+    {
+      "id": "link_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 2,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Chemistry gets even harder",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"§5Advanced Chemical Reactor III§r"',
+      "item_id": "gtceu:ev_chemical_reactor",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:extreme_chemical_reactions_task_0_copy_0e31bb3d_copy_ca0077ae",
+      "type": "item_check"
+    }
+  ],
+  "title": "Extreme Chemical Reactions",
+  "visibility": "NORMAL"
+}

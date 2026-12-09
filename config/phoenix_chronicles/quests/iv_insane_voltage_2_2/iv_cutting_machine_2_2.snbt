@@ -1,0 +1,56 @@
+{
+  "chapter": "IV_INSANE_VOLTAGE_2_2",
+  "description": "The §3IV Cutting Machine§r is required to unlock §3IV Energy and Dynamo Hatches§r.
+
+Upgrading this to its §2GCYM§r variant isn't a bad idea.",
+  "icon_item": "gtceu:iv_cutter",
+  "id": "iv_cutting_machine_2_2",
+  "parent": "none",
+  "positionX": 450,
+  "positionY": 533,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "laminated_glass_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 4,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"§9Elite Cutter §r"',
+      "item_id": "gtceu:iv_cutter",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:iv_cutting_machine_task_0_copy_528b5fac_copy_2ef64b01",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Large Cutting Saw"',
+      "item_id": "gtceu:large_cutter",
+      "optional": 1b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:iv_cutting_machine_task_1_copy_cf7de258_copy_0f5cbbd7",
+      "type": "item_check"
+    }
+  ],
+  "title": "IV Cutting Machine",
+  "visibility": "NORMAL"
+}

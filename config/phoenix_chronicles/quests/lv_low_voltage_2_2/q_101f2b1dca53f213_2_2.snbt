@@ -1,0 +1,29 @@
+{
+  "chapter": "LV_LOW_VOLTAGE_2_2",
+  "description": "",
+  "icon_item": "gtceu:machine_memory_card",
+  "id": "q_101f2b1dca53f213_2_2",
+  "parent": "none",
+  "positionX": 610,
+  "positionY": 620,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"Machine Memory Card"',
+      "item_id": "gtceu:machine_memory_card",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:q_101f2b1dca53f213_task_0_copy_c6654119_copy_39eb2275",
+      "type": "item_check"
+    }
+  ],
+  "title": "Obtain Machine Memory Card",
+  "visibility": "NORMAL"
+}

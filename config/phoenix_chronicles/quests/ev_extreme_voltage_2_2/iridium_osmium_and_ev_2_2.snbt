@@ -1,0 +1,41 @@
+{
+  "chapter": "EV_EXTREME_VOLTAGE_2_2",
+  "description": "Yo, a quick note on §aIridium§r and §aOsmium§r.
+
+We know, it's technically possible to obtain these materials now, but you should wait until you reach §9IV§r. Producing these materials will suck up a lot of your precious power... and you won't be able to smelt them into ingots until §9IV§r anyway!",
+  "icon_item": "gtceu:iridium_dust",
+  "id": "iridium_osmium_and_ev_2_2",
+  "parent": "none",
+  "positionX": 810,
+  "positionY": 360,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ruthenium_and_rhodium_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "rewards": [
+    {
+      "count": 2,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "Hold your fire just for now",
+  "tasks": [
+    {
+      "description": '"Sure. I can wait."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:iridium_osmium_and_ev_task_0_copy_3d7a2e28_copy_ff011dd4",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Iridium, Osmium, and EV",
+  "visibility": "NORMAL"
+}

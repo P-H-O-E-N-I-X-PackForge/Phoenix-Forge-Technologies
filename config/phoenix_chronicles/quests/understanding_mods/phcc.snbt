@@ -1,0 +1,25 @@
+{
+  "chapter": "UNDERSTANDING_MODS",
+  "description": "",
+  "icon_item": "minecraft:writable_book",
+  "id": "phcc",
+  "parent": "none",
+  "positionX": 424,
+  "positionY": 136,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "CIRCLE",
+  "subtitle": "Bring some color into this bleak world.",
+  "tasks": [
+    {
+      "body": "",
+      "description": '"Don\'t let the bleakness of everything get you down!"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_info_85f01aea036345ca861e486723a12c92",
+      "type": "info"
+    }
+  ],
+  "title": "Phoenix's Chromatic Codes.",
+  "visibility": "NORMAL"
+}

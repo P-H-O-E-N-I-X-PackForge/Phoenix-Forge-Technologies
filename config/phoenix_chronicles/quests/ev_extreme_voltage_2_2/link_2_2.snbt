@@ -1,0 +1,30 @@
+{
+  "chapter": "EV_EXTREME_VOLTAGE_2_2",
+  "description": "",
+  "id": "link_2_2",
+  "link_target": "phoenix_chronicles:source_imbued_titanium_2_2",
+  "parent": "none",
+  "positionX": 540,
+  "positionY": 720,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "ice_cold_2_2",
+      "required": 1b
+    },
+    {
+      "id": "almost_titanium_7270_2_2",
+      "required": 1b
+    },
+    {
+      "id": "q_76681efd9b76f401_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "STAR",
+  "title": "",
+  "visibility": "NORMAL"
+}

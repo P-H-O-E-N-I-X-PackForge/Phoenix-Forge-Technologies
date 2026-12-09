@@ -1,0 +1,25 @@
+{
+  "chapter": "UNDERSTANDING_MODS",
+  "description": "",
+  "icon_texture": "minecraft:textures/item/knowledge_book.png",
+  "id": "phantasia",
+  "parent": "none",
+  "positionX": 288,
+  "positionY": 160,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "CIRCLE",
+  "subtitle": "The best time to have imagination was 20 years ago. Might as well do it now.",
+  "tasks": [
+    {
+      "body": "",
+      "description": '"Have some whimsy dude."',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_info_d94cfc40e7c141308643f4bc56f930e3",
+      "type": "info"
+    }
+  ],
+  "title": "Phantasia (Tutorials)",
+  "visibility": "NORMAL"
+}

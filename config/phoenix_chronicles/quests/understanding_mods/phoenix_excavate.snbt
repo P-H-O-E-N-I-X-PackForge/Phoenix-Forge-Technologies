@@ -1,0 +1,25 @@
+{
+  "chapter": "UNDERSTANDING_MODS",
+  "description": "",
+  "icon_texture": "phoenix_excavate:textures/gui/suite_bar_icon.png",
+  "id": "phoenix_excavate",
+  "parent": "none",
+  "positionX": 344,
+  "positionY": 88,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "CIRCLE",
+  "subtitle": "Get back to work.",
+  "tasks": [
+    {
+      "body": "",
+      "description": '"Ever wanted to be a contracter?"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_info_0eb0e2fc6f6d4137bec3899cad73a131",
+      "type": "info"
+    }
+  ],
+  "title": "Phoenix Excavate",
+  "visibility": "NORMAL"
+}

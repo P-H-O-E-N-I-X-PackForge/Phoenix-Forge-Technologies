@@ -1,0 +1,52 @@
+{
+  "chapter": "EV_EXTREME_VOLTAGE_2_2",
+  "description": "The Large Turbines are the most complex Multiblock Generators that you'll find in GTCEu in the present day.
+
+Let's delve into Turbines!
+
+§6This quest unlocks a new tutorial on Turbine Mechanics in the §lTips and Tricks§r§6 tab - check it out to learn more!§r",
+  "icon_item": "gtceu:turbine_rotor",
+  "id": "large_turbine_mechanics_2_2",
+  "optional_prereq_min_count": 1,
+  "parent": "none",
+  "positionX": 360,
+  "positionY": 630,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "large_gas_turbine_2_2",
+      "required": 1b
+    },
+    {
+      "id": "large_steam_turbine_2_2",
+      "required": 1b
+    },
+    {
+      "id": "large_plasma_turbine_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 0b,
+  "rewards": [
+    {
+      "count": 3,
+      "item_id": "phoenixcore:phoenix_feather",
+      "push_to_ae2": 1b,
+      "type": "item"
+    }
+  ],
+  "shape": "SQUARE",
+  "subtitle": "My mechanics are... complex",
+  "tasks": [
+    {
+      "description": '"Complete Checkmark"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:large_turbine_mechanics_task_0_copy_7a15641e_copy_b04d0197",
+      "type": "checkmark"
+    }
+  ],
+  "title": "Large Turbine Mechanics",
+  "visibility": "NORMAL"
+}

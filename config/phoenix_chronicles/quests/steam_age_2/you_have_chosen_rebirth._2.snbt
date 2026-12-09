@@ -1,0 +1,55 @@
+{
+  "background": "sculk",
+  "chapter": "STEAM_AGE_2",
+  "description": "The §3Disicipline§r of §gAbsorption§r, of §alife§r, of **losing** what *you thought you were* to gain something much better.
+
+You will experience much §adeep thinking§r, much §2reluctance§r, but it will shape you into who you *were meant to be*.
+
+Your §gAbsorption§r will require you to give up your **Individual** to find something much greater.
+
+§sSculk§r has a few key factors that make it different from the other §3Disiciplines§r.
+These include:
+- §2Trees §r
+- §sSculk§r 
+- Tones of {#895129}muted browns{reset}, §2deep greens§r, and §creds§r that make you question who you are
+- Unique structures
+- Easier recipes
+- It's qol generosity is very generous
+
+If you decide to stick with §sSculk§r, you *will be rewarded*. But will that even matter....
+
+
+
+
+---
+
+
+If you wish to abandon §sSculk§r you may do so.
+
+Click the Conflux suite button and click the \"Abandon Disipline\" button in the left of that screen.
+
+[img:phoenixconflux:textures/gui/suite_conflux.png,128,128,0]
+
+[img:phoenix_chronicles:textures/custom/conflux_abanond_phoenix.png,120,155,0]",
+  "id": "you_have_chosen_rebirth._2",
+  "node_size": "LARGE",
+  "node_size_px": 77,
+  "parent": "none",
+  "positionX": 174,
+  "positionY": 582,
+  "position_is_center": 1b,
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "shape": "CIRCLE",
+  "subtitle": "Your chosen conflux disipline has decided it shall be Sculk.",
+  "tasks": [
+    {
+      "description": '"Do you accept your Disipline?"',
+      "optional": 0b,
+      "task_id": "phoenix_chronicles:task_checkmark_a33cf5dabdc34aa9aa2cf859364a8aab_copy_a49a096f",
+      "type": "checkmark"
+    }
+  ],
+  "title": "You Have Chosen Absorption.",
+  "visibility": "NORMAL"
+}

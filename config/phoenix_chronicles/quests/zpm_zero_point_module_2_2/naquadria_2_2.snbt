@@ -1,0 +1,51 @@
+{
+  "chapter": "ZPM_ZERO_POINT_MODULE_2_2",
+  "description": "§aNaquadria§r is an isotope of Naquadah, Nq-522. It's highly unstable, but it'll still be used for §3UV§r components, §9Fusion Mk2§r, and when fusing Neutronium.",
+  "icon_item": "gtceu:naquadria_ingot",
+  "id": "naquadria_2_2",
+  "parent": "none",
+  "positionX": 450,
+  "positionY": 270,
+  "position_is_center": 1b,
+  "prerequisites": [
+    {
+      "id": "naquadah_chain_2_2",
+      "required": 1b
+    },
+    {
+      "id": "trinium_coils_2_2",
+      "required": 1b
+    }
+  ],
+  "repeat_cooldown_hours": 24,
+  "repeat_mode": "NONE",
+  "require_all_prereqs": 1b,
+  "shape": "SQUARE",
+  "subtitle": "Naquadah, but radioactive-er!",
+  "tasks": [
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"naquadria sulfate dust"',
+      "item_id": "gtceu:naquadria_sulfate_dust",
+      "optional": 1b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:naquadria_task_0_copy_46dae96f_copy_212a98a3",
+      "type": "item_check"
+    },
+    {
+      "check_ae2_storage": 1b,
+      "consume": 0b,
+      "count": 1,
+      "description": '"naquadria ingot"',
+      "item_id": "gtceu:naquadria_ingot",
+      "optional": 0b,
+      "sticky": 1b,
+      "task_id": "phoenix_chronicles:naquadria_task_1_copy_f17c4813_copy_025a739f",
+      "type": "item_check"
+    }
+  ],
+  "title": "Naquadria",
+  "visibility": "NORMAL"
+}
